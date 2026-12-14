@@ -1,0 +1,5402 @@
+{
+ "questions": [
+  {
+   "id": "cli-a197c8b1",
+   "k": "d",
+   "s": "JavaScript se ejecuta principalmente en:",
+   "o": [
+    "Un sistema de bases de datos",
+    "Un editor de texto",
+    "El servidor web",
+    "El navegador del cliente"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "cli-1d5717c0",
+   "k": "d",
+   "s": "La arquitectura de un navegador web incluye todos los siguientes componentes excepto:",
+   "o": [
+    "Un sistema de gestión de datos",
+    "Motor del buscador",
+    "Subsistema de comunicaciones",
+    "Interfaz de usuario"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "cli-dd7d7475",
+   "k": "d",
+   "s": "La validación del código HTML se puede hacer a través de:",
+   "o": [
+    "El validador W3C",
+    "JavaScript",
+    "Un editor de texto",
+    "CSS"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "cli-451f992d",
+   "k": "d",
+   "s": "¿Cuál de las siguientes afirmaciones es verdadera sobre JavaScript?",
+   "o": [
+    "JavaScript se ejecuta solo en el servidor.",
+    "JavaScript es un lenguaje de programación estático.",
+    "JavaScript no permite la manipulación del DOM.",
+    "JavaScript no puede acceder al sistema de archivos del servidor."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "cli-4bbe75e7",
+   "k": "d",
+   "s": "¿Cuál de los siguientes lenguajes se utiliza principalmente para crear la estructura de una página web?",
+   "o": [
+    "JavaScript",
+    "HTML",
+    "PHP",
+    "CSS"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "cli-1cdacf48",
+   "k": "d",
+   "s": "¿Cuál es el operador de comparación que verifica si dos valores son diferentes y de tipo diferente?",
+   "o": [
+    "==",
+    "!=",
+    "!==",
+    "<="
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "cli-df80afb0",
+   "k": "d",
+   "s": "¿Qué muestra el siguiente código: console.log(2 + '2');?",
+   "o": [
+    "Error",
+    "22",
+    "4",
+    "2"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "cli-8c7b373f",
+   "k": "d",
+   "s": "¿Cuál es el operador para realizar una resta y asignar el resultado a la variable?",
+   "o": [
+    "-=",
+    "+=",
+    "/=",
+    "-"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "cli-951d85b5",
+   "k": "d",
+   "s": "¿Qué hace el operador %?",
+   "o": [
+    "Suma dos números",
+    "Devuelve el resto de una división",
+    "Resta dos números",
+    "Multiplica dos números"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "cli-dfd0db16",
+   "k": "d",
+   "s": "¿Qué operador se utiliza para incrementar el valor de una variable en JavaScript?",
+   "o": [
+    "%=",
+    "+=",
+    "--",
+    "++"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "cli-ebb19a3a",
+   "k": "d",
+   "s": "¿Qué propiedad del objeto Screen nos dice la altura total de la pantalla?",
+   "o": [
+    "height",
+    "width",
+    "availHeight",
+    "availWidth"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "cli-554bf09b",
+   "k": "d",
+   "s": "¿Qué propiedad del objeto Document te permite obtener un elemento por su ID?",
+   "o": [
+    "getElementById()",
+    "getById()",
+    "querySelector()",
+    "getElement()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "cli-0b76dbe1",
+   "k": "d",
+   "s": "¿Qué método del objeto History permite ir a la URL anterior en el historial?",
+   "o": [
+    "previous()",
+    "forward()",
+    "back()",
+    "goBack()"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "cli-c539ee2a",
+   "k": "d",
+   "s": "¿Cuál es la propiedad que devuelve la URL del documento actual en el objeto Document?",
+   "o": [
+    "address",
+    "href",
+    "URL",
+    "location"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "cli-26c927f4",
+   "k": "d",
+   "s": "¿Qué palabra clave se utiliza para crear un nuevo objeto en JavaScript?",
+   "o": [
+    "construct",
+    "create",
+    "new",
+    "object"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "cli-7c4d6f02",
+   "k": "d",
+   "s": "¿Cuál es la sintaxis correcta para declarar un array vacío en JavaScript?",
+   "o": [
+    "var marcas = new Array();",
+    "var marcas = new Array(0);",
+    "var marcas = [];",
+    "var marcas = Array();"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "cli-6bd3e1c8",
+   "k": "d",
+   "s": "¿Qué función se utiliza para unir los elementos de un array en una cadena de texto?",
+   "o": [
+    "join()",
+    "merge()",
+    "concat()",
+    "combine()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "cli-db4bd943",
+   "k": "d",
+   "s": "¿Qué propiedad de un array devuelve el número de elementos que tiene?",
+   "o": [
+    "count",
+    "size",
+    "total",
+    "lenght"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "cli-97b5289c",
+   "k": "d",
+   "s": "Para qué se usa el método splice() en un array?",
+   "o": [
+    "Para concatenar dos arrays.",
+    "Para unir dos cadenas de texto.",
+    "Para invertir el orden de los elementos.",
+    "Para eliminar, sustituir o añadir elementos en un array."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "cli-f767d839",
+   "k": "d",
+   "s": "¿Qué método permite eliminar el primer elemento de un array y devolverlo?",
+   "o": [
+    "shift()",
+    "pop()",
+    "deleteFirst()",
+    "tail()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "cli-9970272f",
+   "k": "d",
+   "s": "¿Qué tipo de evento es 'onfocus'?",
+   "o": [
+    "Evento de formulario",
+    "Evento de imagen",
+    "Evento de ratón",
+    "Evento de teclado"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "cli-ca7c879d",
+   "k": "d",
+   "s": "¿Cuál es el evento que ocurre cuando la página se ha cargado completamente?",
+   "o": [
+    "onready",
+    "onload",
+    "oncomplete",
+    "onfinish"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "cli-d11de688",
+   "k": "d",
+   "s": "¿Qué atributo de la etiqueta se utiliza para definir la URL de envío?",
+   "o": [
+    "method",
+    "href",
+    "action",
+    "target"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "cli-483c6f92",
+   "k": "d",
+   "s": "¿Qué atributo se usa para enviar datos de forma oculta?",
+   "o": [
+    "UPLOAD",
+    "POST",
+    "GET",
+    "SEND"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "cli-366c95dd",
+   "k": "d",
+   "s": "¿Cómo se registra un evento utilizando el método W3C?",
+   "o": [
+    "addEventListener()",
+    "setEventListener()",
+    "linkEvent()",
+    "attachEvent()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "cli-3764a4ff",
+   "k": "d",
+   "s": "¿Cuál es el método que permite borrar un nodo del DOM?",
+   "o": [
+    "dropChild()",
+    "deleteNode()",
+    "removeChild()",
+    "clearNode()"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "cli-fa532c46",
+   "k": "d",
+   "s": "¿Cuál es el resultado de usar document.getElementsByName('nombre')[0]?",
+   "o": [
+    "Todos los elementos con el atributo name 'nombre'",
+    "El último elemento con el atributo name 'nombre'",
+    "El primer elemento con el atributo name 'nombre'",
+    "Ningún elemento"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "cli-51137fed",
+   "k": "d",
+   "s": "¿Cuál de los siguientes modelos de eventos permite la captura de eventos?",
+   "o": [
+    "Modelo en línea",
+    "Modelo tradicional",
+    "Modelo de registro avanzado según W3C",
+    "Modelo según Microsoft"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     28
+    ]
+   ]
+  },
+  {
+   "id": "cli-de6ea18a",
+   "k": "d",
+   "s": "Qué significa la sigla DOM?",
+   "o": [
+    "Documental Object Mod",
+    "Document Object Manager",
+    "Document Object Module",
+    "Document Object Model"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "cli-a7d4ce3d",
+   "k": "d",
+   "s": "¿Qué evento se dispara automáticamente al cargar un documento en el navegador?",
+   "o": [
+    "click",
+    "mouseover",
+    "load",
+    "keydown"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "cli-515e4a4c",
+   "k": "d",
+   "s": "¿Qué propiedad de XMLHttpRequest devuelve el texto de respuesta del servidor?",
+   "o": [
+    "responseXML",
+    "responseBody",
+    "responseText",
+    "status"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     31
+    ]
+   ]
+  },
+  {
+   "id": "cli-ad18c622",
+   "k": "d",
+   "s": "¿Cuál de los siguientes métodos es utilizado para realizar una solicitud GET en jQuery?",
+   "o": [
+    "$.send()",
+    "$.post()",
+    "$.ajaxGET()",
+    "$.get()",
+    "$.load()"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     32
+    ]
+   ]
+  },
+  {
+   "id": "cli-ebf1ff4c",
+   "k": "d",
+   "s": "¿Qué técnica se usa para enviar datos complejos en FormData?",
+   "o": [
+    "Utilizar solo XML",
+    "convertir un formulario en un objeto FormData",
+    "Enviar JSON",
+    "Usar texto plano",
+    "Crear un archivo binario"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "cli-d488e196",
+   "k": "d",
+   "s": "¿Cuál es el propósito del método setRequestHeader()?",
+   "o": [
+    "Establece un valor para una cabecera de solicitud HTTP",
+    "Borra la solicitud",
+    "Actualiza la página",
+    "Cierra la conexión",
+    "Envía los datos al servidor"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     34
+    ]
+   ]
+  },
+  {
+   "id": "cli-4a028897",
+   "k": "d",
+   "s": "¿Cuál es una de las principales ventajas de utilizar AJAX?",
+   "o": [
+    "Hacer que el navegador sea más lento",
+    "Evitar que la página se recargue completamente al hacer solicitudes al servidor",
+    "Limitar el uso a ciertos navegadores",
+    "Aumentar el tamaño de la página web",
+    "Requerir más ancho de banda"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     35
+    ]
+   ]
+  },
+  {
+   "id": "cli-34c42d44",
+   "k": "d",
+   "s": "Una ventaja de utilizar archivos externos de JavaScript es:",
+   "o": [
+    "Ser menos seguro que el código inline",
+    "Aumentar el tamaño del archivo HTML",
+    "Facilitar la depuración del código y su reutilización",
+    "Obligar a los navegadores a recargar siempre el script"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     36
+    ]
+   ]
+  },
+  {
+   "id": "cli-043da087",
+   "k": "d",
+   "s": "¿Cuál es el propósito de la capa de comportamiento en el desarrollo web?",
+   "o": [
+    "Estructurar el documento HTML",
+    "Dar formato al contenido",
+    "Gestionar el comportamiento dinámico de la página mediante JavaScript",
+    "Almacenar datos del servidor"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     37
+    ]
+   ]
+  },
+  {
+   "id": "cli-e0f9863b",
+   "k": "d",
+   "s": "¿Dónde se recomienda colocar los scripts de JavaScript en un documento HTML?",
+   "o": [
+    "Dentro de un bloque de comentarios",
+    "Solo al final del documento HTML",
+    "Entre las etiquetas <head> y </head> o <body> y </body>.",
+    "Fuera de cualquier etiqueta"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     38
+    ]
+   ]
+  },
+  {
+   "id": "cli-140d5eac",
+   "k": "d",
+   "s": "¿Qué tipo de bucle se ejecuta al menos una vez?",
+   "o": [
+    "while",
+    "do...while",
+    "for",
+    "for...in"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "cli-01f46bee",
+   "k": "d",
+   "s": "¿Qué función se utilizaría para convertir una cadena a un número entero?",
+   "o": [
+    "toInt()",
+    "stringToInt()",
+    "convertInt()",
+    "parseInt()"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "cli-517b9a20",
+   "k": "d",
+   "s": "¿Cuál es la forma correcta de declarar una variable en JavaScript?",
+   "o": [
+    "let miVariable;",
+    "const miVariable;",
+    "declare miVariable;",
+    "var miVariable;"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "cli-e9c6bada",
+   "k": "d",
+   "s": "¿Qué tipo de comentarios ocupa varias líneas en JavaScript?",
+   "o": [
+    "// comentario",
+    "/* comentario */",
+    "# comentario"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     42
+    ]
+   ]
+  },
+  {
+   "id": "cli-7e5b97cd",
+   "k": "d",
+   "s": "¿Qué propiedad del objeto Number representa el mayor número disponible en JavaScript?",
+   "o": [
+    "MAX_VALUE",
+    "MAX_NUM",
+    "LARGEST_VALUE",
+    "BIG_NUMBER"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "cli-ce957415",
+   "k": "d",
+   "s": "¿Cuál de los siguientes métodos del objeto Math devuelve la raíz cuadrada de un número?",
+   "o": [
+    "pow()",
+    "abs()",
+    "sqrt()",
+    "random()"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "cli-d7ec0617",
+   "k": "d",
+   "s": "¿Cómo se puede eliminar una cookie en JavaScript?",
+   "o": [
+    "Estableciendo una fecha de expiración en el pasado",
+    "No se puede eliminar",
+    "Reiniciando el navegador",
+    "Cambiando su valor"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "cli-2468ccea",
+   "k": "d",
+   "s": "Al utilizar el objeto Date, ¿qué método devolverá el número correspondiente al mes?",
+   "o": [
+    "getMonth()",
+    "getHours()",
+    "getFullYear()",
+    "getDate()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     46
+    ]
+   ]
+  },
+  {
+   "id": "cli-e24ddae6",
+   "k": "d",
+   "s": "¿Qué hace la función eval() en JavaScript?",
+   "o": [
+    "Verifica si un número es primo",
+    "Evalúa expresiones matemáticas",
+    "Ejecuta una cadena como código JavaScript",
+    "Convierte cadenas a números"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     47
+    ]
+   ]
+  },
+  {
+   "id": "cli-cf55b357",
+   "k": "d",
+   "s": "¿Qué ocurre si intentamos acceder a una posición de un array que no existe?",
+   "o": [
+    "Se devuelve undefined.",
+    "Se devuelve NaN.",
+    "Se genera un error.",
+    "Se devuelve null."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     48
+    ]
+   ]
+  },
+  {
+   "id": "cli-f10c49ce",
+   "k": "d",
+   "s": "¿Cómo se llama a una función en JavaScript?",
+   "o": [
+    "run nombreFuncion();",
+    "call nombreFuncion;",
+    "nombreFuncion();",
+    "execute nombreFuncion;"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     49
+    ]
+   ]
+  },
+  {
+   "id": "cli-bf86dd53",
+   "k": "d",
+   "s": "Cuando queremos aplicar un estilo a un elemento en CSS, ¿qué palabra se utiliza?",
+   "o": [
+    "id",
+    "name",
+    "style",
+    "class"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "cli-871903a5",
+   "k": "d",
+   "s": "¿Qué valor debe tener el atributo 'method' para que los datos se envíen en la URL?",
+   "o": [
+    "PUT",
+    "SUBMIT",
+    "GET",
+    "POST"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     51
+    ]
+   ]
+  },
+  {
+   "id": "cli-c2e4c8f8",
+   "k": "d",
+   "s": "¿Qué evento se activa cuando se selecciona texto en un campo de texto?",
+   "o": [
+    "onselect",
+    "onclick",
+    "onchange",
+    "onblur"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     52
+    ]
+   ]
+  },
+  {
+   "id": "cli-d41f3ad8",
+   "k": "d",
+   "s": "¿Qué método se usa para eliminar un manejador de eventos en JavaScript?",
+   "o": [
+    "removeEventListener()",
+    "removeEvent()",
+    "detachEvent()",
+    "deleteEvent()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     53
+    ]
+   ]
+  },
+  {
+   "id": "cli-bc684e8f",
+   "k": "d",
+   "s": "¿Cuál de los siguientes nodos no es un tipo de nodo definido en el DOM?",
+   "o": [
+    "CdataSection",
+    "Element",
+    "Comment",
+    "Text"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "cli-18c22f4c",
+   "k": "d",
+   "s": "¿Qué método se usa para reemplazar un nodo existente por uno nuevo?",
+   "o": [
+    "changeChild()",
+    "replaceChild()",
+    "alterChild()",
+    "switchChild()"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     55
+    ]
+   ]
+  },
+  {
+   "id": "cli-580127f3",
+   "k": "d",
+   "s": "¿Cuál propiedad del objeto Node devuelve el nombre del nodo?",
+   "o": [
+    "nodeName",
+    "nodeType",
+    "nodeValue",
+    "parentNodes"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     56
+    ]
+   ]
+  },
+  {
+   "id": "cli-50bf927c",
+   "k": "d",
+   "s": "¿Qué efecto tiene la propiedad async en el método open() de XMLHttpRequest?",
+   "o": [
+    "Aumenta la velocidad de la solicitud",
+    "Especifica el tipo de dato",
+    "Define la URL del servidor",
+    "Determina si la solicitud se hará de forma asíncrona o sincrónica",
+    "Cancela la solicitud"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     57
+    ]
+   ]
+  },
+  {
+   "id": "cli-74e6fe1b",
+   "k": "d",
+   "s": "¿Cuál es el método de XMLHttpRequest usado para enviar datos al servidor?",
+   "o": [
+    "request()",
+    "connect()",
+    "send()",
+    "put()",
+    "post()"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     58
+    ]
+   ]
+  },
+  {
+   "id": "cli-9c1f2c88",
+   "k": "d",
+   "s": "¿Qué ventaja tiene el uso de librerías como jQuery en el desarrollo con AJAX?",
+   "o": [
+    "Limita el uso a navegadores específicos",
+    "Facilita la programación y la compatibilidad entre navegadores",
+    "Reduce la funcionalidad de AJAX",
+    "Aumenta el tamaño del archivo JavaScript",
+    "Incrementa el tiempo de desarrollo"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     59
+    ]
+   ]
+  },
+  {
+   "id": "cli-bdc12223",
+   "k": "d",
+   "s": "¿Cuál de los siguientes navegadores es conocido por su soporte de estándares web?",
+   "o": [
+    "Internet Explorer",
+    "Google Chrome",
+    "Netscape",
+    "Opera Mini"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "cli-f86fd43b",
+   "k": "d",
+   "s": "¿Qué permite hacer CSS en una página web?",
+   "o": [
+    "Dar formato y estilo a los elementos de la página",
+    "Agregar interactividad",
+    "Conectar a bases de datos",
+    "Estructurar el contenido"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     61
+    ]
+   ]
+  },
+  {
+   "id": "cli-1f24f365",
+   "k": "d",
+   "s": "La extensión de los archivos JavaScript típicamente es:",
+   "o": [
+    ".js",
+    ".css",
+    ".html",
+    ".java"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     62
+    ]
+   ]
+  },
+  {
+   "id": "cli-547abaf9",
+   "k": "d",
+   "s": "¿Qué resultado obtendremos si ejecutamos console.log(5 > 3 && 3 > 1);?",
+   "o": [
+    "5",
+    "false",
+    "true",
+    "3"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     63
+    ]
+   ]
+  },
+  {
+   "id": "cli-882128c0",
+   "k": "d",
+   "s": "¿Qué operador se utiliza para multiplicar en JavaScript?",
+   "o": [
+    "x",
+    "/",
+    "**",
+    "*"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     64
+    ]
+   ]
+  },
+  {
+   "id": "cli-4a47f2f7",
+   "k": "d",
+   "s": "¿Qué comando se utiliza para visualizar mensajes en la consola del navegador?",
+   "o": [
+    "print()",
+    "console.log()",
+    "echo()",
+    "show()"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     65
+    ]
+   ]
+  },
+  {
+   "id": "cli-68a6bbcc",
+   "k": "d",
+   "s": "¿Cuál es la sintaxis correcta para un condicional if?",
+   "o": [
+    "if { condición: instrucciones }",
+    "if (condición) => instrucciones",
+    "if (condición) instrucciones;",
+    "if (condición) { instrucciones }"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     66
+    ]
+   ]
+  },
+  {
+   "id": "cli-9eb0953e",
+   "k": "d",
+   "s": "¿Qué palabra clave se utiliza para indicar que una clase es una subclase de otra?",
+   "o": [
+    "extends",
+    "derived",
+    "inherits",
+    "super"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     67
+    ]
+   ]
+  },
+  {
+   "id": "cli-d4a2866c",
+   "k": "d",
+   "s": "¿Cuál de los siguientes representa el objeto del navegador que proporciona información sobre el entorno del usuario?",
+   "o": [
+    "screen",
+    "navigator",
+    "document",
+    "window"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     68
+    ]
+   ]
+  },
+  {
+   "id": "cli-2259be1d",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones permite definir una propiedad de un objeto?",
+   "o": [
+    "crear.nombrePropiedad(valor);",
+    "definir.nombrePropiedad = valor;",
+    "nombrePropiedad = valor;",
+    "this.nombrePropiedad = valor;"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     69
+    ]
+   ]
+  },
+  {
+   "id": "cli-354f93ab",
+   "k": "d",
+   "s": "¿Cómo se accede al tercer elemento de un array llamado 'notas'?",
+   "o": [
+    "notas[2]",
+    "notas[0]",
+    "notas[3]",
+    "notas[1]"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     70
+    ]
+   ]
+  },
+  {
+   "id": "cli-23aceca4",
+   "k": "d",
+   "s": "¿Qué se necesita para gestionar eventos en un documento HTML?",
+   "o": [
+    "Un modelo de datos",
+    "Un manejador de eventos",
+    "Un archivo CSS",
+    "Un script de PHP"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     71
+    ]
+   ]
+  },
+  {
+   "id": "cli-2413c353",
+   "k": "d",
+   "s": "Para evitar que un formulario se envíe al servidor cuando hay errores, ¿qué método usamos?",
+   "o": [
+    "setTimeout()",
+    "stopPropagation()",
+    "triggerEvent()",
+    "preventDefault()"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     72
+    ]
+   ]
+  },
+  {
+   "id": "cli-a9dd1f29",
+   "k": "d",
+   "s": "¿Qué tipo de evento se usa para agrupar múltiples nodos en el DOM?",
+   "o": [
+    "DOMNodeInserted",
+    "DOMNodeCreated",
+    "DOMSubtreeModified",
+    "DOMNodeRemoved"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     73
+    ]
+   ]
+  },
+  {
+   "id": "cli-56e05510",
+   "k": "d",
+   "s": "¿Qué método se usa para acceder a un elemento por su ID?",
+   "o": [
+    "getElementById()",
+    "getElementsByClassName()",
+    "querySelector()",
+    "getElementsByName()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     74
+    ]
+   ]
+  },
+  {
+   "id": "cli-91508786",
+   "k": "d",
+   "s": "¿Cuál es el método que permite añadir un nuevo nodo hijo al final de un nodo existente?",
+   "o": [
+    "insertBefore()",
+    "removeChild()",
+    "appendChild()",
+    "replaceChild()"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     75
+    ]
+   ]
+  },
+  {
+   "id": "cli-050fd972",
+   "k": "d",
+   "s": "¿Qué tipo de DOM se usa para documentos XML?",
+   "o": [
+    "JSON DOM",
+    "Core DOM",
+    "XML DOM",
+    "HTML DOM"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     76
+    ]
+   ]
+  },
+  {
+   "id": "cli-1d86ad96",
+   "k": "d",
+   "s": "¿Qué respuesta indica un estado 200 en la propiedad status de XMLHttpRequest?",
+   "o": [
+    "Redireccionado a otra página",
+    "La solicitud fue exitosa",
+    "No se encontró el recurso",
+    "Error del servidor",
+    "La solicitud falló"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     77
+    ]
+   ]
+  },
+  {
+   "id": "cli-78670c35",
+   "k": "d",
+   "s": "¿Cuál es el resultado de llamar al método abort() en XMLHttpRequest?",
+   "o": [
+    "Finaliza la conexión",
+    "Cancela la solicitud actual",
+    "Envía la solicitud nuevamente",
+    "Cierra el navegador",
+    "Recarga la página"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-ilerna-modelo-examen",
+     78
+    ]
+   ]
+  },
+  {
+   "id": "cli-6d82278d",
+   "k": "d",
+   "s": "¿Cuáles son los formatos de intercambio más importantes que utiliza XMLHttpRequest?",
+   "o": [
+    "Todas las opciones son correctas",
+    "XML",
+    "HTML",
+    "JSON"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     1
+    ],
+    [
+     "dwec-preguntas-examen",
+     35
+    ],
+    [
+     "dwec-2022",
+     95
+    ]
+   ]
+  },
+  {
+   "id": "cli-d502f571",
+   "k": "d",
+   "s": "El objeto XMLHttpRequest permite:",
+   "o": [
+    "Interacción y manipulación estática de la presentación",
+    "Intercambiar y manipular los datos, utilizando CSS",
+    "Intercambio síncrono de información",
+    "Intercambio asíncrono de información"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     2
+    ],
+    [
+     "dwec-preguntas-examen",
+     34
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     71
+    ],
+    [
+     "dwec-2022",
+     94
+    ]
+   ]
+  },
+  {
+   "id": "cli-844fdcb0",
+   "k": "d",
+   "s": "¿Qué significa el término AJAX?",
+   "o": [
+    "JavaScript Asíncrono y XML",
+    "Asíncrono JavaScript Atributo y XML",
+    "Ninguna es correcta",
+    "Asíncrono JavaScript Abstranct y XLM"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     3
+    ],
+    [
+     "dwec-preguntas-examen",
+     33
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     2
+    ],
+    [
+     "dwec-2022",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "cli-6a48c4e1",
+   "k": "d",
+   "s": "¿Cuál no es un tipo primitivo en JSON?",
+   "o": [
+    "Condicional",
+    "Booleano",
+    "Numérico",
+    "Cadena"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     4
+    ],
+    [
+     "dwec-preguntas-examen",
+     32
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     48
+    ],
+    [
+     "dwec-2022",
+     92
+    ]
+   ]
+  },
+  {
+   "id": "cli-1c139881",
+   "k": "d",
+   "s": "Cuando realizamos una petición asíncrona, esta pasará por una serie de estados (del 0 al 4). ¿En qué propiedad podemos obtener este estado?",
+   "o": [
+    "readyState",
+    "getRequestHeader",
+    "status",
+    "respondeStatus"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     5
+    ],
+    [
+     "dwec-preguntas-examen",
+     31
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     44
+    ],
+    [
+     "dwec-2022",
+     96
+    ]
+   ]
+  },
+  {
+   "id": "cli-f99a6eca",
+   "k": "d",
+   "s": "¿Qué se almacena en la variable en la siguiente instrucción?: var c = document.getElementsByTagName(\"input\")[2];",
+   "o": [
+    "El segundo elemento \"input\" que se encuentre en el documento.",
+    "Una lista con todos los elementos \"input\" que tengan tamaño 2.",
+    "Una lista con todos los elementos \"input\" cuyo \"value\" sea 2.",
+    "El tercer elemento \"input\" que se encuentre en el documento."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     6
+    ],
+    [
+     "dwec-preguntas-examen",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "cli-17988624",
+   "k": "d",
+   "s": "¿Cuántos tipos de nodos están especificados en el DOM?",
+   "o": [
+    "15 tipos",
+    "4 tipos",
+    "12 tipos",
+    "5 tipos"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-26",
+     7
+    ],
+    [
+     "dwec-preguntas-examen",
+     29
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     59
+    ]
+   ]
+  },
+  {
+   "id": "cli-2774b9d7",
+   "k": "d",
+   "s": "¿Qué se almacena en la variable en la siguiente instrucción?: var d = document.getElementById(\"td\")[1];",
+   "o": [
+    "El contenido del primer elemento \"td\" que encuentre.",
+    "Una lista con todos los \"td\" que contengan el valor \"1\".",
+    "El contenido del segundo elemento cuyo identificador sea \"td\" que encuentre.",
+    "Error, porque la instrucción no es correcta."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "cli-39b9974b",
+   "k": "d",
+   "s": "¿Qué nos permite realizar el método getElementsByTagName() en un formulario?",
+   "o": [
+    "Nos permite buscar a través de la etiqueta del formulario",
+    "Nos permite modificar el contenido de cada nombre del formulario",
+    "Nos permite modificar la información de un formulario por su Id",
+    "Ninguna es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     9
+    ],
+    [
+     "dwec-preguntas-examen",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "cli-50cc0ee7",
+   "k": "d",
+   "s": "¿Qué realiza la siguiente instrucción? document.getElementsByTagName(\"p\")[1].innerHTML = \"Hola\";",
+   "o": [
+    "Añade el texto \"Hola\" al contenido actual del primer elemento \"p\" del documento.",
+    "Modifica el contenido del segundo elemento \"p\" del documento y lo sustituye por \"Hola\".",
+    "Añade el texto \"Hola\" al contenido actual del segundo elemento \"p\" del documento.",
+    "Modifica el contenido del primer elemento \"p\" del documento y lo sustituye por \"Hola\"."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-26",
+     10
+    ],
+    [
+     "dwec-preguntas-examen",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "cli-639949c2",
+   "k": "d",
+   "s": "El método de envío GET combina todos los pares clave:valor dentro de la URL de la petición.",
+   "o": [
+    "Verdadero",
+    "Falso, eso no lo realizan ni el método POST ni el método GET",
+    "Falso, eso lo realiza el método POST",
+    "Verdadero, y además el método POST también actúa de la misma forma"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "cli-d95344b3",
+   "k": "d",
+   "s": "En un formulario:",
+   "o": [
+    "Tenemos el atributo type que indica el tipo de elemento",
+    "El atributo target identifica de forma única cada elemento",
+    "Ninguna de las otras opciones es correcta",
+    "El atributo checked está definido para todos los elementos"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     12
+    ],
+    [
+     "dwec-preguntas-examen",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "cli-096c080d",
+   "k": "d",
+   "s": "¿Qué atributos necesitamos en el <form> para poder enviar la información del formulario?",
+   "o": [
+    "Es necesario tener un atributo action, method y uno name",
+    "Es necesario tener un atributo action y uno method",
+    "Es necesario tener solamente un atributo action",
+    "Es necesario tener un atributo action y uno name"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-26",
+     13
+    ],
+    [
+     "dwec-preguntas-examen",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "cli-9671dd78",
+   "k": "d",
+   "s": "¿Cuáles son los métodos más utilizados en los formularios?",
+   "o": [
+    "Los métodos POST, APPLY y ATEND",
+    "Todos son correctas",
+    "Los métodos BLINK, BOLD y CALL",
+    "Los métodos POST, GET y HEAD"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     14
+    ],
+    [
+     "dwec-preguntas-examen",
+     22
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     18
+    ],
+    [
+     "dwec-2022",
+     70
+    ]
+   ]
+  },
+  {
+   "id": "cli-aba62b29",
+   "k": "d",
+   "s": "¿Qué valida la siguiente expresión regular? /^(\\d{1,2})[/](\\d{1,2})[/](\\d{3,4})$/",
+   "o": [
+    "Una fecha.",
+    "Un usuario de Twitter",
+    "Un número de teléfono.",
+    "Una dirección de correo electrónico."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     15
+    ],
+    [
+     "dwec-preguntas-examen",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "cli-767b8d28",
+   "k": "d",
+   "s": "¿Cuál de las siguientes es la forma correcta de acceder a un método?",
+   "o": [
+    "Cosa.metodo()",
+    "Cosa.metodo(1)",
+    "Cosa.metodo(\"hola\")",
+    "Todas pueden ser correctas dependiendo de la definición del método."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     16
+    ],
+    [
+     "dwec-preguntas-examen",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "cli-0578d29b",
+   "k": "d",
+   "s": "¿Qué palabra clave se utiliza para definir una función?",
+   "o": [
+    "function",
+    "object",
+    "create",
+    "new"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     17
+    ],
+    [
+     "dwec-preguntas-examen",
+     19
+    ],
+    [
+     "dwec-2022",
+     52
+    ]
+   ]
+  },
+  {
+   "id": "cli-1ed0612d",
+   "k": "d",
+   "s": "Indica qué funcionalidad tiene la propiedad length en los arrays:",
+   "o": [
+    "Nos indica el valor máximo dentro de un array de enteros",
+    "Devuelve el primer número del array",
+    "Nos devuelve el tipo de dato que hay dentro del array",
+    "Ninguna es correcta"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     18
+    ],
+    [
+     "dwec-preguntas-examen",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "cli-8a7b867c",
+   "k": "d",
+   "s": "¿Qué método se utiliza para eliminar el primer elemento de un array?",
+   "o": [
+    "first()",
+    "shift()",
+    "delete()",
+    "pop()"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-26",
+     19
+    ],
+    [
+     "dwec-preguntas-examen",
+     17
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     12
+    ],
+    [
+     "dwec-2022",
+     53
+    ]
+   ],
+   "h": "push() pone detras y devuelve nuevo tamaño\nunshift() pone delante y devuelve nuevo tamaño\n\npop() quita detrás y devuelve valor eliminado\nshift() quita delante y devuelve vallor eliminado"
+  },
+  {
+   "id": "cli-21c9ced5",
+   "k": "d",
+   "s": "Si se tiene un array llamado alimentos, ¿cómo se accede a su primer elemento?",
+   "o": [
+    "alimentos.top",
+    "alimentos[0]",
+    "alimentos[1]",
+    "alimentos.first"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-26",
+     20
+    ],
+    [
+     "dwec-preguntas-examen",
+     16
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     11
+    ],
+    [
+     "dwec-2022",
+     51
+    ]
+   ]
+  },
+  {
+   "id": "cli-eca627eb",
+   "k": "d",
+   "s": "¿Qué método del objeto Math utilizamos para el cálculo del valor aleatorio?",
+   "o": [
+    "random()",
+    "El objeto Math no dispone de ningún método para generar un valor aleatorio",
+    "aleat()",
+    "randomize()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     21
+    ],
+    [
+     "dwec-preguntas-examen",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "cli-1c64df26",
+   "k": "d",
+   "s": "¿Cuál de los siguientes métodos no viene incorporado en el objeto Math?",
+   "o": [
+    "floor",
+    "write",
+    "sqrt",
+    "ceil"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-26",
+     22
+    ],
+    [
+     "dwec-preguntas-examen",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "cli-7c2b2da8",
+   "k": "d",
+   "s": "¿Qué propiedades se deben establecer para controlar el tamaño de una ventana?",
+   "o": [
+    "top y left",
+    "resizable y size",
+    "width y height",
+    "frame y frameborder"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-26",
+     23
+    ],
+    [
+     "dwec-preguntas-examen",
+     13
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     43
+    ],
+    [
+     "dwec-2022",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "cli-e2ced53a",
+   "k": "d",
+   "s": "¿Cuál de los siguientes métodos no viene incorporado en el objeto String?",
+   "o": [
+    "multiply",
+    "charAt",
+    "concat",
+    "indexOf"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     24
+    ],
+    [
+     "dwec-preguntas-examen",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "cli-bba4f3d2",
+   "k": "d",
+   "s": "¿Cuál de las siguientes líneas de código es correcta?",
+   "o": [
+    "document.alert(\" ¡llerna Online! \");",
+    "document(\" ¡llerna Online! \");",
+    "document.write(\" ¡llerna Online! \");",
+    "document.write( ¡llerna Online! );"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-26",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "cli-7993fde2",
+   "k": "d",
+   "s": "¿Cuáles de los siguientes tipos de datos es un dato primitivo en JavaScript?",
+   "o": [
+    "Float",
+    "Function",
+    "Undefined",
+    "Class"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-26",
+     27
+    ],
+    [
+     "dwec-preguntas-examen",
+     9
+    ],
+    [
+     "dwec-2022",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "cli-a5557b42",
+   "k": "d",
+   "s": "¿Cuál de las siguientes afirmaciones sobre JavaScript es falsa?",
+   "o": [
+    "Modificar estilos y contenidos en los navegadores de forma estática",
+    "Procesar los datos antes de enviarlos en el formulario",
+    "Todas son ciertas",
+    "Proporcionar una interfaz amigable"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     28
+    ],
+    [
+     "dwec-preguntas-examen",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "cli-58b1d1fb",
+   "k": "d",
+   "s": "¿Cuál de los siguientes elementos no forma parte de la arquitectura del navegador?",
+   "o": [
+    "Motor del buscador",
+    "Motor de renderizado",
+    "Motor de criptografía",
+    "Interfaz de usuario"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "entorno-cliente-26",
+     29
+    ],
+    [
+     "dwec-preguntas-examen",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "cli-ec86eb47",
+   "k": "d",
+   "s": "¿Cuál de los siguientes fragmentos de código sería correcto para integrar código JavaScript en HTML?",
+   "o": [
+    "<script type=\"text/javascript\" src=\"js/mensaje.js\"></script>",
+    "<link rel=\"stylesheet\" href=\"mensaje.js\">",
+    "<style src=\"/js/mensaje.js\">",
+    "<h1 onclick=\"<script>alert(\"Prueba de JavaScript\");</script>\">"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     30
+    ],
+    [
+     "dwec-preguntas-examen",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "cli-df121bb1",
+   "k": "d",
+   "s": "Indica cuál de los siguientes lenguajes es del lado cliente:",
+   "o": [
+    "Perl",
+    "PHP",
+    "ASP",
+    "HTML"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "entorno-cliente-26",
+     31
+    ],
+    [
+     "dwec-preguntas-examen",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "cli-521d6394",
+   "k": "d",
+   "s": "¿Cuál de los siguientes elementos se presenta en la arquitectura modelo cliente-servidor?",
+   "o": [
+    "Plugins",
+    "Máquina cliente",
+    "Presentación",
+    "Programario"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "entorno-cliente-26",
+     32
+    ],
+    [
+     "dwec-preguntas-examen",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "cli-0224937c",
+   "k": "d",
+   "s": "¿El lenguaje JavaScript distingue entre mayúsculas y minúsculas?",
+   "o": [
+    "Distingue en todo el código JavaScript",
+    "Solamente en el código que se encuentre dentro de las etiquetas <body> y </body>",
+    "Solamente en el uso de las palabras clave",
+    "Solamente en el nombre de las variables"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     33
+    ],
+    [
+     "dwec-preguntas-examen",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "cli-2e6f0d5d",
+   "k": "d",
+   "s": "La utilización de la función eval() está recomendada para:",
+   "o": [
+    "Evaluar código JavaScript de una fuente segura",
+    "Solamente documentos XML, debido a que son los únicos que acepta",
+    "Evaluar código JavaScript de cualquier tipo de fuente",
+    "Solamente para compilar código JSON, debido a que es el único que acepta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     34
+    ],
+    [
+     "dwec-preguntas-examen",
+     7
+    ],
+    [
+     "dwec-2022",
+     91
+    ]
+   ]
+  },
+  {
+   "id": "cli-834ed556",
+   "k": "d",
+   "s": "¿Qué tipo de dato primitivo es la variable mi_variable en el siguiente código: ( var mi_variable; )",
+   "o": [
+    "Undefined",
+    "\"\"",
+    "Null",
+    "0"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "entorno-cliente-26",
+     35
+    ],
+    [
+     "dwec-preguntas-examen",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "cli-4a455542",
+   "k": "d",
+   "s": "¿Cuál de los siguientes comentarios es correcto en JavaScript?",
+   "o": [
+    "<!-- Comentario -->",
+    "/ Comentario",
+    "*/ Comentario */",
+    "// Comentario"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-preguntas-examen",
+     10
+    ],
+    [
+     "dwec-2022",
+     12
+    ],
+    [
+     "entorno-cliente-26",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "cli-03400454",
+   "k": "d",
+   "s": "¿Cuál de las siguientes líneas de código es correcta?",
+   "o": [
+    "document.alert(\"¡Ilerna Online!\");",
+    "document(\"¡Ilerna Online!\");",
+    "document.write(\"¡Ilerna Online!\");",
+    "document.write(¡Ilerna Online!);"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-preguntas-examen",
+     11
+    ],
+    [
+     "dwec-2022",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "cli-6446c549",
+   "k": "d",
+   "s": "El método de envío GET combina todos los pares clave:valor dentro de la URL de la petición:",
+   "o": [
+    "Verdadero, el método POST guarda dentro del cuerpo de la petición los pares clave:valor",
+    "Falso, eso no lo realizan ni el método POST ni el método GET",
+    "Falso, eso lo realiza el método POST",
+    "Verdadero, y además el método POST también actúa de la misma forma"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-preguntas-examen",
+     25
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     53
+    ]
+   ]
+  },
+  {
+   "id": "cli-0d2dfa34",
+   "k": "d",
+   "s": "¿Qué se almacena en la variable en la siguiente instrucción?\n\nvar d = document.getElementsById(\"td\")[1];",
+   "o": [
+    "El contenido del primer elemento “td” que encuentre",
+    "La lista con todos los “td” que contengan el valor “1”",
+    "El contenido del segundo elemento cuyo identificador sea “td” que encuentre",
+    "Error, porque la instrucción no es correcta"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-preguntas-examen",
+     28
+    ]
+   ]
+  },
+  {
+   "id": "cli-2790456c",
+   "k": "d",
+   "s": "Cómo referenciar a la propiedad:",
+   "o": [
+    "Cosa.propiedad",
+    "Cosa.nombre",
+    "Cosa.propiedad{}",
+    "Cosa.propiedad()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     1
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     58
+    ]
+   ]
+  },
+  {
+   "id": "cli-c6c1bfac",
+   "k": "d",
+   "s": "La utilización de una función eval() está recomendada para:",
+   "o": [
+    "Solamente documentos XML, debido a que son los únicos que acepta.",
+    "Evaluar código JavaScript de una fuente segura.",
+    "Solamente para compilar código JSON, debido a que es el único que acepta.",
+    "Es una manera fácil y segura de interpretar código JavaScript."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     3
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "cli-7bdc4aa5",
+   "k": "d",
+   "s": "¿Cuál de los siguientes métodos es un método del objeto String?",
+   "o": [
+    "concat()",
+    "count()",
+    "ceil()",
+    "abs()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     4
+    ],
+    [
+     "dwec-2022",
+     28
+    ]
+   ]
+  },
+  {
+   "id": "cli-ad61aebc",
+   "k": "d",
+   "s": "En el siguiente código, ¿qué devolverá la función typeof?",
+   "o": [
+    "Null",
+    "Undefined",
+    "String",
+    "Number"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     5
+    ]
+   ],
+   "img": "img/936479_0.jpg"
+  },
+  {
+   "id": "cli-0a9a75db",
+   "k": "d",
+   "s": "¿Con qué caracter finaliza una instrucción en JavaScript?",
+   "o": [
+    "</script>",
+    "dos puntos (:)",
+    "punto y coma (;)"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "cli-8414a9f0",
+   "k": "d",
+   "s": "Indica qué funcionalidad tiene la propiedad length en los arrays:",
+   "o": [
+    "Nos indica el valor máximo dentro de un array de enteros.",
+    "Ninguna de las anteriores.",
+    "Nos devuelve el tipo de dato que hay dentro del array."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "cli-d38dc521",
+   "k": "d",
+   "s": "En un formulario, ¿qué es action?",
+   "o": [
+    "Indica si debe valorarse o no la validez del formulario.",
+    "Identifica el atributo name del formulario.",
+    "Indica el método a utilizar a la hora de enviar el formulario.",
+    "La dirección donde se enviará la petición."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     8
+    ],
+    [
+     "dwec-2022",
+     66
+    ]
+   ]
+  },
+  {
+   "id": "cli-30da73c7",
+   "k": "d",
+   "s": "Se puede establecer una ventana que no contenga las barras de desplazamiento si se establece:",
+   "o": [
+    "scrollbar = '1'",
+    "toolbar = '0'",
+    "toolbar = '1'",
+    "scrollbar = '0'"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "cli-1acdc48d",
+   "k": "d",
+   "s": "^([0-2][0-9]|3[0-1])(\\/|-)(0[1-9]|1[0-2])\\2(\\d{4})$",
+   "o": [
+    "mm,dd,aa",
+    "dd,aaaa,mm",
+    "dd,mm,aaaa"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "cli-6e3977bc",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones corresponde con un elemento del DOM?",
+   "o": [
+    "tr",
+    "tbody",
+    "Todas las opciones son correctas.",
+    "p"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     13
+    ],
+    [
+     "dwec-2022",
+     61
+    ]
+   ]
+  },
+  {
+   "id": "cli-cd391186",
+   "k": "d",
+   "s": "¿Qué es la indexación en base 0?",
+   "o": [
+    "El índice del primer elemento va a empezar en el que seleccionemos.",
+    "El primer elemento del array empieza en la posición 0, es decir, tiene el índice 0.",
+    "El primer elemento del array empieza en el índice 1."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     14
+    ],
+    [
+     "dwec-2022",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "cli-78961990",
+   "k": "d",
+   "s": "¿Qué tecnologías utiliza AJAX?",
+   "o": [
+    "HTTP.",
+    "XML.",
+    "Todas son utilizadas en AJAX.",
+    "JavaScript."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "cli-0a77d9e5",
+   "k": "d",
+   "s": "¿Qué devuelve el siguiente código?",
+   "o": [
+    "3",
+    "2",
+    "1",
+    "azul"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     16
+    ]
+   ],
+   "img": "img/936479_1.jpg"
+  },
+  {
+   "id": "cli-d2418bfd",
+   "k": "d",
+   "s": "¿Cuál de las siguientes funciones es usada para llamar a funciones del objeto padre?",
+   "o": [
+    "extend",
+    "propierty",
+    "return",
+    "super"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "cli-158c46e0",
+   "k": "d",
+   "s": "Coloca la opción correcta en el ESPACIO_1.",
+   "o": [
+    "new XMLHttpRequest();",
+    "\"index.aspx\"",
+    "open",
+    "send"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     20
+    ]
+   ],
+   "img": "img/936479_11.jpg"
+  },
+  {
+   "id": "cli-bf335055",
+   "k": "d",
+   "s": "Indica qué resultado devolverá la alerta:",
+   "o": [
+    "Online",
+    "16",
+    "Error",
+    "Ilerna"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     21
+    ]
+   ],
+   "img": "img/936479_3.jpg"
+  },
+  {
+   "id": "cli-a5bfbc8e",
+   "k": "d",
+   "s": "¿Qué devuelve el siguiente código?",
+   "o": [
+    "array1",
+    "['rojo', 'azul', 'verde']",
+    "error",
+    "[1, 2, 3]"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     22
+    ]
+   ],
+   "img": "img/936479_4.jpg"
+  },
+  {
+   "id": "cli-78814f3c",
+   "k": "d",
+   "s": "Se puede obtener el valor de PI mediante:",
+   "o": [
+    "Math.pi()",
+    "Math.(pi)",
+    "Math.3,14",
+    "Math.PI"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "cli-07553cb4",
+   "k": "d",
+   "s": "Propiedad para que no salga la barra de desplazamiento en una ventana:",
+   "o": [
+    "scrollbar = 0",
+    "scrollbar = 1"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "cli-899a6956",
+   "k": "d",
+   "s": "La utilización de librerías al programar con AJAX:",
+   "o": [
+    "Es aconsejable, aunque actualmente no existen librerías confiables.",
+    "Ninguna respuesta es correcta.",
+    "No es obligatorio, aunque se ahorra bastante tiempo y código.",
+    "Está completamente prohibido."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     25
+    ],
+    [
+     "dwec-2022",
+     86
+    ]
+   ]
+  },
+  {
+   "id": "cli-1c91286d",
+   "k": "d",
+   "s": "¿Qué válida la siguiente expresión regular? ^@?(\\w){1,15}$",
+   "o": [
+    "Una dirección de correo electrónico.",
+    "Un número de teléfono.",
+    "Una fecha.",
+    "Un usuario de Twitter."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "cli-c2ef7e64",
+   "k": "d",
+   "s": "Atributos necesarios en un formulario:",
+   "o": [
+    "Action, method y name.",
+    "Action y method.",
+    "POST."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "cli-692e6f50",
+   "k": "d",
+   "s": "En la operación A+B, ¿qué son A y B?",
+   "o": [
+    "Segmentos.",
+    "Operandos.",
+    "Sumatorios.",
+    "Variables."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     28
+    ]
+   ]
+  },
+  {
+   "id": "cli-e0e477d2",
+   "k": "d",
+   "s": "Siempre que usemos jQuery deberemos usar la siguiente instrucción:",
+   "o": [
+    "$(document).finish(function()(...));",
+    "$(document.ready) = function()(...));",
+    "$(document).function().ready(...));",
+    "$(document).ready(function()(...));"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "cli-05b517fc",
+   "k": "d",
+   "s": "¿Cómo se llama a un script externo en HTML?",
+   "o": [
+    "<h2=\"script.js\"></script>",
+    "<link real=\"script\" href=\"script.js\">",
+    "<import src=\"script.js\"></import>",
+    "<script src=\"script.js\"></script>"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     30
+    ]
+   ],
+   "h": "Esta ha entrado con otras opciones a las que mencionamos, siendo verdadera la de script. En el resto había opciones como h2, img src, etc."
+  },
+  {
+   "id": "cli-ac4c7f8f",
+   "k": "d",
+   "s": "¿Qué hay dentro de var?\n\nvar almacen=document.getElementByClassName(\"rojo\")",
+   "o": [
+    "...",
+    "...",
+    "Todos los elementos con una clase \"rojo\" definida.",
+    "El contenido de todos los elementos con una clase \"rojo\" definida."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     31
+    ]
+   ],
+   "h": "No se saben cuáles son las otras dos opciones, pero la correcta es la que se marca."
+  },
+  {
+   "id": "cli-22b4ceff",
+   "k": "d",
+   "s": "¿Cuál es una palabra reservada en JavaScript?",
+   "o": [
+    "case",
+    "make",
+    "count",
+    "letOf"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     32
+    ]
+   ]
+  },
+  {
+   "id": "cli-208be6d3",
+   "k": "d",
+   "s": "¿Qué realiza este código?",
+   "o": [
+    "Cambia el color del fondo de \"examen5\" mientras pasas por encima.",
+    "Cambia el color del fondo de \"final2\" mientras pasas por encima de examen5.",
+    "Cambia el color del fondo de examen5 cuando pasas el ratón por encima.",
+    "Error."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     33
+    ]
+   ],
+   "img": "img/936479_5.jpg"
+  },
+  {
+   "id": "cli-d73ab310",
+   "k": "d",
+   "s": "¿Qué realiza el siguiente código?",
+   "o": [
+    "Da error.",
+    "Al pulsar sobre el elemento \"examen\" incrementa el tamaño de la letra y permite volver a hacerlo.",
+    "Al pulsar sobre el elemento \"examen\" incrementa el tamaño de la letra e impide volver a hacerlo.",
+    "Cada vez que pulsamos sobre el elemento \"examen\" aumenta el tamaño de la letra."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     34
+    ]
+   ],
+   "img": "img/936479_6.jpg"
+  },
+  {
+   "id": "cli-cde8b388",
+   "k": "d",
+   "s": "¿Qué formato valida esta expresión? (0?1-9]|[12][0-9]|3[01])[\\/\\-[\\/\\-]\\d{4}",
+   "o": [
+    "yyyy/mm/dd",
+    "mm/dd/yy",
+    "dd/mm/yyyy",
+    "dd/mm/yy"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     35
+    ]
+   ]
+  },
+  {
+   "id": "cli-696dab84",
+   "k": "d",
+   "s": "Indica qué resultado devolverá la alerta:",
+   "o": [
+    "Error",
+    "Online",
+    "16",
+    "Ilerna"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     36
+    ]
+   ],
+   "img": "img/936479_7.jpg"
+  },
+  {
+   "id": "cli-bf5ea12a",
+   "k": "d",
+   "s": "Indica qué resultado devolverá la alerta:",
+   "o": [
+    "Ilerna",
+    "Error",
+    "16",
+    "Online"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     37
+    ]
+   ],
+   "img": "img/936479_8.jpg"
+  },
+  {
+   "id": "cli-1b3253d8",
+   "k": "d",
+   "s": "¿Qué imprime el siguiente código?",
+   "o": [
+    "1, 2 y 3",
+    "1 y 3",
+    "1",
+    "Da error"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     38
+    ]
+   ],
+   "img": "img/936479_9.jpg"
+  },
+  {
+   "id": "cli-2904be38",
+   "k": "d",
+   "s": "¿Qué mostrará por consola?",
+   "o": [
+    "uno",
+    "dos",
+    "tres",
+    "catorce"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     39
+    ]
+   ],
+   "img": "img/936479_10.jpg"
+  },
+  {
+   "id": "cli-a6b10e80",
+   "k": "d",
+   "s": "Para poder llamar a la función mensaje desde el input, ¿cuál de las siguientes opciones añadiremos dentro del onclick?",
+   "o": [
+    "mensaje()",
+    "alert()",
+    "alert(mensaje)",
+    "function mensaje()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     40
+    ]
+   ],
+   "img": "img/936479_12.jpg"
+  },
+  {
+   "id": "cli-c7ab828d",
+   "k": "d",
+   "s": "¿Qué hace getElementsByTagName(\"p)[1].innerHTML = \"Hola\";?",
+   "o": [
+    "Cambia el texto del segundo elemento del párrafo por \"Hola\".",
+    "Añade al segundo elemento párrafo \"Hola\".",
+    "Cambia el texto del primer elemento párrafo por \"Hola\".",
+    "Añade al primer elemento párrafo \"Hola\"."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "cli-80e786d8",
+   "k": "d",
+   "s": "¿Cuál es una forma correcta de crear un array?",
+   "o": [
+    "var nombres = [];",
+    "var colores = new Array(10);",
+    "var colores = new Array();",
+    "Todas las opciones son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     42
+    ],
+    [
+     "dwec-2022",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "cli-64334fe6",
+   "k": "d",
+   "s": "Los formatos de intercambio utilizados por XMLHttpRequest podemos resumirlos en:",
+   "o": [
+    "CSS, HTML, Texto Binario, Datos de Texto.",
+    "CSS, HTML, Java, Texto Binario, Datos de Texto.",
+    "Ninguna es correcta.",
+    "CSS, HTML, Java, Texto Binario."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     45
+    ],
+    [
+     "dwec-2022",
+     99
+    ]
+   ]
+  },
+  {
+   "id": "cli-60eadc7a",
+   "k": "d",
+   "s": "Dado el siguiente array: var colores = [\"rojo\", \"azul\", \"verde\"];\n¿Cómo conseguiremos mostrar el color azul?",
+   "o": [
+    "colores[1]",
+    "colores[0]",
+    "colores[azul]",
+    "colores[2]"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     46
+    ],
+    [
+     "dwec-2022",
+     42
+    ]
+   ]
+  },
+  {
+   "id": "cli-eaef826b",
+   "k": "d",
+   "s": "¿Qué evento se produce cuando soltamos el botón del ratón que previamente se había pulsado?",
+   "o": [
+    "onclick",
+    "onmousedown",
+    "onmouseup",
+    "onmouseover"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     47
+    ],
+    [
+     "dwec-2022",
+     65
+    ]
+   ]
+  },
+  {
+   "id": "cli-7a2892c3",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones es válida para completar el hueco Nº3?",
+   "o": [
+    "url",
+    "send",
+    "false",
+    "ssql"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     49
+    ]
+   ],
+   "img": "img/936479_13.jpg"
+  },
+  {
+   "id": "cli-7425eabf",
+   "k": "d",
+   "s": "¿Qué válida la siguiente expresión regular? (\\+34|0034|34)?[ -]*(6|7)[ -]*([0-9][ -]*){8}",
+   "o": [
+    "Un número de teléfono.",
+    "Una fecha.",
+    "Un usuario de Twitter.",
+    "Un email."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     51
+    ]
+   ]
+  },
+  {
+   "id": "cli-b7b21150",
+   "k": "d",
+   "s": "¿Qué imprime el siguiente código?",
+   "o": [
+    "Resultado: hola",
+    "Resultado: que",
+    "Resultado: tal",
+    "Ninguna es correcta."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     52
+    ]
+   ],
+   "img": "img/936479_14.jpg"
+  },
+  {
+   "id": "cli-7b8ac94a",
+   "k": "d",
+   "s": "Enlaza los distintos tipos de eventos con su definición: se originan cuando el usuario hace uso del ratón para realizar una acción.",
+   "o": [
+    "Eventos de ratón.",
+    "Eventos de teclado.",
+    "Eventos HTML.",
+    "Eventos DOM."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "cli-b1589c71",
+   "k": "d",
+   "s": "Enlaza los distintos tipos de eventos con su definición: se originan cuando hay algún cambio en la página del navegador.",
+   "o": [
+    "Eventos de ratón.",
+    "Eventos de teclado.",
+    "Eventos HTML.",
+    "Eventos DOM."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     55
+    ]
+   ]
+  },
+  {
+   "id": "cli-d1ba901a",
+   "k": "d",
+   "s": "Enlaza los distintos tipos de eventos con su definición: se originan cuando hay algún cambio en la estructura de la página.",
+   "o": [
+    "Eventos de ratón.",
+    "Eventos de teclado.",
+    "Eventos HTML.",
+    "Eventos DOM."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     56
+    ]
+   ]
+  },
+  {
+   "id": "cli-32c4ebea",
+   "k": "d",
+   "s": "Enlaza los distintos tipos de eventos con su definición: se originan cuando el usuario pulsa alguna tecla.",
+   "o": [
+    "Eventos de ratón.",
+    "Eventos de teclado.",
+    "Eventos HTML.",
+    "Eventos DOM."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     57
+    ]
+   ]
+  },
+  {
+   "id": "cli-a02d01b9",
+   "k": "d",
+   "s": "¿Cuál de las siguientes declaraciones es correcta?",
+   "o": [
+    "Cosa.metodo()",
+    "Cosa.metodo(100)",
+    "Cosa.metodo(\"hola\")",
+    "Todas son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "cli-efd4522a",
+   "k": "d",
+   "s": "Según estas variables, ¿cuál de las siguientes no es false?\na = 10, b = \"10\", c = 20, d = \"40\"",
+   "o": [
+    "a == c",
+    "a == b",
+    "b === d",
+    "a === b"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     61
+    ]
+   ]
+  },
+  {
+   "id": "cli-cab081ee",
+   "k": "d",
+   "s": "Según estas variables, ¿cuál de las siguientes es false?\na = 10, b = \"10\", c = 20, d = \"20\"",
+   "o": [
+    "c == d",
+    "a == b",
+    "Ninguna es falsa.",
+    "a === b"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     62
+    ]
+   ]
+  },
+  {
+   "id": "cli-4add2578",
+   "k": "d",
+   "s": "Los nodos de tipo Element:",
+   "o": [
+    "No tienen nodo hijo.",
+    "No son nodos de tipo etiqueta.",
+    "Necesitan un nodo de tipo texto para mostrar algún valor.",
+    "Son los únicos que pueden contener los atributos y los únicos del que pueden derivar otros nodos."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     63
+    ]
+   ]
+  },
+  {
+   "id": "cli-24749f43",
+   "k": "d",
+   "s": "¿Qué imprime por pantalla este código?",
+   "o": [
+    "respuesta1",
+    "respuesta2",
+    "respuesta3",
+    "Error."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     64
+    ]
+   ],
+   "img": "img/936479_15.jpg"
+  },
+  {
+   "id": "cli-e4dca02e",
+   "k": "d",
+   "s": "¿Qué realiza este código?",
+   "o": [
+    "Siempre muestra el mensaje \"Respuesta 1\".",
+    "Siempre muestra el mensaje \"Respuesta 2\"",
+    "Valida si el formulario recibe números o no.",
+    "Valida si el formulario recibe argumentos o no."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     65
+    ]
+   ],
+   "img": "img/936479_16.jpg"
+  },
+  {
+   "id": "cli-bebf0e4f",
+   "k": "d",
+   "s": "¿Qué muestra por pantalla este código?",
+   "o": [
+    "Respuesta 1",
+    "Respuesta 2"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     66
+    ]
+   ],
+   "img": "img/936479_17.jpg"
+  },
+  {
+   "id": "cli-0ab490c3",
+   "k": "d",
+   "s": "¿Cuál es la funcionalidad del método getResponseHeader() del objeto XMLHttpRequest?",
+   "o": [
+    "Recibe la información específica de la cabecera.",
+    "Devuelve la información específica de la cabecera.",
+    "Devuelve los metadatos de XML.",
+    "Todas son correctas."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     67
+    ]
+   ]
+  },
+  {
+   "id": "cli-0efda184",
+   "k": "d",
+   "s": "Rellena el hueco en blanco del siguiente código:",
+   "o": [
+    "this.",
+    "var.",
+    "new",
+    ".this"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     68
+    ]
+   ],
+   "img": "img/936479_18.jpg"
+  },
+  {
+   "id": "cli-c94d7e00",
+   "k": "d",
+   "s": "Los formularios de intercambio utilizados por XMLHttpRequest podemos resumirlos en:",
+   "o": [
+    "CSS, HTML, Texto Binario, Datos de Texto.",
+    "CSS, HTML, JAVA, Texto Binario, Datos de Texto.",
+    "CSS, HTML, JAVA, Texto Binario.",
+    "Ninguna es correcta."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     69
+    ]
+   ]
+  },
+  {
+   "id": "cli-da66db17",
+   "k": "d",
+   "s": "¿Qué imprime el siguiente código?",
+   "o": [
+    "Undefined",
+    "Null",
+    "Number",
+    "String"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     70
+    ]
+   ],
+   "img": "img/936479_19.jpg"
+  },
+  {
+   "id": "cli-4dc33feb",
+   "k": "d",
+   "s": "¿Cuál de los siguientes métodos permite identificar un elemento de forma única?",
+   "o": [
+    "getElementByTagName",
+    "getElementsByClass",
+    "getElementById",
+    "getIdElement"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     72
+    ],
+    [
+     "dwec-2022",
+     37
+    ]
+   ]
+  },
+  {
+   "id": "cli-ced6f5d2",
+   "k": "d",
+   "s": "Los eventos HTML:",
+   "o": [
+    "Son todos los eventos que existen.",
+    "Son todos los eventos que actúan cuando hay cambios en la ventana del navegador.",
+    "Estos eventos no se producen en el objeto Window.",
+    "Submit no es un evento HTML."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     73
+    ]
+   ]
+  },
+  {
+   "id": "cli-d0608d3d",
+   "k": "d",
+   "s": "¿Qué tipo de variable es var mi_variable;?",
+   "o": [
+    "null",
+    "undefined",
+    "string",
+    "number"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     74
+    ]
+   ]
+  },
+  {
+   "id": "cli-6c0e5cde",
+   "k": "d",
+   "s": "Selecciona el siguiente método del objeto Math: devuelve el número x, redondeando a la baja hasta el anterior entero.",
+   "o": [
+    "abs(x)",
+    "floor(x)",
+    "ceil(x)",
+    "pow(x,y)"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     75
+    ]
+   ]
+  },
+  {
+   "id": "cli-76f6dfbf",
+   "k": "d",
+   "s": "Selecciona el siguiente método del objeto Math: devuelve el número x, redondeando al alta hasta el siguiente entero.",
+   "o": [
+    "abs(x)",
+    "floor(x)",
+    "ceil(x)",
+    "pow(x,y)"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     76
+    ]
+   ]
+  },
+  {
+   "id": "cli-de9def26",
+   "k": "d",
+   "s": "Selecciona el siguiente método del objeto Math: devuelve el valor absoluto de x.",
+   "o": [
+    "abs(x)",
+    "floor(x)",
+    "ceil(x)",
+    "pow(x,y)"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     77
+    ]
+   ]
+  },
+  {
+   "id": "cli-55bb7068",
+   "k": "d",
+   "s": "Selecciona el siguiente método del objeto Math: devuelve el resultado del número x elevado al valor indicado por y.",
+   "o": [
+    "abs(x)",
+    "floor(x)",
+    "ceil(x)",
+    "pow(x,y)"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     78
+    ]
+   ]
+  },
+  {
+   "id": "cli-55d341e6",
+   "k": "d",
+   "s": "¿Qué realiza este código?",
+   "o": [
+    "Valida si el <input> es o no un número.",
+    "Valida si el <input> tiene o no contenido.",
+    "Independientemente del valor introducido, siempre muestra Respuesta 2.",
+    "Independientemente del valor introducido, siempre muestra Respuesta 1."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     79
+    ]
+   ],
+   "img": "img/936479_20.jpg"
+  },
+  {
+   "id": "cli-7c4959a1",
+   "k": "d",
+   "s": "Marca la respuesta correcta sobre JavaScript:",
+   "o": [
+    "Controla los plugins y applets de Java.",
+    "(...algo de marcos de navegación, no la recordamos bien...)",
+    "Proporcionar una interfaz amigable.",
+    "Todas son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "cli-10605a7d",
+   "k": "d",
+   "s": "Marca la respuesta falsa sobre JavaScript:",
+   "o": [
+    "Modificar los estilos y el contenido de forma estática.",
+    "Controlar los plugins y applets de Java.",
+    "Proporcionar una interfaz amigable.",
+    "Todas son ciertas."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     81
+    ]
+   ]
+  },
+  {
+   "id": "cli-c347a813",
+   "k": "d",
+   "s": "Rellena el ESPACIO 2:",
+   "o": [
+    "len",
+    "asignatura",
+    "cadena",
+    "db"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     82
+    ]
+   ],
+   "img": "img/936479_21.jpg"
+  },
+  {
+   "id": "cli-5cc8cb7f",
+   "k": "d",
+   "s": "Rellena el ESPACIO 1:",
+   "o": [
+    "connect",
+    "trans",
+    "connection",
+    "transaction"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     83
+    ]
+   ],
+   "img": "img/936479_21.jpg"
+  },
+  {
+   "id": "cli-70e4d71a",
+   "k": "d",
+   "s": "¿Qué imprime el siguiente código?",
+   "o": [
+    "Respuesta 1",
+    "Respuesta 2",
+    "El código da error.",
+    "Ninguna es correcta."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     84
+    ]
+   ],
+   "img": "img/936479_22.jpg"
+  },
+  {
+   "id": "cli-c28f3f5d",
+   "k": "d",
+   "s": "Según estas variables, ¿cuál de las siguientes es false?\na = \"20\", b = 20, c = \"tres\", d = \"cuarenta\"",
+   "o": [
+    "a == b",
+    "a === b",
+    "d > a",
+    "c < d"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     85
+    ]
+   ]
+  },
+  {
+   "id": "cli-c5a69abb",
+   "k": "d",
+   "s": "¿Cuál de los siguientes no es un lenguaje de programación en entorno cliente?",
+   "o": [
+    "PHP",
+    "JavaScript",
+    "VBScript",
+    "HTML"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     86
+    ]
+   ]
+  },
+  {
+   "id": "cli-0f5c1d28",
+   "k": "d",
+   "s": "¿Cuál de las siguientes variables es una variables de tipo booleano?",
+   "o": [
+    "var miVariable = \"true\";",
+    "var miVariable = 12;",
+    "var miVariable = null;",
+    "var miVariable = true;"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "cli-ad8d5017",
+   "k": "d",
+   "s": "Devuelve la longitud de la cadena",
+   "o": [
+    "length",
+    "charAt()",
+    "concat()",
+    "indexOf()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "cli-1260663e",
+   "k": "d",
+   "s": "En los lenguajes de programación, disponemos de bucles y sentencias que nos permiten controlar el flujo de ejecución de un programa dado. Estas instrucciones se denominan \"Estructuras de Control\".\nLas primeras estructuras actúan de una forma u otra dependiendo de la comprobación de una condición.",
+   "o": [
+    "Estructuras condicionales",
+    "Estructuras iterativas (bucles)",
+    "Estructuras repetitivas"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "cli-26991b90",
+   "k": "d",
+   "s": "Cadena que contiene la versión del client",
+   "o": [
+    "appCodeName",
+    "appName",
+    "appVersion",
+    "cookieEnabled"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "cli-22099831",
+   "k": "d",
+   "s": "Cadena que contiene el nombre de dominio del servidor que cargó el documento.",
+   "o": [
+    "cookie",
+    "domain",
+    "lastModified",
+    "readyState"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "cli-052f0bea",
+   "k": "d",
+   "s": "Devuelve la fecha y hora de la última\nmodificación del documento",
+   "o": [
+    "lastModified",
+    "cookie",
+    "domain",
+    "readyState"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "cli-94ec4d2f",
+   "k": "d",
+   "s": "Las marcas <script> </script> y el atributo type indicar el tipo de lenguaje que estamos utilizando:\n\n¿Entre qué etiquetas podemos colocar estas marcas?\n\n1- <p></p>\n2-<meta></meta>\n3-<title></title>\n4-<head></head>",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     8
+    ]
+   ],
+   "h": "El elemento SCRIPT coloca un script dentro de un documento. Este elemento puede aparecer cualquier número de veces en el HEAD o en el BODY de un documento HTML. El script puede estar definido dentro de los contenidos del elemento SCRIPT o en un fichero externo."
+  },
+  {
+   "id": "cli-466df81b",
+   "k": "d",
+   "s": "Las marcas <script> </script> y el atributo type indicar el tipo de lenguaje que estamos utilizando:\n\n¿Entre qué etiquetas podemos colocar estas marcas?\n\n1- <p></p>\n2-<meta></meta>\n3-<body></body>\n4-<title></title>",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     9
+    ]
+   ],
+   "h": "El elemento SCRIPT coloca un script dentro de un documento. Este elemento puede aparecer cualquier número de veces en el HEAD o en el BODY de un documento HTML. El script puede estar definido dentro de los contenidos del elemento SCRIPT o en un fichero externo."
+  },
+  {
+   "id": "cli-74079f8a",
+   "k": "d",
+   "s": "Dado el siguiente código:\n\n¿Qué valor tendremos en la variable \"a\" cuando finalice el do while?",
+   "o": [
+    "3",
+    "No sale del bucle",
+    "5",
+    "4"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     10
+    ]
+   ],
+   "img": "img/623881_1.jpg"
+  },
+  {
+   "id": "cli-adbc12e2",
+   "k": "d",
+   "s": "Cuantas repeticiones realizara la siguiente estructura repetitiva:",
+   "o": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     11
+    ]
+   ],
+   "img": "img/623881_2.jpg"
+  },
+  {
+   "id": "cli-ca4b9f94",
+   "k": "d",
+   "s": "Una de las funciones para convertir una cadena de caracteres en datos numéricos es: parseInt().\n\nQué resultado obtendremos si aplicamos: parseInt(\"98.76\");",
+   "o": [
+    "99",
+    "98.8",
+    "98.7",
+    "98"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "cli-7340ab5c",
+   "k": "d",
+   "s": "Para verificar si dos operandos son iguales y del mismo tipo, ¿qué comparador utilizaremos?",
+   "o": [
+    "!==",
+    "===",
+    "=",
+    "=="
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "cli-1ebc126d",
+   "k": "d",
+   "s": "¿Qué tipo de dato primitivo es la variable mi_variable?\n\nvar mi_variable = 2",
+   "o": [
+    "Number",
+    "String",
+    "Boolean",
+    "Undefined"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "cli-a7653d11",
+   "k": "d",
+   "s": "Cual de las siguientes opciones no corresponde con una palabra reservada:",
+   "o": [
+    "Case",
+    "Count",
+    "Super",
+    "This"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "cli-c2496fe8",
+   "k": "d",
+   "s": "Si pretendemos declarar una constante que solamente permita lectura, ¿qué declaración utilizaremos?",
+   "o": [
+    "private",
+    "var",
+    "const",
+    "let"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "cli-c9bc46e3",
+   "k": "d",
+   "s": "Para poder llamar a la función mensaje desde el input, ¿cuál de las siguientes opciones añadiremos dentro del onclick?",
+   "o": [
+    "mensaje()",
+    "alert(mensaje)",
+    "function mensaje()",
+    "alert()"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     20
+    ]
+   ],
+   "img": "img/623881_3.jpg"
+  },
+  {
+   "id": "cli-d8709147",
+   "k": "d",
+   "s": "Las estructuras condicionales, como su nombre indica, sirven para condicionar el resultado que vamos a devolver, según la condición que se cumpla, entraremos en un bloque de código o en otro.\n\nIndica que resultado devolverá las siguientes estructuras condicionales:",
+   "o": [
+    "Online",
+    "Ilerna",
+    "Error",
+    "16"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     21
+    ]
+   ],
+   "img": "img/623881_4.jpg"
+  },
+  {
+   "id": "cli-2715108f",
+   "k": "d",
+   "s": "Indica la sintaxis correcta para escribir una instrucción IF que\nejecute algún código si \" i \" no es igual a 5:",
+   "o": [
+    "if i =! 5 then",
+    "if (i <> 5)",
+    "if (i != 5)",
+    "if i <> 5"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "cli-c6ff17db",
+   "k": "d",
+   "s": "Indica la sintaxis de JavaScript correcta para modificar el contenido HTML que se muestra a continuación:\n\n<p id = \"demo\"> Ilerna Online </p>",
+   "o": [
+    "#demo.innerHTML = \"Centro FP Online\";",
+    "document.getElementById(\"demo\").innerHTML = \"Centro FP Online\";",
+    "document.getElement(\"p\").innerHTML = \"Centro FP Online\";",
+    "document.getElementByName(\"p\").innerHTML = \"Centro FP Online\";"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "cli-2ab8062b",
+   "k": "d",
+   "s": "¿Cómo se escribe correctamente una declaración IF en JavaScript?",
+   "o": [
+    "if i = 5",
+    "if i == 5 then",
+    "if i = 5 then",
+    "if (i == 5)"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "cli-680cf598",
+   "k": "d",
+   "s": "Las estructuras iterativas ejecutan una serie de instrucciones de forma repetida.\n\nExisten distintas formas de declarar las instrucciones de estas estructuras, las cuales van a operar de la misma forma, el factor diferencial de cada forma va a ser el condicional que haga terminar la repetición.\n\nSeñala cuantas veces mostrará el valor \"i\" por pantalla:\n\nvar i = 0;\nfor(; i < 5; i++) {\ndocument.write(i++);\n}",
+   "o": [
+    "02",
+    "01234",
+    "0124",
+    "024"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "cli-3de24d12",
+   "k": "d",
+   "s": "¿Cuál de los siguientes fragmentos de código sería correcto para integrar código JavaScript en HTML?",
+   "o": [
+    "<script rel=\"archivo.js\"></script>",
+    "<import file=\"archivo.js\"</script>",
+    "<script src=\"archivo.js\"></script>",
+    "<link href=\"archivo.js\" />"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "cli-a6294b95",
+   "k": "d",
+   "s": "Las estructuras condicionales, como su nombre indica, sirven para condicionar el resultado que vamos a devolver, según la condición que se cumpla, entraremos en un bloque de código o en otro.\n\nIndica que resultado devolverá las siguientes estructuras condicionales:\n\nvar a = 16;\nif (a > 0 && a < 15) {\nalert(\"Ilerna\");\n} else {\nalert(\"Online\");\n}",
+   "o": [
+    "16",
+    "Online",
+    "Ilerna",
+    "Error"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "cli-1221f15a",
+   "k": "d",
+   "s": "Indica que resultado nos va a devolver la siguiente estructura condicional:\n\nvar a = 3;\nswitch (a) {\ncase 0:\ndía = \"Lunes\";\nbreak;\ncase 1:\ndía = \"Martes\";\nbreak;\ncase 2:\ndía = \"Miércoles\";\nbreak;\ncase 3:\ndía = \"Jueves\";\nbreak;\ncase 4:\ndía = \"Viernes\";\nbreak;\ncase 5:\ndía = \"Sábado\";\nbreak;\ncase 6:\ndía = \"Domingo\";\nbreak;\n}",
+   "o": [
+    "Domingo",
+    "Miercoles",
+    "Jueves",
+    "Lunes"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "cli-9cc5407b",
+   "k": "d",
+   "s": "Dado el siguiente código:\n\n¿Qué valor tendremos en la variable \"a\" cuando finalice el do while?:",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     31
+    ]
+   ],
+   "img": "img/623881_5.jpg"
+  },
+  {
+   "id": "cli-760618e7",
+   "k": "d",
+   "s": "También tenemos la posibilidad de hacer accesible el código JavaScript sin necesidad de incluir el documento de forma íntegra haciendo uso de referencias a diferentes recursos externos. Los diferentes scripts que podemos utilizar en JavaScript, lo podemos incluir en el documento de tres formas diferentes. ¿A qué forma corresponde el siguiente código?",
+   "o": [
+    "Archivo",
+    "Bloques de código",
+    "Inline"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     33
+    ]
+   ],
+   "img": "img/623881_7.jpg"
+  },
+  {
+   "id": "cli-ca0b6a55",
+   "k": "d",
+   "s": "También tenemos la posibilidad de hacer accesible el código JavaScript sin necesidad de incluir el documento de forma íntegra haciendo uso de referencias a diferentes recursos externos. Los diferentes scripts que podemos utilizar en JavaScript, lo podemos incluir en el documento de tres formas diferentes. ¿A qué forma corresponde el siguiente código?",
+   "o": [
+    "Archivo",
+    "Bloques de código",
+    "Inline"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     34
+    ]
+   ],
+   "img": "img/623881_8.jpg"
+  },
+  {
+   "id": "cli-cefa79a8",
+   "k": "d",
+   "s": "También tenemos la posibilidad de hacer accesible el código JavaScript sin necesidad de incluir el documento de forma íntegra haciendo uso de referencias a diferentes recursos externos. Los diferentes scripts que podemos utilizar en JavaScript, lo podemos incluir en el documento de tres formas diferentes. ¿A qué forma corresponde el siguiente código?",
+   "o": [
+    "Archivo",
+    "Bloques de código",
+    "Inline"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     35
+    ]
+   ],
+   "img": "img/623881_9.jpg"
+  },
+  {
+   "id": "cli-9bd7e1ea",
+   "k": "d",
+   "s": "Indica cuál de las siguientes instrucciones es válida para almacenar una cookie:",
+   "o": [
+    "javascript.cookie = \"nombreUsuario=Ilerna; expires=Thu, 23 Aug 2018 10:55:07 GMT;path=/\";",
+    "document.cokies = \"nombreUsuario=Ilerna; expires=Thu, 23 Aug 2018 10:55:07 GMT;path=/\";",
+    "document.cookie = \"nombreUsuario=Ilerna; expires=Thu, 23 Aug 2018 10:55:07 GMT;path=/\";",
+    "cookie = \"nombreUsuario=Ilerna; expires=Thu, 23 Aug 2018 10:55:07 GMT;path=/\";"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     36
+    ]
+   ],
+   "h": "las comillas"
+  },
+  {
+   "id": "cli-ffe484c0",
+   "k": "d",
+   "s": "Dado el siguiente array:\n\nvar colores = [\"rojo\", \"azul\", \"verde\"];\n\nSi aplicamos el siguiente código:\n\ncolores.push('amarillo');\ncolores.push('negro', 'blanco');\ndocument.write(colores.pop());\n\n¿Qué valor obtendremos?",
+   "o": [
+    "negro,blanco",
+    "blanco",
+    "rojo,azul,verde,amarillo,negro,blanco",
+    "rojo,azul,verde,amarillo,negro"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     38
+    ],
+    [
+     "dwec-2022",
+     58
+    ]
+   ],
+   "h": "push() pone detras y devuelve nuevo tamaño\nunshift() pone delante y devuelve nuevo tamaño\n\npop() quita detrás y devuelve valor eliminado\nshift() quita delante y devuelve vallor eliminado"
+  },
+  {
+   "id": "cli-8a313290",
+   "k": "d",
+   "s": "Si queremos eliminar el último elemento de un array, ¿qué método utilizaremos?",
+   "o": [
+    "push()",
+    "pop()",
+    "get()",
+    "shift()"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "cli-506c6c5f",
+   "k": "d",
+   "s": "Dado el siguiente array:\n\nvar colores = [\"rojo\", \"azul\", \"verde\"];\n\nSi aplicamos el siguiente código:\n\ndocument.write(colores);\n\n¿Qué valor obtendremos?",
+   "o": [
+    "rojo,azul,verde",
+    "verde",
+    "Mostrará error ya que no se ha indicado qué elemento se pretende mostrar",
+    "rojo"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "cli-8acd0242",
+   "k": "d",
+   "s": "Crear una función llamada “miPrimeraFuncion”\nQue reciba dos parámetros numéricos \"param1 y param2\"\nQue sume los valores de los parámetros recibidos y devuelva el\nresultado.\n\nfunction [1] ( [2], [3] ) {\nvar res = 0;\nres = [4];\n[5] res;\n}\n\n¿Qué insertarías en el hueco [1]?",
+   "o": [
+    "param1",
+    "miPrimeraFuncion",
+    "param2",
+    "return"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "cli-930a8473",
+   "k": "d",
+   "s": "Crear una función llamada “miPrimeraFuncion”\nQue reciba dos parámetros numéricos \"param1 y param2\"\nQue sume los valores de los parámetros recibidos y devuelva el\nresultado.\n\nfunction [1] ( [2], [3] ) {\nvar res = 0;\nres = [4];\n[5] res;\n}\n\n¿Qué insertarías en el hueco [2]?",
+   "o": [
+    "param1",
+    "function",
+    "miPrimeraFuncion",
+    "return"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "cli-525f6bd9",
+   "k": "d",
+   "s": "Crear una función llamada “miPrimeraFuncion”\nQue reciba dos parámetros numéricos \"param1 y param2\"\nQue sume los valores de los parámetros recibidos y devuelva el\nresultado.\n\nfunction [1] ( [2], [3] ) {\nvar res = 0;\nres = [4];\n[5] res;\n}\n\n¿Qué insertarías en el hueco [3]?",
+   "o": [
+    "param2",
+    "miPrimeraFuncion",
+    "return",
+    "param1+param2"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     46
+    ]
+   ]
+  },
+  {
+   "id": "cli-24d4f13d",
+   "k": "d",
+   "s": "Crear una función llamada “miPrimeraFuncion”\nQue reciba dos parámetros numéricos \"param1 y param2\"\nQue sume los valores de los parámetros recibidos y devuelva el\nresultado.\n\nfunction [1] ( [2], [3] ) {\nvar res = 0;\nres = [4];\n[5] res;\n}\n\n¿Qué insertarías en el hueco [5]?",
+   "o": [
+    "param1",
+    "return",
+    "miPrimeraFuncion",
+    "function"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     47
+    ]
+   ]
+  },
+  {
+   "id": "cli-25aaafd5",
+   "k": "d",
+   "s": "Se puede obtener el valor del número Pi mediante:",
+   "o": [
+    "Math.PI",
+    "Math(pi)",
+    "Math.pi()",
+    "Math.3,14"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     48
+    ]
+   ]
+  },
+  {
+   "id": "cli-695a7498",
+   "k": "d",
+   "s": "Crear una función llamada “miPrimeraFuncion”\nQue reciba dos parámetros numéricos \"param1 y param2\"\nQue sume los valores de los parámetros recibidos y devuelva el\nresultado.\n\nfunction [1] ( [2], [3] ) {\nvar res = 0;\nres = [4];\n[5] res;\n}\n\n¿Qué insertarías en el hueco [4]?",
+   "o": [
+    "miPrimeraFuncion",
+    "return",
+    "param1+param2",
+    "function"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     49
+    ]
+   ]
+  },
+  {
+   "id": "cli-ba28729f",
+   "k": "d",
+   "s": "¿Cuál de las siguientes instrucciones es la correcta?:",
+   "o": [
+    "open_(\"new.html\",\"new\",\"height=800,width=600\")",
+    "window.open(\"new.html\",\"new\",\"height=800,width=600\");",
+    "window_open(\"new.html\",\"new\",\"height=800,width=600\")",
+    "window.abrir(\"new.html\",\"new\",\"height=800,width=600\")"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "cli-743337b5",
+   "k": "d",
+   "s": "Dado el siguiente array:\n\nvar colores = [\"rojo\", \"azul\", \"verde\"];\n\nSi aplicamos el siguiente código:\n\ncolores.length;\n\n¿Qué valor obtendremos?",
+   "o": [
+    "rojo, azul, verde",
+    "2",
+    "3",
+    "Error"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "cli-8aa0348e",
+   "k": "d",
+   "s": "Dado el siguiente array:\n\nvar colores = [\"rojo\", \"azul\", \"verde\"];\n\nSi aplicamos el siguiente código:\n\ncolores.unshift('amarillo');\ndocument.write(colores);\n\n¿Qué valor obtendremos?",
+   "o": [
+    "amarillo,rojo,azul,verde",
+    "verde",
+    "rojo",
+    "rojo,azul,verde,amarillo"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     55
+    ]
+   ]
+  },
+  {
+   "id": "cli-612f8a89",
+   "k": "d",
+   "s": "¿Qué implica la reducción del tamaño de un Array?",
+   "o": [
+    "La eliminación de los elementos que ocupan las posiciones más altas",
+    "Una optimización del uso del programa",
+    "La ampliación del espacio que ocupa en memoria",
+    "La eliminación de los primeros elementos del array"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     56
+    ],
+    [
+     "dwec-2022",
+     59
+    ],
+    [
+     "desarollo-web-entorno-cliente-examen-2025",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "cli-6ad92495",
+   "k": "d",
+   "s": "Dada la siguiente función:\n\nfunction myFunction(a, b) {\nreturn a * b;\n}\n¿Cómo llamaremos a esta función para que el valor obtenido sea 20?",
+   "o": [
+    "myFunction(10, 2)",
+    "myFunction(10,10)",
+    "myFunction(20)",
+    "myFunction(10*2)"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     57
+    ]
+   ]
+  },
+  {
+   "id": "cli-a753432c",
+   "k": "d",
+   "s": "mirar pacs",
+   "o": [
+    "si",
+    "no"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "cli-919cca6a",
+   "k": "d",
+   "s": "uf3 . ¿Cuántos tipos de nodos están especificados en el DOM?",
+   "o": [
+    "4 tipos",
+    "5 tipos",
+    "12 tipos",
+    "15 tipos"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     62
+    ]
+   ]
+  },
+  {
+   "id": "cli-83ff4ce0",
+   "k": "d",
+   "s": "¿Qué elemento corresponde al número [5]?\n\n<form id=\"formulario\" [1]=\"miWeb.html\" method=\"[2]\">\n<input [3]=\"text\" value=\"\" id=\"nombre\" />\n<[4] type=\"number\" value=\"\" id=\"edad\" />\n<input type=\"[5]\" value=\"Enviar\" id=\"boton1\" />\n<input type=\"[6]\" value=\"Cancelar\" id=\"boton2\" />\n</form>",
+   "o": [
+    "input",
+    "submit",
+    "send",
+    "post"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     63
+    ]
+   ]
+  },
+  {
+   "id": "cli-8e8cb91d",
+   "k": "d",
+   "s": "Dado el siguiente formulario:\n\n<form id=\"formulario\" [1]=\"miWeb.html\" method=\"[2]\">\n<input [3]=\"text\" value=\"\" id=\"nombre\" />\n<[4] type=\"number\" value=\"\" id=\"edad\" />\n<input type=\"[5]\" value=\"Enviar\" id=\"boton1\" />\n<input type=\"[6]\" value=\"Cancelar\" id=\"boton2\" />\n</form>\n\n¿Qué método permite acceder al formulario?",
+   "o": [
+    "getElementByForms",
+    "getFormsByElement",
+    "getIdForms",
+    "getElementByTagName"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     64
+    ]
+   ]
+  },
+  {
+   "id": "cli-cee384e6",
+   "k": "d",
+   "s": "Indica la respuesta correcta.\nEn un formulario",
+   "o": [
+    "Tenemos el atributo type que indica el tipo de elemento",
+    "El atributo target identifica de forma única cada elemento",
+    "Ninguna de las otras opciones es correcta",
+    "El atributo checked está definido para todos los elementos"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     67
+    ]
+   ]
+  },
+  {
+   "id": "cli-fdbeb229",
+   "k": "d",
+   "s": "Los nodos de tipo element:",
+   "o": [
+    "Tienen todo lo necesario para mostrar una etiqueta con su texto",
+    "No son nodos de tipo etiqueta",
+    "No tienen nodo hijo",
+    "Necesitan un nodo hijo de tipo texto para mostrar algún valor"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     68
+    ]
+   ]
+  },
+  {
+   "id": "cli-3fc6688c",
+   "k": "d",
+   "s": "En las especificaciones del DOM, ¿cuál es el nodo raíz?",
+   "o": [
+    "HTML",
+    "Body",
+    "Document",
+    "Head"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     69
+    ]
+   ]
+  },
+  {
+   "id": "cli-a8683396",
+   "k": "d",
+   "s": "Los eventos HTML:\nMarca la respuesta correcta",
+   "o": [
+    "Submit no es un evento HTML",
+    "Son todos los eventos que actúan cuando hay cambios en la ventana del navegador",
+    "Estos eventos no se producen en el objeto Window",
+    "Son todos los eventos que existen"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     71
+    ]
+   ]
+  },
+  {
+   "id": "cli-3b3855d6",
+   "k": "d",
+   "s": "El responsable del DOM es el W3C. El DOM está separado en tres partes y/o niveles:\n¿Cuál de las siguientes opciones no corresponde a una parte y/o nivel?",
+   "o": [
+    "DOM Core",
+    "DOM Doc",
+    "DOM HTML",
+    "DOM XML"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     72
+    ]
+   ]
+  },
+  {
+   "id": "cli-f0d0de47",
+   "k": "d",
+   "s": "Dado el siguiente código:\n\n<script>\nfunction alerta(){ alert(\"Ilerna Online\"); }\n</script>\n\n<input type=\"button\" name=\"test\" onmouseover=\"alerta()\" value=\"Enviar pedido\">\n\n¿Qué opción es correcta?",
+   "o": [
+    "Dará error ya que el método alerta es una palabra reservada",
+    "No es posible poner un onmouseover en un botón",
+    "Mostrará una alerta sin ningún texto en el interior",
+    "Al poner el ratón por encima del botón llamará al método alerta"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     73
+    ]
+   ]
+  },
+  {
+   "id": "cli-a0646c29",
+   "k": "d",
+   "s": "Al enviar un formulario:\n¿Qué método permite almacenar dentro del cuerpo una petición\nevitando los riesgos de seguridad?",
+   "o": [
+    "ACTION",
+    "POST",
+    "SUBMIT",
+    "GET"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     74
+    ]
+   ]
+  },
+  {
+   "id": "cli-7bbc2df5",
+   "k": "d",
+   "s": "¿Con qué atributo comprobaremos si un elemento del tipo checkBox ha sido seleccionado?",
+   "o": [
+    "isEnabled",
+    "value",
+    "selected",
+    "checked"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     75
+    ]
+   ]
+  },
+  {
+   "id": "cli-34a9c3ef",
+   "k": "d",
+   "s": "¿Cómo podemos comparar si dos cadenas no coinciden?",
+   "o": [
+    "=!",
+    "!=",
+    "!",
+    "notEquals()"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     76
+    ]
+   ]
+  },
+  {
+   "id": "cli-aa793f68",
+   "k": "d",
+   "s": "En las expresiones regulares:\n¿Qué patrón permite comparar la coincidencia del final de una\ncadena?",
+   "o": [
+    "/final$/",
+    "/\\f/",
+    "/final*/",
+    "/^final/"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     77
+    ]
+   ]
+  },
+  {
+   "id": "cli-babb7917",
+   "k": "d",
+   "s": "¿A qué evento pertenece esta descripción?\nEste evento se produce cuando soltamos el botón del ratón que\npreviamente habíamos pulsado.",
+   "o": [
+    "onmouseup",
+    "onmousedown",
+    "onmousemove",
+    "onmouserelease"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     78
+    ]
+   ]
+  },
+  {
+   "id": "cli-a28f68a9",
+   "k": "d",
+   "s": "Dado el siguiente código:\n\n<p id=\"linea\"></p>\n<button onclick=\"myFunction()\">Púlsame</button>\n<script>\nfunction myFunction() {\ndocument. ________ (\"linea\").innerHTML = \"Botón pulsado\";\n}\n</script>\n\n¿Qué método utilizaremos para poder modificar la linea?",
+   "o": [
+    "getClassElement",
+    "getElementByClass",
+    "getElementById",
+    "getIdByElement"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     79
+    ]
+   ]
+  },
+  {
+   "id": "cli-5149c63d",
+   "k": "d",
+   "s": "Dado el siguiente código\n\n<input type=\"radio\" name=\"google\" onclick=\"check(this.value)\" value=\"Google Chrome\">Google Chrome\n<input type=\"radio\" name=\"firefox\" onclick=\"check(this.value)\" value=\"Firefox\">Firefox\n<input type=\"radio\" name=\"safari\" onclick=\"check(this.value)\" value=\"Safari\">Safari\n\n¿Qué sucederá?",
+   "o": [
+    "Actuará como un checkBox ya que permite seleccionar diferentes opciones",
+    "Ninguna de las opciones es correcta",
+    "Únicamente nos permitirá seleccionar una opción excluyendo el resto",
+    "No actuará como un radioButton ya que no excluye selecciones"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "cli-fe239e5c",
+   "k": "d",
+   "s": "¿Cuál es el evento que se produce cuando el usuario detiene la descarga de un elemento antes que haya finalizado?",
+   "o": [
+    "onabort",
+    "onerror",
+    "onload",
+    "oncancel"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     81
+    ]
+   ]
+  },
+  {
+   "id": "cli-322bdfb8",
+   "k": "d",
+   "s": "mirar pacs uf 3",
+   "o": [
+    "si",
+    "no"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     82
+    ]
+   ]
+  },
+  {
+   "id": "cli-02a78354",
+   "k": "d",
+   "s": "Las tecnologías más importantes incluidas en AJAX son:",
+   "o": [
+    "XHTML, CSS, DOM, XML, XSLT, JSON, XMLHttpRequest, JavaScript",
+    "AJAX es una tecnología en si misma.",
+    "HTML, PHP, JavaScript, XMLHttpRequest",
+    "HTMLHttpRequest, XHTML, CSS, DOM, JavaScript"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     83
+    ]
+   ]
+  },
+  {
+   "id": "cli-ca7f3cd1",
+   "k": "d",
+   "s": "El objeto XMLHttpRequest permite el intercambio de información de forma asíncrona",
+   "o": [
+    "verdadero",
+    "falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     84
+    ]
+   ]
+  },
+  {
+   "id": "cli-f5b79c29",
+   "k": "d",
+   "s": "La utilización de la función eval() ...",
+   "o": [
+    "Recibe como argumento una cadena de caracteres y devuelve esa misma cadena sustituida con su codificación caracteres ASCII.",
+    "Verifica si el numero que pasamos como argumento es o no un número finito.",
+    "Convierte una cadena que pasamos como argumento en código JavaScript ejecutable.",
+    "Comprueba si el valor que pasamos como argumento es un de tipo numérico."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     85
+    ]
+   ]
+  },
+  {
+   "id": "cli-aeeb7a37",
+   "k": "d",
+   "s": "DOM Storage se refiere a:",
+   "o": [
+    "Un tipo de almacenamiento de datos en el cliente y servidor",
+    "Un árbol DOM para acceder a los elementos HTML",
+    "Un almacenamiento del lado del cliente HTML5 que puede ser:\nlocalStorage o sessionStorage"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     87
+    ]
+   ]
+  },
+  {
+   "id": "cli-90636fac",
+   "k": "d",
+   "s": "Indicar la frase que no es correcta:",
+   "o": [
+    "La persistencia en los objetos DOM Storage es instantánea.",
+    "Los objetos sessionStorage no tienen fecha de expiración.",
+    "Los objetos localStorage pueden almacenar más bytes que las cookies."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     88
+    ]
+   ]
+  },
+  {
+   "id": "cli-f007125d",
+   "k": "d",
+   "s": "El cursor es sinónimo de:",
+   "o": [
+    "El elemento actual, así como la posibilidad de recorrer una lista de elementos.",
+    "Una posición de memoria donde persisten datos del cliente.",
+    "Un array de elementos accesibles por un índice numérico."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     89
+    ]
+   ]
+  },
+  {
+   "id": "cli-ca8eeb0a",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones es válida para completar el hueco Nº 3?",
+   "o": [
+    "send",
+    "document",
+    "open",
+    "close"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     90
+    ]
+   ],
+   "img": "img/623881_10.jpg",
+   "h": "n2 url\nn1 new XMLHttpRequest();"
+  },
+  {
+   "id": "cli-4645a39a",
+   "k": "d",
+   "s": "El nodo raíz de un documento HTML",
+   "o": [
+    "Text",
+    "DocumentType",
+    "DOM",
+    "Document"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "dwec-2022",
+     93
+    ]
+   ]
+  },
+  {
+   "id": "cli-50066cfd",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones es válida para completar el hueco Nº 2?",
+   "o": [
+    "ssql",
+    "false",
+    "url",
+    "\"GET\""
+   ],
+   "c": 2,
+   "src": [
+    [
+     "dwec-2022",
+     97
+    ]
+   ],
+   "img": "img/623881_10.jpg"
+  },
+  {
+   "id": "cli-784f38c2",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones es válida para completar el hueco Nº 1?",
+   "o": [
+    "XMLHttpRequest;",
+    "new XMLHttpRequest();",
+    "new HttpXMLRequest();",
+    "new XMLHttp();"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "dwec-2022",
+     98
+    ]
+   ],
+   "img": "img/623881_10.jpg"
+  },
+  {
+   "id": "cli-1f07db78",
+   "k": "d",
+   "s": "mirar pacs uf4",
+   "o": [
+    "si",
+    "no"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "dwec-2022",
+     101
+    ]
+   ]
+  }
+ ],
+ "exams": [
+  {
+   "slug": "entorno-cliente-ilerna-modelo-examen",
+   "title": "Entorno cliente",
+   "when": "Mayo 2026",
+   "ym": "2026-05",
+   "q": [
+    "cli-a197c8b1",
+    "cli-1d5717c0",
+    "cli-dd7d7475",
+    "cli-451f992d",
+    "cli-4bbe75e7",
+    "cli-1cdacf48",
+    "cli-df80afb0",
+    "cli-8c7b373f",
+    "cli-951d85b5",
+    "cli-dfd0db16",
+    "cli-ebb19a3a",
+    "cli-554bf09b",
+    "cli-0b76dbe1",
+    "cli-c539ee2a",
+    "cli-26c927f4",
+    "cli-7c4d6f02",
+    "cli-6bd3e1c8",
+    "cli-db4bd943",
+    "cli-97b5289c",
+    "cli-f767d839",
+    "cli-9970272f",
+    "cli-ca7c879d",
+    "cli-d11de688",
+    "cli-483c6f92",
+    "cli-366c95dd",
+    "cli-3764a4ff",
+    "cli-fa532c46",
+    "cli-51137fed",
+    "cli-de6ea18a",
+    "cli-a7d4ce3d",
+    "cli-515e4a4c",
+    "cli-ad18c622",
+    "cli-ebf1ff4c",
+    "cli-d488e196",
+    "cli-4a028897",
+    "cli-34c42d44",
+    "cli-043da087",
+    "cli-e0f9863b",
+    "cli-140d5eac",
+    "cli-01f46bee",
+    "cli-517b9a20",
+    "cli-e9c6bada",
+    "cli-7e5b97cd",
+    "cli-ce957415",
+    "cli-d7ec0617",
+    "cli-2468ccea",
+    "cli-e24ddae6",
+    "cli-cf55b357",
+    "cli-f10c49ce",
+    "cli-bf86dd53",
+    "cli-871903a5",
+    "cli-c2e4c8f8",
+    "cli-d41f3ad8",
+    "cli-bc684e8f",
+    "cli-18c22f4c",
+    "cli-580127f3",
+    "cli-50bf927c",
+    "cli-74e6fe1b",
+    "cli-9c1f2c88",
+    "cli-bdc12223",
+    "cli-f86fd43b",
+    "cli-1f24f365",
+    "cli-547abaf9",
+    "cli-882128c0",
+    "cli-4a47f2f7",
+    "cli-68a6bbcc",
+    "cli-9eb0953e",
+    "cli-d4a2866c",
+    "cli-2259be1d",
+    "cli-354f93ab",
+    "cli-23aceca4",
+    "cli-2413c353",
+    "cli-a9dd1f29",
+    "cli-56e05510",
+    "cli-91508786",
+    "cli-050fd972",
+    "cli-1d86ad96",
+    "cli-78670c35"
+   ]
+  },
+  {
+   "slug": "entorno-cliente-26",
+   "title": "Entorno cliente 26",
+   "when": "Enero 2026",
+   "ym": "2026-01",
+   "q": [
+    "cli-6d82278d",
+    "cli-d502f571",
+    "cli-844fdcb0",
+    "cli-6a48c4e1",
+    "cli-1c139881",
+    "cli-f99a6eca",
+    "cli-17988624",
+    "cli-2774b9d7",
+    "cli-39b9974b",
+    "cli-50cc0ee7",
+    "cli-639949c2",
+    "cli-d95344b3",
+    "cli-096c080d",
+    "cli-9671dd78",
+    "cli-aba62b29",
+    "cli-767b8d28",
+    "cli-0578d29b",
+    "cli-1ed0612d",
+    "cli-8a7b867c",
+    "cli-21c9ced5",
+    "cli-eca627eb",
+    "cli-1c64df26",
+    "cli-7c2b2da8",
+    "cli-e2ced53a",
+    "cli-bba4f3d2",
+    "cli-4a455542",
+    "cli-7993fde2",
+    "cli-a5557b42",
+    "cli-58b1d1fb",
+    "cli-ec86eb47",
+    "cli-df121bb1",
+    "cli-521d6394",
+    "cli-0224937c",
+    "cli-2e6f0d5d",
+    "cli-834ed556"
+   ]
+  },
+  {
+   "slug": "dwec-preguntas-examen",
+   "title": "DWEC 1S2526",
+   "when": "1.er semestre 25-26",
+   "ym": "2026-01",
+   "q": [
+    "cli-a5557b42",
+    "cli-58b1d1fb",
+    "cli-ec86eb47",
+    "cli-df121bb1",
+    "cli-521d6394",
+    "cli-0224937c",
+    "cli-2e6f0d5d",
+    "cli-834ed556",
+    "cli-7993fde2",
+    "cli-4a455542",
+    "cli-03400454",
+    "cli-e2ced53a",
+    "cli-7c2b2da8",
+    "cli-1c64df26",
+    "cli-eca627eb",
+    "cli-21c9ced5",
+    "cli-8a7b867c",
+    "cli-1ed0612d",
+    "cli-0578d29b",
+    "cli-767b8d28",
+    "cli-aba62b29",
+    "cli-9671dd78",
+    "cli-096c080d",
+    "cli-d95344b3",
+    "cli-6446c549",
+    "cli-50cc0ee7",
+    "cli-39b9974b",
+    "cli-0d2dfa34",
+    "cli-17988624",
+    "cli-f99a6eca",
+    "cli-1c139881",
+    "cli-6a48c4e1",
+    "cli-844fdcb0",
+    "cli-d502f571",
+    "cli-6d82278d"
+   ]
+  },
+  {
+   "slug": "desarollo-web-entorno-cliente-examen-2025",
+   "title": "Recopilatorio examen 2025",
+   "when": "2025",
+   "ym": "2025-06",
+   "rec": "now",
+   "q": [
+    "cli-2790456c",
+    "cli-844fdcb0",
+    "cli-c6c1bfac",
+    "cli-7bdc4aa5",
+    "cli-ad61aebc",
+    "cli-0a9a75db",
+    "cli-8414a9f0",
+    "cli-d38dc521",
+    "cli-30da73c7",
+    "cli-1acdc48d",
+    "cli-21c9ced5",
+    "cli-8a7b867c",
+    "cli-6e3977bc",
+    "cli-cd391186",
+    "cli-78961990",
+    "cli-0a77d9e5",
+    "cli-612f8a89",
+    "cli-9671dd78",
+    "cli-d2418bfd",
+    "cli-158c46e0",
+    "cli-bf335055",
+    "cli-a5bfbc8e",
+    "cli-78814f3c",
+    "cli-07553cb4",
+    "cli-899a6956",
+    "cli-1c91286d",
+    "cli-c2ef7e64",
+    "cli-692e6f50",
+    "cli-e0e477d2",
+    "cli-05b517fc",
+    "cli-ac4c7f8f",
+    "cli-22b4ceff",
+    "cli-208be6d3",
+    "cli-d73ab310",
+    "cli-cde8b388",
+    "cli-696dab84",
+    "cli-bf5ea12a",
+    "cli-1b3253d8",
+    "cli-2904be38",
+    "cli-a6b10e80",
+    "cli-c7ab828d",
+    "cli-80e786d8",
+    "cli-7c2b2da8",
+    "cli-1c139881",
+    "cli-64334fe6",
+    "cli-60eadc7a",
+    "cli-eaef826b",
+    "cli-6a48c4e1",
+    "cli-7a2892c3",
+    "cli-7425eabf",
+    "cli-b7b21150",
+    "cli-6446c549",
+    "cli-7b8ac94a",
+    "cli-b1589c71",
+    "cli-d1ba901a",
+    "cli-32c4ebea",
+    "cli-17988624",
+    "cli-a02d01b9",
+    "cli-efd4522a",
+    "cli-cab081ee",
+    "cli-4add2578",
+    "cli-24749f43",
+    "cli-e4dca02e",
+    "cli-bebf0e4f",
+    "cli-0ab490c3",
+    "cli-0efda184",
+    "cli-c94d7e00",
+    "cli-da66db17",
+    "cli-d502f571",
+    "cli-4dc33feb",
+    "cli-ced6f5d2",
+    "cli-d0608d3d",
+    "cli-6c0e5cde",
+    "cli-76f6dfbf",
+    "cli-de9def26",
+    "cli-55bb7068",
+    "cli-55d341e6",
+    "cli-7c4959a1",
+    "cli-10605a7d",
+    "cli-c347a813",
+    "cli-5cc8cb7f",
+    "cli-70e4d71a",
+    "cli-c28f3f5d",
+    "cli-c5a69abb"
+   ]
+  },
+  {
+   "slug": "dwec-2022",
+   "title": "Desarrollo web 2022",
+   "when": "2022",
+   "ym": "2022-06",
+   "q": [
+    "cli-0f5c1d28",
+    "cli-ad8d5017",
+    "cli-1260663e",
+    "cli-26991b90",
+    "cli-22099831",
+    "cli-052f0bea",
+    "cli-94ec4d2f",
+    "cli-466df81b",
+    "cli-74079f8a",
+    "cli-adbc12e2",
+    "cli-4a455542",
+    "cli-ca4b9f94",
+    "cli-7340ab5c",
+    "cli-1ebc126d",
+    "cli-7993fde2",
+    "cli-a7653d11",
+    "cli-c2496fe8",
+    "cli-03400454",
+    "cli-c9bc46e3",
+    "cli-d8709147",
+    "cli-2715108f",
+    "cli-7c2b2da8",
+    "cli-c6ff17db",
+    "cli-2ab8062b",
+    "cli-680cf598",
+    "cli-3de24d12",
+    "cli-7bdc4aa5",
+    "cli-a6294b95",
+    "cli-1221f15a",
+    "cli-9cc5407b",
+    "cli-760618e7",
+    "cli-ca0b6a55",
+    "cli-cefa79a8",
+    "cli-9bd7e1ea",
+    "cli-4dc33feb",
+    "cli-ffe484c0",
+    "cli-cd391186",
+    "cli-80e786d8",
+    "cli-8a313290",
+    "cli-60eadc7a",
+    "cli-506c6c5f",
+    "cli-8acd0242",
+    "cli-930a8473",
+    "cli-525f6bd9",
+    "cli-24d4f13d",
+    "cli-25aaafd5",
+    "cli-695a7498",
+    "cli-ba28729f",
+    "cli-21c9ced5",
+    "cli-0578d29b",
+    "cli-8a7b867c",
+    "cli-743337b5",
+    "cli-8aa0348e",
+    "cli-612f8a89",
+    "cli-6ad92495",
+    "cli-a753432c",
+    "cli-6e3977bc",
+    "cli-919cca6a",
+    "cli-83ff4ce0",
+    "cli-8e8cb91d",
+    "cli-eaef826b",
+    "cli-d38dc521",
+    "cli-cee384e6",
+    "cli-fdbeb229",
+    "cli-3fc6688c",
+    "cli-9671dd78",
+    "cli-a8683396",
+    "cli-3b3855d6",
+    "cli-f0d0de47",
+    "cli-a0646c29",
+    "cli-7bbc2df5",
+    "cli-34a9c3ef",
+    "cli-aa793f68",
+    "cli-babb7917",
+    "cli-a28f68a9",
+    "cli-5149c63d",
+    "cli-fe239e5c",
+    "cli-322bdfb8",
+    "cli-02a78354",
+    "cli-ca7f3cd1",
+    "cli-f5b79c29",
+    "cli-899a6956",
+    "cli-aeeb7a37",
+    "cli-90636fac",
+    "cli-f007125d",
+    "cli-ca8eeb0a",
+    "cli-2e6f0d5d",
+    "cli-6a48c4e1",
+    "cli-4645a39a",
+    "cli-d502f571",
+    "cli-6d82278d",
+    "cli-1c139881",
+    "cli-50066cfd",
+    "cli-784f38c2",
+    "cli-64334fe6",
+    "cli-844fdcb0",
+    "cli-1f07db78"
+   ]
+  }
+ ]
+}

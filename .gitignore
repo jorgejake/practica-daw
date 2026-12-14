@@ -1,0 +1,3 @@
+# Texto sacado de los PDF de los libros de Ilerna: solo sirve para generar los datos, no se publica.
+content/libro-*.json
+.claude/

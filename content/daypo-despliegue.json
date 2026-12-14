@@ -1,0 +1,6223 @@
+{
+ "questions": [
+  {
+   "id": "des-986fe236",
+   "k": "d",
+   "s": "UF2. ¿A través de que dos identificadores podemos acceder a un recurso Web?",
+   "o": [
+    "A través de los dos tipos de URIs: URLs y URNs",
+    "URIs",
+    "URLs"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     1
+    ]
+   ],
+   "h": "Se podría añadir significado de siglas."
+  },
+  {
+   "id": "des-4f13465c",
+   "k": "d",
+   "s": "UF2. El despliegue de una aplicación web se puede realizar utilizando….",
+   "o": [
+    "El método WAR.",
+    "El método TAR.",
+    "El método TCP.",
+    "El método ZIP."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "des-f449fa83",
+   "k": "d",
+   "s": "UF2. Eclipse y la librería Ant nos permite….",
+   "o": [
+    "Aplicar un nuevo estilo visual al servidor de tomcat.",
+    "Configurar el servidor de aplicaciones.",
+    "Subir archivos de video al servidor.",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "des-d30d52b9",
+   "k": "d",
+   "s": "UF2. Para modificar el puerto por defecto del servidor Tomcat debes modificar el fichero….",
+   "o": [
+    "apache.conf.",
+    "php.ini.",
+    ".htaccess.",
+    "CATALINA_HOME\\conf\\server.xml."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "des-1381f1a0",
+   "k": "d",
+   "s": "UF2. Para poder ejecutar una aplicación usando el conector mysql-connector-java-…jar debemos colocarlo en la carpeta.",
+   "o": [
+    "CATALINA_HOME\\lib.",
+    "C:\\lib.",
+    "Nombre_proyecto\\lib.",
+    "Ninguna de las anteriores."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "des-c36f6ac5",
+   "k": "d",
+   "s": "UF2. Un CA es…. Ninguna de las anteriores.",
+   "o": [
+    "Un certificado de autentificación.",
+    "Un permiso especial.",
+    "Una autoridad de certificación (o AC).",
+    "Ninguna de las anteriores."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "des-0f86e200",
+   "k": "d",
+   "s": "UF2. Marca la respuesta correcta: <user username=\"tomcatscript\" password=\"despliegue\" roles =\"manager-script\"/> corresponde a...",
+   "o": [
+    "Configuración de la ruta de manager.",
+    "Configuración de permisos de usuario.",
+    "Configuración de la ruta de tomcat.",
+    "Ninguna de las respuestas es correcta."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "des-ff11010b",
+   "k": "d",
+   "s": "UF2. Repasaremos la herramienta Eclipse que utilizaremos en Windows.\nEclipse y la librería Ant nos permite...",
+   "o": [
+    "Configurar el servidor de aplicaciones.",
+    "Aplicar un nuevo estilo visual al servidor de tomcat.",
+    "Subir archivos de video al servidor.",
+    "Todas las respuestas son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "des-3b4b0e63",
+   "k": "d",
+   "s": "UF2. Vamos a repasar el procedimiento para configurar los registros de acceso a un servidor de aplicaciones Tomcat.\n\"Uno de los métodos para configurar los registros de acceso al servidor de aplicaciones Tomcat es...\".",
+   "o": [
+    "Válvula de registro de acceso.",
+    "Válvula de control de paso.",
+    "Válvula de logística operativa.",
+    "Válvula de escape aplicativo."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "des-0ef7df58",
+   "k": "d",
+   "s": "UF2. Marca la opción correcta de la siguiente afirmación:\n\"Las aplicaciones en servidores web...\".",
+   "o": [
+    "Son más baratas.",
+    "Son más rápidas.",
+    "Están más expuestas a ataques externos",
+    "Ninguna respuesta es la correcta"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "des-25398afe",
+   "k": "d",
+   "s": "UF2. Marca la respuesta correcta:\n\"Un servidor web dispone de...\".",
+   "o": [
+    "Páginas JSP.",
+    "Todas las respuestas son correctas.",
+    "Recursos empaquetables.",
+    "Páginas HTML."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "des-770dcbff",
+   "k": "d",
+   "s": "UF2. Marca la respuesta correcta:\n\"Al detener el servidor de aplicaciones Tomcat...",
+   "o": [
+    "Las sesiones activas se almacenan en el disco.",
+    "Las sesiones pasivas y activas se almacenan en el disco.",
+    "Ninguna de las respuestas es correcta.",
+    "Las sesiones pasivas se almacenan en el disco."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-2dc33bee",
+   "k": "d",
+   "s": "UF2. ¿A qué mecanismo se refiere?\nPermite que una vez dentro del sistema, según el rol que desempeñemos tengamos acceso a determinados módulos u opciones, restringiendo el acceso en aquellos en los que no debemos entrar.",
+   "o": [
+    "Autorización.",
+    "Autenticación.",
+    "Validación.",
+    "Mecanismo preventivo."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "des-4e533992",
+   "k": "d",
+   "s": "UF2. ¿Qué permite identificar y comprobar que el usuario está accediendo al sistema, es una persona habilitada por el sistema?. Autenticación.",
+   "o": [
+    "Autorización.",
+    "Validación.",
+    "Mecanismos preventivos.",
+    "Autenticación."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "des-ccf3c603",
+   "k": "d",
+   "s": "UF2. Tomcat por defecto se ejecuta en el puerto:",
+   "o": [
+    "9090",
+    "8090",
+    "8080",
+    "8180"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "des-aa744e09",
+   "k": "d",
+   "s": "UF2. ¿Qué es el CLASSPATH?.",
+   "o": [
+    "Indica a la Máquina Virtual de Java dónde buscar paquetes y clases definidas por el usuario.",
+    "Un máquina virtual dónde buscar parámetros.",
+    "Un método de cifrado.",
+    "Un servlet."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "des-56880d79",
+   "k": "d",
+   "s": "UF2. Hemos visto que las aplicaciones web son una herramienta que proporciona un conjunto de aplicaciones a los clientes que se conectan a él. Este tiene una serie de funciones, características, ventajas y desventajas.\nMarca la opción correcta de la siguiente afirmación:",
+   "o": [
+    "Son más rápidas.",
+    "Están más expuestas a ataques externos.",
+    "Todas las respuestas son correctas.",
+    "Son más baratas."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "des-d78c590c",
+   "k": "d",
+   "s": "UF2. ¿Qué indica la variable de entorno JAVA_HOME?.",
+   "o": [
+    "La ubicación de los scripts en Java.",
+    "Ninguna respuesta es correcta.",
+    "La ruta de los archivos en Java.",
+    "La ubicación de los scripts de Tomcat."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "des-eaad4ac6",
+   "k": "d",
+   "s": "UF2. ¿Qué tipo de ataque no se produce en un servidor de aplicaciones?.",
+   "o": [
+    "Ataques al flujo de información que se transmite.",
+    "Ataque a dispositivos externos de entrada/salida.",
+    "Ataques al equipo servidor.",
+    "Ataques a la computadora cliente."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "des-d34a013f",
+   "k": "d",
+   "s": "UF2. Crea los ficheros log para acceder a la información de los clientes como por ejemplo la sesión o la autenticación de los usuarios:",
+   "o": [
+    "Remote Address Filter.",
+    "Single Sing On.",
+    "Access Log Valve.",
+    "Request Dumper."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "des-aa97cdbe",
+   "k": "d",
+   "s": "UF2. Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiendo del resultado, el acceso será o no permitido.",
+   "o": [
+    "Remote Address Filter.",
+    "Single Sing On.",
+    "Access Log Valve.",
+    "Request Dumper."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "des-116f52ae",
+   "k": "d",
+   "s": "UF2. Esta herramienta de depuración describe los detalles de los registros log.",
+   "o": [
+    "Single Sing On.",
+    "Remote Address Filter.",
+    "Request Dumper.",
+    "Access Log Valve."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "des-9ab27013",
+   "k": "d",
+   "s": "UF2. Es la válvula que permite la la identificación de un usuario desde cualquier dispositivo conectado a nuestra red y, por tanto, con acceso al servidor que lo comprueba.",
+   "o": [
+    "Remote Address Filter.",
+    "Single Sing On.",
+    "Access Log Valve.",
+    "Request Dumper."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "des-40c00fc9",
+   "k": "d",
+   "s": "UF2. Señala cuales de estas son prácticas para mejorar la seguridad de las aplicaciones web alojadas en el servidor:",
+   "o": [
+    "Utilizar cortafuegos leo más actuales posibles.",
+    "Todas son correctas.",
+    "Cumplir severamente las normas de seguridad de las contraseñas establecidas.",
+    "Deshabilitar aquellos servicios y cuentas que no utilicemos."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "des-87d6ecef",
+   "k": "d",
+   "s": "UF2. ¿Qué es un archivo WAR?.",
+   "o": [
+    "Ninguna respuesta es correcta.",
+    "Un código HTML.",
+    "Un archivo de estilos.",
+    "Una aplicación web empaquetada."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "des-f5a02abc",
+   "k": "d",
+   "s": "UF2. ¿Qué es el SSO?.",
+   "o": [
+    "Ninguna respuesta es correcta.",
+    "Herramienta para ver detalles de los registros log.",
+    "Crea los ficheros log para acceder a la info de los clientes.",
+    "Es una capa que permite la identificación de un usuario a muchos entornos."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "des-a11da28d",
+   "k": "d",
+   "s": "UF2. Para ver la lista de aplicaciones desplegadas podemos usar el comando:",
+   "o": [
+    "webapps.",
+    "applications.",
+    "list.",
+    "apps."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "des-2cd3f168",
+   "k": "d",
+   "s": "Un servidor servlet solo permite el uso de archivos JSP.",
+   "o": [
+    "Falso",
+    "Verdadero"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     28
+    ]
+   ],
+   "h": "Un servidor servlet, como Apache Tomcat, permite:\n\nEjecutar Servlets (clases Java que responden a peticiones HTTP).\n\nEjecutar archivos JSP (JavaServer Pages, que se traducen en servlets automáticamente)."
+  },
+  {
+   "id": "des-1246d68b",
+   "k": "d",
+   "s": "El protocolo FTPS emplea el cifrado SSL/TLS para proteger los datos.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     29
+    ]
+   ],
+   "h": "FTPS (FTP Secure) es una extensión del protocolo FTP que añade cifrado SSL/TLS para proteger:\n\nEl canal de control (donde se envían comandos como login, etc.)\n\nEl canal de datos (donde se transfieren archivos)\n\nGracias a SSL/TLS, la autenticación y los datos están cifrados, a diferencia del FTP tradicional que transmite todo en texto plano."
+  },
+  {
+   "id": "des-669b4232",
+   "k": "d",
+   "s": "Los ataques se pueden clasificar en tres niveles: cliente, servidor y flujo de información.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "des-d0ccde96",
+   "k": "d",
+   "s": "¿Qué archivo define la configuración de los registros en un servidor Apache?",
+   "o": [
+    "httpd.conf",
+    "apache2.conf",
+    "server.conf",
+    "000-default.conf"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     31
+    ]
+   ]
+  },
+  {
+   "id": "des-1d0e12ff",
+   "k": "d",
+   "s": "Javascript se ejecuta del lado del servidor, al igual que los servlets.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     32
+    ]
+   ],
+   "h": "JavaScript se ejecuta del lado del cliente (en el navegador del usuario).\n\nSirve para manipular el DOM, validar formularios, hacer peticiones AJAX, etc.\n\nAunque Node.js permite usar JavaScript del lado del servidor, por defecto JavaScript en aplicaciones web tradicionales es cliente.\n\nServlets, en cambio, sí se ejecutan del lado del servidor.\n\nSon componentes Java que procesan peticiones HTTP y generan respuestas."
+  },
+  {
+   "id": "des-8516a580",
+   "k": "d",
+   "s": "¿Cómo facilitan las aplicaciones servlet la implementación de una aplicación web en diferentes servidores web?",
+   "o": [
+    "Las aplicaciones servlet están diseñadas exclusivamente para servidores web específicos, limitando su despliegue a uno único.",
+    "La implementación de aplicaciones servlet se limita al entorno de desarrollo, sin posibilidad de desplegarse en servidores web externos.",
+    "Las aplicaciones servlet permiten la ejecución de código JavaScript en cualquier servidor web.",
+    "Gracias a las aplicaciones servlet, se logra la independencia del servidor, lo que posibilita el despliegue en diferentes servidores web."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     33
+    ]
+   ],
+   "h": "Las aplicaciones servlet están basadas en la especificación Java EE (ahora Jakarta EE).\n\nEsto significa que pueden ejecutarse en cualquier contenedor de servlets compatible (como Tomcat, Jetty, WildFly, etc.).\n\nEste diseño proporciona portabilidad e independencia del servidor, lo cual facilita el despliegue en distintos entornos sin modificar el código."
+  },
+  {
+   "id": "des-979aaed4",
+   "k": "d",
+   "s": "La administración de aplicaciones web requiere que los servicios de servlets y JSP estén iniciados en el servidor.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     34
+    ]
+   ]
+  },
+  {
+   "id": "des-265e7909",
+   "k": "d",
+   "s": "FTP no requiere que el cliente y servidor establezcan una conexión previa.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     35
+    ]
+   ],
+   "h": "FTP sí requiere que el cliente y el servidor establezcan una conexión previa: primero se abre la conexión de control (usualmente al puerto 21 del servidor) donde se intercambian comandos. Solo después, para la transferencia de datos, se establece la(s) conexión(es) de datos. Sin esa conexión de control inicial, no podría negociarse ni iniciarse la transferencia."
+  },
+  {
+   "id": "des-82ef80bd",
+   "k": "d",
+   "s": "¿Qué permite la autenticación SSL en un servidor de aplicaciones?",
+   "o": [
+    "Establecer conexiones seguras mediante HTTPS",
+    "Reforzar las contraseñas de los usuarios",
+    "Permitir el acceso a todos los usuarios",
+    "Deshabilitar los servicios de red"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     36
+    ]
+   ],
+   "h": "SSL/TLS en un servidor de aplicaciones permite cifrar el canal de comunicación y autenticar el servidor (y opcionalmente el cliente), habilitando conexiones HTTPS seguras.\n\nNo refuerza contraseñas ni concede acceso a todos, ni deshabilita servicios de red.\n\nPor tanto, su función principal es habilitar comunicaciones seguras (HTTPS)."
+  },
+  {
+   "id": "des-9e24d3f2",
+   "k": "d",
+   "s": "El puerto 21 en FTP se utiliza para el control de la conexión.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     37
+    ]
+   ],
+   "h": "El puerto 21 en FTP se usa para el canal de control, donde se intercambian comandos entre cliente y servidor."
+  },
+  {
+   "id": "des-2787dd17",
+   "k": "d",
+   "s": "FTP requiere el uso de un solo puerto TCP para su funcionamiento.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     38
+    ]
+   ],
+   "h": "FTP necesita al menos dos puertos TCP: uno para el canal de control (usualmente el 21) y otro para el canal de datos (20 en modo activo o un puerto aleatorio en modo pasivo)."
+  },
+  {
+   "id": "des-2f0ae55e",
+   "k": "d",
+   "s": "¿Qué tipo de certificados se pueden utilizar en un almacén de clave SSL?",
+   "o": [
+    "Certificados de claves públicas",
+    "Certificados autofirmados",
+    "Certificados de usuario",
+    "Certificados de red"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "des-4d138b34",
+   "k": "d",
+   "s": "Para garantizar la seguridad del servidor, es necesario controlar los accesos de los usuarios y sus permisos.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "des-15bb15e1",
+   "k": "d",
+   "s": "¿Qué paso se realiza antes de iniciar una aplicación en Tomcat Web Manager?",
+   "o": [
+    "Configurar los archivos de seguridad",
+    "Editar el archivo de configuración del navegador",
+    "Comprobar el estado de la aplicación",
+    "Reiniciar el servidor de aplicaciones"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "des-35323311",
+   "k": "d",
+   "s": "La autorización permite que los usuarios tengan acceso a todas las secciones del sistema sin restricciones.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     42
+    ]
+   ],
+   "h": "La autorización se encarga de restringir el acceso según los permisos asignados, no de permitir acceso sin restricciones. Determina qué recursos o secciones puede usar cada usuario, aplicando el principio de mínimo privilegio."
+  },
+  {
+   "id": "des-bd7b580a",
+   "k": "d",
+   "s": "El modo de conexión pasivo de FTP es más seguro que el modo activo.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "des-8868c52c",
+   "k": "d",
+   "s": "Los usuarios anónimos tienen acceso ilimitado a los servidores FTP.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     44
+    ]
+   ],
+   "h": "Los usuarios anónimos en FTP tienen acceso restringido, normalmente solo a un directorio específico (por ejemplo, /pub) y con permisos limitados (suele ser solo lectura o subida en carpetas controladas). No tienen acceso ilimitado al servidor ni a todas sus áreas."
+  },
+  {
+   "id": "des-c73b20af",
+   "k": "d",
+   "s": "¿Qué tipo de usuario FTP tiene permisos definidos en un archivo de texto?",
+   "o": [
+    "Usuarios del sistema",
+    "Usuarios virtuales",
+    "Usuarios invitados",
+    "Usuarios anónimos"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     45
+    ]
+   ],
+   "h": "Usuarios del sistema usan cuentas del SO y sus permisos vienen de la configuración de usuarios/grupos del sistema.\n\nUsuarios invitados no es una categoría estándar con archivo de texto de permisos.\n\nUsuarios anónimos tienen acceso público y permisos muy limitados, pero no se definen por un archivo de texto con credenciales."
+  },
+  {
+   "id": "des-c8965d45",
+   "k": "d",
+   "s": "¿Qué puerto se utiliza normalmente para la transmisión de datos en FTP?",
+   "o": [
+    "Puerto 443",
+    "Un puerto definido por el administrador del servidor",
+    "Puerto 8080",
+    "Puerto 22"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     46
+    ]
+   ]
+  },
+  {
+   "id": "des-541b118c",
+   "k": "d",
+   "s": "La validación de las entradas y comandos SQL es crucial para evitar ataques a la base de datos.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-uf2-examen-ilerna",
+     47
+    ]
+   ]
+  },
+  {
+   "id": "des-931d5c65",
+   "k": "d",
+   "s": "¿Cuál es la relación entre SSL/TLS y el protocolo HTTPS?",
+   "o": [
+    "SSL/TLS es un conjunto de protocolos utilizados exclusivamente para autenticar a los usuarios en conexiones HTTPS.",
+    "SSL/TLS proporciona autenticación y privacidad en la comunicación a través de internet, y se implementa específicamente en el protocolo HTTPS.",
+    "HTTPS es una versión mejorada de SSL/TLS que utiliza un cifrado más fuerte para proteger la información transmitida entre el cliente y el servidor.",
+    "SSL/TLS es un protocolo independiente que no guarda relación con HTTPS en la transferencia de información en internet."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "des-3faf128e",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones NO influye en la configuración de un servidor?",
+   "o": [
+    "La capacidad de almacenamiento disponible en el servidor.",
+    "El contenido de las páginas y los lenguajes de programación utilizados.",
+    "El tipo de transmisión HTTP utilizado para la comunicación.",
+    "La elección del proveedor de servicios de Internet (ISP)."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "des-d3f3aafa",
+   "k": "d",
+   "s": "Marca la respuesta correcta:\n\n\"El despliegue de una aplicación web se puede realizar utilizando...\"",
+   "o": [
+    "El método war",
+    "El método TAR",
+    "El método ZIP",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "des-44a13237",
+   "k": "d",
+   "s": "¿Cuál es el papel del puerto 443 en la implementación del protocolo HTTPS?",
+   "o": [
+    "El puerto 443 TCP se utiliza para traducir el nombre de dominio en dirección IP a través del servicio DNS.",
+    "El puerto 443 TCP es el encargado de alojar la página web en el servidor antes de que se realice la transferencia al cliente.",
+    "El puerto 443 TCP es el puerto estándar utilizado por el protocolo HTTPS para transferir páginas web de forma cifrada al cliente.",
+    "El puerto 443 TCP es opcional y no se requiere configurarlo para permitir el acceso a páginas web a través del protocolo HTTPS."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "des-980210db",
+   "k": "d",
+   "s": "Internet se ha convertido en una herramienta básica para la vida diaria tanto para el ámbito laboral como el personal. En esencia, el elemento básico que hace posible la conexión a esta red mundial de equipos conectados no es más que un equipo cliente que mediante un navegador se conecta a un servidor web que contiene una información que al cliente interesa.\n\nMarca la respuesta correcta:\nUna máquina servidor debe estar operativo:",
+   "o": [
+    "365 días del año 24 horas.",
+    "364 días al año 24 horas. (1 día de mantenimiento).",
+    "364 días al año 23 horas.",
+    "Se apaga por las noches para ahorrar energía."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "des-2337df36",
+   "k": "d",
+   "s": "En phpDocumentor, ¿qué marca debemos utilizar para documentar a nivel de fichero?",
+   "o": [
+    "@package",
+    "@deprecated",
+    "@file",
+    "@access"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     6
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     35
+    ],
+    [
+     "despliegue-preguntas-examen",
+     43
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     48
+    ]
+   ]
+  },
+  {
+   "id": "des-ed304649",
+   "k": "d",
+   "s": "Vamos a trabajar sobre el entorno de Eclipse, para proceder a la instalación ejecutaremos desde un terminal el siguiente código:",
+   "o": [
+    "#apt-get install eclipse",
+    "#apt-get install visual studio",
+    "#apt-get desinstall eclipse",
+    "Ninguna respuesta es la correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "des-be723676",
+   "k": "d",
+   "s": "El protocolo HTTP realiza las operaciones pertinentes para que la información viaje de forma segura entre las estaciones cliente y servidor:",
+   "o": [
+    "Verdadero.",
+    "Falso."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "des-15f9a1d0",
+   "k": "d",
+   "s": "Marca la respuesta correcta:\n\n\"Al detener el servidor de aplicaciones Tomcat...\"",
+   "o": [
+    "Las sesiones activas se almacenan en el disco",
+    "Las sesiones pasivas se almacenan en el disco",
+    "Las sesiones pasivas y activas se almacenan en el disco",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "des-a70f9076",
+   "k": "d",
+   "s": "¿Cuál de las siguientes expresiones no es una función que podamos realizar en el sistema de control de versiones?",
+   "o": [
+    "Controlar los diferentes niveles de la capa OSI",
+    "Mantener las distintas ramas del proyecto",
+    "Realizar cambios en los ficheros",
+    "Actualizar una copia local al servidor"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     11
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     129
+    ]
+   ]
+  },
+  {
+   "id": "des-4c0c3c6e",
+   "k": "d",
+   "s": "¿Cuál es uno de los factores que puede influir en la configuración del servidor web?",
+   "o": [
+    "El tamaño de las imágenes utilizadas en las páginas web, ya que las imágenes de gran tamaño pueden requerir más capacidad de almacenamiento y ancho de banda para transmitirse correctamente.",
+    "El tipo de transmisión HTTP, ya que las características de la comunicación HTTP pueden variar y afectar las opciones de configuración del servidor web.",
+    "El número de enlaces externos en las páginas web, ya que los enlaces a recursos externos pueden aumentar el tiempo de carga de las páginas y requerir ajustes en la configuración del servidor.",
+    "La frecuencia de actualización de contenido, ya que los servidores web deben estar configurados para manejar actualizaciones frecuentes de contenido sin afectar el rendimiento del sitio."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-183ef0e5",
+   "k": "d",
+   "s": "En el control de versiones, ¿qué es un conjunto ordenado de revisiones?",
+   "o": [
+    "Una rama de trabajo",
+    "Un repositorio",
+    "Un tronco",
+    "Un parche"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     13
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     32
+    ],
+    [
+     "despliegue-preguntas-examen",
+     33
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "des-bd015bb7",
+   "k": "d",
+   "s": "¿Qué comando se puede utilizar para buscar los paquetes disponibles en el repositorio de Ubuntu para instalar los módulos adicionales de Apache?",
+   "o": [
+    "apt-cache list libapache2-mod",
+    "apt-cache show libapache2-mod",
+    "apt-cache search libapache2-mod",
+    "apt-cache find libapache2-mod"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "des-bc201c42",
+   "k": "d",
+   "s": "¿Cuáles son los pasos para verificar un certificado digital en el navegador Mozilla Firefox?",
+   "o": [
+    "Conectarse a una dirección web segura, acceder a las opciones de configuración y seleccionar \"Ver certificado\" en la pestaña de Seguridad.",
+    "Acceder a una dirección web segura, dirigirse a las opciones de configuración, seleccionar \"Más información\" y luego \"Ver certificado\" en la pestaña de Seguridad.",
+    "Navegar a una dirección web segura, hacer clic en el icono de candado en la barra de direcciones y seleccionar \"Ver certificado\".",
+    "Acceder al menú de configuración, elegir la opción \"Ver certificado\" y luego buscar el certificado en la lista desplegable."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "des-6b300392",
+   "k": "d",
+   "s": "¿Cuál es la carpeta del servidor apache para su configuración? Marca la respuesta correcta:",
+   "o": [
+    "httpd.conf",
+    "http.conf",
+    "https.conf",
+    "apache.conf"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "des-20888407",
+   "k": "d",
+   "s": "La arquitectura Web consiste en un modelo de tres capas que son:",
+   "o": [
+    "Capa de bases de datos, servidores de aplicaciones y clientes de servicios web.",
+    "Capa de directorios, servidores de aplicaciones y clientes de servicio web.",
+    "Servidor de aplicaciones web, capa OSI y capa de servicio de directorios.",
+    "Ninguna de las respuestas es correcta."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     17
+    ],
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     20
+    ],
+    [
+     "despliegue-preguntas-examen",
+     20
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     97
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "des-d7623700",
+   "k": "d",
+   "s": "¿A través de que protocolo se realiza la transferencia de ficheros entre cliente y servidor?",
+   "o": [
+    "FTP",
+    "TCP",
+    "UDP",
+    "DNS"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "des-366f2116",
+   "k": "d",
+   "s": "A la hora de realizar la documentación hay que tener en cuenta tres aspectos:",
+   "o": [
+    "La interfaz, la implementación y la toma de decisiones",
+    "@access, @author y @copyright",
+    "HTML, PDF y XML",
+    "La instalación, la configuración y el uso"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "des-221c2e8a",
+   "k": "d",
+   "s": "¿Cuáles son los aspectos que el administrador del servidor FTP debe tener en cuenta al configurar la parte del servidor para cualquier opción de transferencia mediante el protocolo FTP?",
+   "o": [
+    "Configurar la dirección IP del servidor, definir usuarios y sus permisos de acceso, especificar la numeración de los puertos y elegir la carpeta de trabajo para cada usuario.",
+    "Establecer la seguridad de la red, crear usuarios con contraseñas, seleccionar el tipo de cifrado a utilizar y configurar la velocidad de transferencia.",
+    "Definir los protocolos de encriptación a utilizar, establecer la política de contraseñas, configurar la autenticación de dos factores y asignar permisos de escritura a los usuarios.",
+    "Configurar la velocidad de conexión, definir los límites de ancho de banda, establecer la frecuencia de copias de seguridad y asignar permisos de lectura y escritura en todas las carpetas del servidor."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "des-2dcf6bb3",
+   "k": "d",
+   "s": "¿Cuál de las siguientes sentencias sobre 'Git' es falsa?",
+   "o": [
+    "Es deficiente en grandes proyectos y posee una gran capacidad para crear sistemas de ramificación",
+    "El área de preparación es una de las secciones principales",
+    "Los archivos Git se pueden encontrar en tres formas: Confirmado, Modificado y Preparado",
+    "Esta escrito en C"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "des-4d3f3b04",
+   "k": "d",
+   "s": "¿Por qué algunas grandes empresas emiten certificados propios para sus empleados en lugar de confiar en entidades certificadoras externas?",
+   "o": [
+    "Para reducir los costos asociados con la emisión de certificados.",
+    "Para garantizar un mayor nivel de seguridad al restringir el acceso solo a personal autorizado.",
+    "Porque las entidades certificadoras externas no están disponibles para empresas grandes.",
+    "Para simplificar el proceso de autenticación y privacidad en la comunicación interna."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "des-e14751ae",
+   "k": "d",
+   "s": "¿En qué ruta necesitamos crear el archivo phpinfo.php para comprobar que Apache ejecuta código PHP?",
+   "o": [
+    "/var/www/html",
+    "/usr/local/tomcat/webapps/ROOT",
+    "/var/apache/web",
+    "/usr/local/ant"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     23
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     5
+    ],
+    [
+     "despliegue-preguntas-examen",
+     53
+    ]
+   ]
+  },
+  {
+   "id": "des-92fb2453",
+   "k": "d",
+   "s": "¿Qué comando se utiliza para habilitar el módulo auth-digest?",
+   "o": [
+    "sudo a2mod auth-digest",
+    "sudo a2enable auth-digest",
+    "sudo a2enmod auth-digest",
+    "sudo enablemod auth-digest"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "des-dc8e9f7f",
+   "k": "d",
+   "s": "Desde las opciones se puede seleccionar “Ant Home Entries”, desde el que podremos añadir librerías.\n\nIndica cuál de las siguientes librerías son librerías Ant:",
+   "o": [
+    "Catalina-ant.jar",
+    "Tomcat-coyote.jar",
+    "Tomcat-util.jar",
+    "Tomcat-juli.jar"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "des-4780a33f",
+   "k": "d",
+   "s": "¿Cuál es la función de la marca @deprecated en un DocBlock de phpDocumentor y cuál es su propósito en la documentación del código?",
+   "o": [
+    "La marca @deprecated indica que el elemento es privado y no se generará documentación, y su propósito es incluir enlaces internos en la documentación.",
+    "La marca @deprecated indica que el elemento no debe ser utilizado en futuras versiones del código porque puede quedar obsoleto, y su propósito es mostrar información sobre derechos de autor.",
+    "La marca @deprecated indica que el elemento está disponible desde una versión específica del paquete, y su propósito es documentar parámetros que recibe una función.",
+    "La marca @deprecated indica que el elemento no debería aparecer en la documentación pública porque es información interna, y su propósito es documentar el valor devuelto por una función."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "des-c5e35391",
+   "k": "d",
+   "s": "¿Qué realiza la siguiente instrucción?\n\n#apt-get install apache2",
+   "o": [
+    "Instala servidor web Apache desde terminal.",
+    "Instala servidor web Apache desde la web.",
+    "Instala el servidor tomcat desde terminal.",
+    "Instala el usuario root en el servidor."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     27
+    ],
+    [
+     "despliegue-preguntas-examen",
+     5
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     5
+    ],
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "des-06e5d570",
+   "k": "d",
+   "s": "¿Qué consecuencia puede tener el proceso de cifrado de la información en el protocolo HTTPS en el rendimiento del servidor web?",
+   "o": [
+    "Acelera el tiempo de procesamiento de datos.",
+    "Reduce la carga en el servidor al disminuir el número de solicitudes.",
+    "Puede afectar negativamente al rendimiento debido al tiempo de procesamiento adicional requerido para cifrar y descifrar datos.",
+    "Mejora la velocidad de transferencia al eliminar la necesidad de encriptar la información."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     28
+    ]
+   ]
+  },
+  {
+   "id": "des-1f1df907",
+   "k": "d",
+   "s": "¿Cuál es el propósito principal de Javadoc?",
+   "o": [
+    "Generar documentación en XML a partir de los comentarios insertados en el código de Java.",
+    "Documentar las clases de Java para evitar que la información quede obsoleta con el tiempo.",
+    "Proporcionar un estándar para el desarrollo de clases en Java.",
+    "Extraer comentarios del código para generar una documentación en formato de texto plano."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "des-74701fb5",
+   "k": "d",
+   "s": "Un descriptor de despliegue:",
+   "o": [
+    "Todas las respuestas son correctas.",
+    "Es un único archivo.",
+    "Tiene formato XML.",
+    "Describe las características de despliegue de una aplicación web."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "des-221759d1",
+   "k": "d",
+   "s": "¿Cómo se diferencian las etiquetas de bloque de las etiquetas inline en la documentación de las clases de Java?",
+   "o": [
+    "Las etiquetas de bloque se usan solo en la sección de etiquetas mientras que las etiquetas inline se pueden usar tanto en la descripción principal como en la sección de etiquetas.",
+    "Las etiquetas de bloque se usan al final de una línea mientras que las etiquetas inline se utilizan al principio de una línea.",
+    "Las etiquetas de bloque se utilizan para descripciones principales mientras que las etiquetas inline se utilizan para secciones específicas de la documentación.",
+    "Las etiquetas de bloque se utilizan para descripciones de clases mientras que las etiquetas inline se utilizan para descripciones de métodos."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     31
+    ]
+   ]
+  },
+  {
+   "id": "des-59d4ba95",
+   "k": "d",
+   "s": "¿Qué herramienta nos permite generar documentación a partir de un código?",
+   "o": [
+    "phpDocumentor",
+    "Apache",
+    "Adobe",
+    "Cualquier editor de texto como notepad++"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     32
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "des-96dce088",
+   "k": "d",
+   "s": "¿Qué pasos son necesarios para permitir el acceso a una página web a través del protocolo HTTPS?",
+   "o": [
+    "Traducir el nombre del dominio en dirección IP mediante el servicio DNS y configurar el servidor para recibir peticiones en el puerto 443 TCP.",
+    "Traducir el nombre del dominio en dirección IP mediante el servicio DNS y configurar el servidor para recibir peticiones en el puerto 80 TCP.",
+    "Configurar el servidor para recibir peticiones en el puerto 80 TCP y solicitar un certificado seguro para el dominio.",
+    "Configurar el servidor para recibir peticiones en los puertos 80 y 443 TCP, y asignar un certificado seguro al dominio."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     33
+    ]
+   ],
+   "h": "Según el libro, para permitir el acceso a una página web a través del protocolo HTTPS, es necesario configurar el servidor para recibir peticiones en los puertos 80 y 443 TCP. Además, se menciona que al transferir la página al cliente mediante el protocolo HTTPS, se cifra la información de acuerdo con un certificado seguro asignado al dominio.\n\nLa opción marcada como correcta aborda ambos aspectos necesarios para habilitar el acceso a través de HTTPS. Las otras opciones no mencionan adecuadamente la necesidad de configurar el servidor para recibir peticiones en el puerto 443 TCP y asignar un certificado seguro al dominio."
+  },
+  {
+   "id": "des-c3c468eb",
+   "k": "d",
+   "s": "¿Qué funcionamientos básicos tiene una página web dinámica?\n\nSelecciona las respuestas correctas:",
+   "o": [
+    "Solo almacenamiento de información.",
+    "El procesador tiene poco trabajo.",
+    "Necesita PHP y base de datos en funcionamiento.",
+    "Solo se necesita que el servidor web disponga de soporte html/xhtml/css."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     34
+    ]
+   ]
+  },
+  {
+   "id": "des-56fc61ec",
+   "k": "d",
+   "s": "¿Cuál es la posible solución recomendada para el error \"Acceso denegado\" al intentar subir datos mediante un servidor FTP, según el libro?",
+   "o": [
+    "Verificar que el cliente tenga una conexión estable a Internet y reiniciar el servidor FTP.",
+    "Comprobar las credenciales del usuario y los permisos para acceder a las carpetas, así como las operaciones permitidas en cada una de ellas.",
+    "Desactivar temporalmente el cortafuegos del cliente y del servidor para permitir la conexión.",
+    "Asegurarse de que el cliente no esté utilizando aplicaciones de transferencia de archivos concurrentes."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     35
+    ]
+   ]
+  },
+  {
+   "id": "des-228d3ee5",
+   "k": "d",
+   "s": "Acerca de Apache, podemos decir que:",
+   "o": [
+    "Está estructurado en módulos.",
+    "Es un servidor web poco extendido en el mercado.",
+    "No es gratuito, aunque es bastante económico.",
+    "Está disponible para GNU/Linux únicamente."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     36
+    ]
+   ]
+  },
+  {
+   "id": "des-45492434",
+   "k": "d",
+   "s": "Recordemos el concepto de Tomcat:",
+   "o": [
+    "Un servidor que incluye el servicio web.",
+    "Un servidor que incluye un servicio Apache.",
+    "Un servidor que incluye el servicio de aplicaciones.",
+    "Todas las respuestas son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     37
+    ]
+   ]
+  },
+  {
+   "id": "des-0de62b3b",
+   "k": "d",
+   "s": "¿Cuál es la estructura básica de un servidor web que aloja aplicaciones servlet?",
+   "o": [
+    "La estructura básica comprende un conjunto de archivos servlet empaquetados dentro de carpetas que contienen páginas HTML y JSP, así como otros recursos necesarios para el funcionamiento de la aplicación web.",
+    "El árbol de directorio comienza con el directorio raíz, del cual cuelgan los directorios que contienen tanto páginas estáticas (HTML) como páginas dinámicas (JSP), además de subcarpetas con archivos servlets, beans y librerías para la implementación del código.",
+    "Los archivos servlets se organizan en subdirectorios dentro de las carpetas que contienen páginas estáticas y dinámicas, mientras que las librerías y otros recursos necesarios se encuentran en el directorio raíz del servidor web.",
+    "La estructura básica incluye principalmente archivos HTML y JSP empaquetados junto con archivos servlets en el directorio raíz del servidor web, sin necesidad de una organización jerárquica de carpetas."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     38
+    ]
+   ]
+  },
+  {
+   "id": "des-8b762b86",
+   "k": "d",
+   "s": "¿Cuál es el propósito principal de phpDocumentor, y qué parámetros se deben indicar al generar la documentación utilizando esta herramienta?",
+   "o": [
+    "El propósito principal de phpDocumentor es generar documentación similar a JavaDoc para el código PHP, y al generar la documentación se deben indicar el formato de salida, el directorio del código y el nombre del paquete.",
+    "El propósito principal de phpDocumentor es facilitar la implementación de código PHP, y al generar la documentación se deben indicar el formato de salida, el directorio del código y si la documentación será pública o interna.",
+    "El propósito principal de phpDocumentor es generar documentación para código PHP de forma automatizada, y al generar la documentación se deben indicar el directorio del código, el directorio de salida y el formato de salida.",
+    "El propósito principal de phpDocumentor es proporcionar una interfaz web para la documentación de código PHP, y al generar la documentación se deben indicar los paquetes a documentar, el directorio de salida y si la documentación será pública o interna."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "des-c3fcb3fa",
+   "k": "d",
+   "s": "Marca la respuesta correcta:\n\n\"¿De qué dos formas podemos trabajar con una herramienta de generación de documentación?\"",
+   "o": [
+    "Tanto en línea de comandos como en entorno web",
+    "Solo en línea de comandos",
+    "Solo en entorno web",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "des-57069d8f",
+   "k": "d",
+   "s": "Una vez configurado el servicio de directorios, debemos comprobar su estado mediante el comando service, seguido de sus diferentes opciones disponibles.\n\n¿Cuáles son los estados del servidor una vez configurado el servicio? Marca la respuesta correcta:",
+   "o": [
+    "Start, stop y restart",
+    "Start",
+    "Start y stop",
+    "Start, stop y reset"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "des-d1d211b0",
+   "k": "d",
+   "s": "¿Cuál de las siguientes afirmaciones es correcta sobre las marcas @author, @since y @version en un DocBlock de phpDocumentor y su propósito en la documentación del código?",
+   "o": [
+    "La marca @author indica el autor del código, @since indica que el elemento está disponible desde una determinada versión del paquete y @version indica la versión actual del elemento. Su propósito es documentar parámetros que recibe una función.",
+    "La marca @since indica que el elemento está disponible desde una determinada versión del paquete, @version indica la versión actual del elemento y @author indica el autor del código. Su propósito es incluir enlaces internos en la documentación.",
+    "La marca @version indica la versión actual del elemento, @since indica que el elemento está disponible desde una determinada versión del paquete y @author indica el autor del código. Su propósito es mostrar información sobre derechos de autor.",
+    "La marca @author indica el autor del código, @version indica la versión actual del elemento y @since indica que el elemento está disponible desde una determinada versión del paquete. Su propósito es advertir a los desarrolladores sobre elementos obsoletos en la documentación del código."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     42
+    ]
+   ]
+  },
+  {
+   "id": "des-0fa9e14c",
+   "k": "d",
+   "s": "¿Cuál es la diferencia principal entre el tratamiento de seguridad implícito (FTPS) y explícito (FTPES) en FTP?",
+   "o": [
+    "FTPS utiliza un cifrado de extremo a extremo mientras que FTPES solo cifra la información durante la transferencia.",
+    "En FTPS, el cliente asume la seguridad desde el inicio de la conexión, mientras que en FTPES el cliente se conecta de forma no segura y luego cambia al modo seguro.",
+    "FTPS utiliza un conjunto de claves públicas y privadas, mientras que FTPES solo utiliza claves públicas para el cifrado.",
+    "En FTPES, el cifrado está relacionado con el puerto utilizado, mientras que en FTPS el cifrado depende de los protocolos TSL o SSL."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "des-34e4af0e",
+   "k": "d",
+   "s": "Marca si la siguiente afirmación es verdadera o falsa:\n\n\"La configuración del servidor puede variar dependiendo del peso de la información que contenga el mismo.\"",
+   "o": [
+    "Verdadero.",
+    "Falso."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "des-49db0259",
+   "k": "d",
+   "s": "Si al acceder a una página web no es necesaria la intervención de código en el lado del servidor o en el lado del cliente, entonces entenderemos que la página es:",
+   "o": [
+    "Dinámica.",
+    "Estática.",
+    "Movible.",
+    "XML."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "des-e7ec83c0",
+   "k": "d",
+   "s": "¿Cuál es el proceso que se realiza cuando un cliente solicita acceder a una página web a través del protocolo HTTPS?",
+   "o": [
+    "El cliente solicita la página a través del protocolo HTTP, luego el servidor traduce el nombre del dominio en dirección IP y, finalmente, se realiza el cifrado de la información.",
+    "Después de que el cliente solicita la página, el servidor traduce el nombre del dominio en dirección IP mediante el servicio DNS y luego aloja la página en el puerto 443 TCP mientras cifra la información antes de transferirla al cliente.",
+    "El servidor recibe la petición del cliente y, después de traducir el nombre del dominio en dirección IP, aloja la página en el puerto 80 TCP y realiza el cifrado de la información antes de transferirla al cliente.",
+    "Tras recibir la solicitud del cliente, el servidor utiliza el protocolo HTTP por defecto, luego traduce el nombre del dominio en dirección IP y, finalmente, aloja la página en el puerto 443 TCP mientras realiza la autenticación del certificado del navegador."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     46
+    ]
+   ]
+  },
+  {
+   "id": "des-fdd2a567",
+   "k": "d",
+   "s": "¿Qué protocolo utiliza el servidor web para implementar la seguridad en la transmisión de información?",
+   "o": [
+    "FTP",
+    "HTTPS",
+    "HTTP",
+    "SMTP"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     47
+    ]
+   ]
+  },
+  {
+   "id": "des-7abe8c39",
+   "k": "d",
+   "s": "¿Qué indican los indicadores en los comentarios de Javadoc?",
+   "o": [
+    "Especifican el tipo de dato que devuelve un método.",
+    "Proporcionan instrucciones detalladas sobre cómo utilizar una clase.",
+    "Describen las funciones de clases y métodos para que otros programadores puedan entender y utilizar la clase correspondiente.",
+    "Indican la versión y el autor de cada clase y método en el código."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     48
+    ]
+   ],
+   "h": "El libro menciona que los indicadores, que comienzan con @, se utilizan para indicar la versión y el autor de cada clase y método en el código. Las otras opciones no son mencionadas en el libro como funciones de los indicadores de Javadoc."
+  },
+  {
+   "id": "des-1d378b37",
+   "k": "d",
+   "s": "¿Qué indica el navegador en caso de que no reconozca el certificado emitido por un sitio web?",
+   "o": [
+    "Muestra un mensaje de error sin ofrecer opciones adicionales al usuario.",
+    "Proporciona una opción para agregar una excepción y confiar en el sitio web después de mostrar un mensaje de error.",
+    "Cierra automáticamente la conexión con el sitio web y muestra un aviso de certificado no válido.",
+    "Redirige al usuario a una página de ayuda para solucionar problemas de certificados."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     49
+    ]
+   ]
+  },
+  {
+   "id": "des-eaa180bc",
+   "k": "d",
+   "s": "¿Qué paso se debe realizar para restringir el acceso a determinados usuarios desde el servidor?",
+   "o": [
+    "Deshabilitar el módulo auth-basic del servidor.",
+    "Eliminar el paquete apache2-utils.",
+    "Crear un archivo htpasswd con las credenciales de los usuarios permitidos.",
+    "Editar el directorio de configuración 000-default.conf para permitir el acceso a los usuarios."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "des-2d0f47b4",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones NO influye en la configuración de un servidor?",
+   "o": [
+    "El peso de la información que contiene el servidor.",
+    "El contenido de las páginas y los lenguajes utilizados.",
+    "El tipo de transmisión HTTP utilizado para la comunicación.",
+    "La elección del navegador web utilizado por los usuarios."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     51
+    ]
+   ]
+  },
+  {
+   "id": "des-fd32a5e3",
+   "k": "d",
+   "s": "A la hora de subir datos mediante un servidor FTP un posible error es \"Al cliente FTP se le muestra el mensaje de que hay demasiadas conexiones abiertas\".",
+   "o": [
+    "Verdadero.",
+    "Falso."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     52
+    ]
+   ]
+  },
+  {
+   "id": "des-aa58b355",
+   "k": "d",
+   "s": "¿Qué características definen a las plantillas en Javadoc?",
+   "o": [
+    "Son fragmentos de código que solo se pueden utilizar en Java y están definidos en las preferencias del IDE Netbeans.",
+    "Proporcionan sugerencias de código asociadas a palabras clave, se pueden definir y crear nuevas plantillas, y existen plantillas predefinidas en Javadoc.",
+    "Son nombres similares a los constructores en Java y se utilizan para generar páginas HTML en la API de Java.",
+    "Están asociadas a una palabra clave específica en el código Java y pueden ser modificadas únicamente por el administrador del IDE."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     53
+    ]
+   ]
+  },
+  {
+   "id": "des-1a6bd84a",
+   "k": "d",
+   "s": "¿Cómo se llama el gestor de directorios en Linux? Marca la respuesta correcta:",
+   "o": [
+    "ubuntuLDAP",
+    "openLDAP",
+    "httpLDAP",
+    "ninguno de los anteriores"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "des-91e12620",
+   "k": "d",
+   "s": "¿Qué tipo de cifrado utiliza HTTPS?",
+   "o": [
+    "SSL/TLS.",
+    "TCP/IP.",
+    "SLS/TSL.",
+    "TTL/SLL."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     55
+    ]
+   ]
+  },
+  {
+   "id": "des-c8e48ce2",
+   "k": "d",
+   "s": "¿Cuál de las siguientes opciones NO influye en la configuración de un servidor?",
+   "o": [
+    "La capacidad de almacenamiento disponible en el router puede afectar significativamente la configuración, ya que se deben prever recursos suficientes para manejar el volumen de datos y archivos necesarios para el funcionamiento de las aplicaciones y servicios alojados en el router.",
+    "El contenido de las páginas web y los lenguajes de programación utilizados pueden tener un impacto directo en la configuración del servidor. Las páginas estáticas que solo utilizan HTML requerirán menos recursos y configuraciones específicas en comparación con las páginas dinámicas que requieren acceso a bases de datos u otros servicios externos.",
+    "El tipo de transmisión HTTP utilizado para la comunicación puede influir en la configuración del servidor, ya que diferentes versiones de HTTP pueden requerir ajustes específicos para optimizar el rendimiento y la seguridad de las comunicaciones entre el servidor y los clientes.",
+    "La elección del servidor y el sistema operativo que lo controlará es una de las decisiones más importantes en el proceso de configuración del servidor. La elección correcta garantizará la compatibilidad, estabilidad y eficiencia del servidor y sus aplicaciones."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     56
+    ]
+   ]
+  },
+  {
+   "id": "des-ddfe01c3",
+   "k": "d",
+   "s": "¿Sobre qué entorno trabajaremos al instalar javadoc?",
+   "o": [
+    "Eclipse",
+    "Netbeans",
+    "Visual Studio",
+    "Ubuntu"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     57
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     91
+    ]
+   ]
+  },
+  {
+   "id": "des-edc00f54",
+   "k": "d",
+   "s": "En el contexto del cifrado asimétrico entre un cliente FTP y un servidor FTP, ¿qué clave utiliza el cliente para cifrar la información antes de enviarla al servidor?",
+   "o": [
+    "La clave pública del cliente.",
+    "La clave privada del cliente.",
+    "La clave pública del servidor.",
+    "La clave privada del servidor."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-ilerna-modelo-examen",
+     58
+    ]
+   ]
+  },
+  {
+   "id": "des-78cca2c4",
+   "k": "d",
+   "s": "La característica de una aplicación web:",
+   "o": [
+    "Está diseñada por código",
+    "Implementada mediante unos cuantos archivos escritos en servlets",
+    "Implementada en Jsp, html, css, php o javascript",
+    "Todas las respuestas son correctas"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     1
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     2
+    ],
+    [
+     "despliegue-preguntas-examen",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "des-6bf399ca",
+   "k": "d",
+   "s": "En una página web estática:",
+   "o": [
+    "El tiempo de respuesta es muy largo",
+    "Ninguna de las opciones es correcta.",
+    "El procesador tiene mucho trabajo debido a ese tiempo de respuesta tan largo.",
+    "Solo almacenamos información."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     2
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     3
+    ],
+    [
+     "despliegue-preguntas-examen",
+     2
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     2
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     58
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     102
+    ]
+   ]
+  },
+  {
+   "id": "des-c4a8528e",
+   "k": "d",
+   "s": "¿Qué caractertística no corresponde a una arquitectura web?",
+   "o": [
+    "Recursos compartidos.",
+    "Unión de responsabilidades.",
+    "Escalabilidad.",
+    "Amplia conectividad."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "des-773c223c",
+   "k": "d",
+   "s": "¿Cuál es el mejor modelo de capas?",
+   "o": [
+    "Modelo de 3 a N capas",
+    "Lo mejor es un modelo con una sola capa",
+    "Modelo a 2 capas.",
+    "Ninguna de las opciones es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     4
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     4
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     4
+    ],
+    [
+     "despliegue-preguntas-examen",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "des-96d0fcd1",
+   "k": "d",
+   "s": "El fichero .htaccess...:",
+   "o": [
+    "Sirve para definir algunas reglas sobre directorios y ficheros, y apache tiene que seguir con estas reglas.",
+    "Sirve para definir algunas reglas sobre directorios, y apache tiene que seguir con estas reglas.",
+    "Sirve para definir algunas reglas sobre directorios y ficheros, apache no tiene porqué seguir estas reglas.",
+    "Ninguna de las respuestas es correcta."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "des-812d1e31",
+   "k": "d",
+   "s": "¿Qué realiza el siguiente comando de Ubuntu? sudo apt update:",
+   "o": [
+    "Desactualizar el índice local de paquetes",
+    "Borrar el índice local de paquetes",
+    "Listar los ficheros de una carpeta llamada update",
+    "Actualizar el índice local de paquetes"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     7
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     8
+    ],
+    [
+     "despliegue-preguntas-examen",
+     7
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "des-f6893c5a",
+   "k": "d",
+   "s": "¿Qué realiza la siguiente instrucción? /etc/init.d/apache2 reload:",
+   "o": [
+    "Comprobar que está funcionando el servidor Apache desde terminal",
+    "Instalar el servidor web Apache desde terminal",
+    "Recarga el servidor Apache",
+    "Crea una carpeta de proyecto nueva"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     8
+    ],
+    [
+     "despliegue-preguntas-examen",
+     8
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     8
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "des-fcf6794d",
+   "k": "d",
+   "s": "El protocolo más utilizado cuando un cliente se conecta a internet es:",
+   "o": [
+    "DNS",
+    "HTTP",
+    "SMTP",
+    "FTP"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     9
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     9
+    ],
+    [
+     "despliegue-preguntas-examen",
+     9
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     9
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     9
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     55
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     101
+    ]
+   ]
+  },
+  {
+   "id": "des-48bae686",
+   "k": "d",
+   "s": "¿Qué funcionamientos básicos tiene una página web dinámica? Selecciona la respuesta correcta:",
+   "o": [
+    "Solo almacenamientos de información.",
+    "Solo se necesita que el servidor web disponga de soporte html/xhtml/css",
+    "El procesador tiene poco trabajo",
+    "Necesita PHP y base de datos en funcionamiento"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     10
+    ],
+    [
+     "despliegue-preguntas-examen",
+     10
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     50
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     10
+    ],
+    [
+     "despliegue-app-web",
+     4
+    ],
+    [
+     "despliegue-app-web",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-d8275de3",
+   "k": "d",
+   "s": "¿Cuál de los siguientes elementos es un elemento principal del funcionamiento del servidor web?:",
+   "o": [
+    "Proveedor del servicio web",
+    "Consumidor del servicio",
+    "Todas son correctas",
+    "Agente del servicio"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "des-75ec640e",
+   "k": "d",
+   "s": "Indica cuál de las siguientes librerías son librerías Ant:",
+   "o": [
+    "Todas las opciones son correctas",
+    "Tomcat-coyote.jar",
+    "Catalina-ant.jar",
+    "Tomcat-util.jar"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     13
+    ],
+    [
+     "despliegue-preguntas-examen",
+     13
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     13
+    ]
+   ],
+   "dis": [
+    "Todas las opciones son correctas (2)",
+    "Catalina-ant.jar (1)"
+   ]
+  },
+  {
+   "id": "des-15656938",
+   "k": "d",
+   "s": "Señala cuáles de estas son prácticas para mejorar la seguridad de las aplicaciones web alojadas en el servidor:",
+   "o": [
+    "Cumplir severamente las normas de seguridad establecidas en las políticas de seguridad del sistema.",
+    "Actualizar tanto el sistema operativo como las aplicaciones, ya que estas actualizaciones contendrán los mecanismos de defensa frente a los últimos ataques aparecidos.",
+    "Todas las opciones son correctas.",
+    "Llevar el control del mecanismo de cifrado que estamos utilizando para la encriptación de los datos a transmitir."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     14
+    ],
+    [
+     "despliegue-preguntas-examen",
+     14
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     17
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "des-7ecfb44e",
+   "k": "d",
+   "s": "¿Qué tipo de ataque no se produce en un servidor de aplicaciones?:",
+   "o": [
+    "Ataque a dispositivos externos de entrada/salida",
+    "Ataques a la computadora cliente",
+    "Ataques al flujo de información que se transmite",
+    "Ataques al equipo servidor"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     15
+    ],
+    [
+     "despliegue-preguntas-examen",
+     15
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     104
+    ],
+    [
+     "despliegue-app-web",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "des-11122a4c",
+   "k": "d",
+   "s": "Acces Log Valve:",
+   "o": [
+    "Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiento del resultado, el acceso será o no permitido.",
+    "Esta herramienta de depuración describe los detalles de los registros log.",
+    "Crea los ficheros log para acceder a la información de los clientes como por ejemplo la sesión o la autenticación de los usuarios.",
+    "Es la válvua que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "des-fa27f117",
+   "k": "d",
+   "s": "<user username=\"tomcatscript\" password=\"despliegue\" roles =\"manager-script\"/> corresponde a:",
+   "o": [
+    "Configuración de la ruta de manager.",
+    "Ninguna de las respuestas es correcta.",
+    "Configuración de la ruta de tomcat.",
+    "Configuración de permisos de usuario."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     17
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     114
+    ]
+   ]
+  },
+  {
+   "id": "des-6526c447",
+   "k": "d",
+   "s": "La autenticación:",
+   "o": [
+    "Son entradas y comandos SQL que se utilizarán a su vez para validar las consultas.",
+    "Permite identificar que el usuario está accediendo en ese instante al sistema.",
+    "Todas las opciones son correctas.",
+    "Permite según el rol que desempeñemos tengamos acceso a determinados módulos u opciones."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     18
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     18
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     15
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     68
+    ],
+    [
+     "despliegue-preguntas-examen",
+     18
+    ]
+   ]
+  },
+  {
+   "id": "des-c06b15bc",
+   "k": "d",
+   "s": "Eclipse y librería Ant nos permiten:",
+   "o": [
+    "Configurar el servidor de aplicaciones",
+    "Subir archivos de video al servidor",
+    "Aplicar un nuevo estilo visual al servidor de tomcat",
+    "Ninguna respuesta es la correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "des-4a47a334",
+   "k": "d",
+   "s": "El cifrado del protocolo FTPS es:",
+   "o": [
+    "Asimétrico",
+    "Simétrico",
+    "Ninguna respuesta es correcta",
+    "Aritmético"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     21
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     22
+    ],
+    [
+     "despliegue-preguntas-examen",
+     21
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     10
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     57
+    ]
+   ]
+  },
+  {
+   "id": "des-649593de",
+   "k": "d",
+   "s": "¿En qué método de cifrado está basado HTTPS?",
+   "o": [
+    "SSL/TLS",
+    "Cifrado simétrico",
+    "TTS/SLT",
+    "Ninguna respuesta es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     22
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     20
+    ],
+    [
+     "despliegue-preguntas-examen",
+     22
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     22
+    ],
+    [
+     "despliegue-app-web",
+     6
+    ],
+    [
+     "despliegue-app-web",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "des-181122ca",
+   "k": "d",
+   "s": "El puerto de conexión del cliente en un FTP es:",
+   "o": [
+    "Ninguna de las opciones es correcta",
+    "Cualquier puerto superior a 1024",
+    "Puerto 2",
+    "Puerto 19"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     23
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     23
+    ],
+    [
+     "despliegue-preguntas-examen",
+     23
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     23
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     8
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     56
+    ]
+   ]
+  },
+  {
+   "id": "des-5e62ae94",
+   "k": "d",
+   "s": "¿Cuál de estas afirmaciones es falsa?:",
+   "o": [
+    "En un sistema distribuido, las consultas se pueden ejecutar en paralelo.",
+    "Si no es centralizado, un solo servidor ofrece todo el servicio de directorios respondiendo a todas las consultas.",
+    "Si es centralizado, un solo servidor ofrece todo el servicio de directorios respondiendo a todas las consultas.",
+    "Si no es centralizado, serán varios servidores los que proporcionan el servicio de directorio. En este caso los datos podrán ser fraccionados y/o replicados."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     25
+    ],
+    [
+     "despliegue-preguntas-examen",
+     25
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     75
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     25
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     28
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     115
+    ]
+   ]
+  },
+  {
+   "id": "des-44981a96",
+   "k": "d",
+   "s": "¿Cuál es la dirección local de un equipo o servidor por defecto?:",
+   "o": [
+    "127.0.0.1",
+    "169.254.1.0",
+    "192.168.0.1",
+    "10.0.0.1"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     26
+    ],
+    [
+     "despliegue-preguntas-examen",
+     26
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     26
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     29
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     125
+    ]
+   ]
+  },
+  {
+   "id": "des-873c2fa5",
+   "k": "d",
+   "s": "¿Cómo se llama el gestor de directorios en Linux?:",
+   "o": [
+    "cd command",
+    "ADFS",
+    "Active Directory",
+    "Ninguna de las opciones es correcta"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     28
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     28
+    ],
+    [
+     "despliegue-preguntas-examen",
+     28
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     28
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     126
+    ]
+   ]
+  },
+  {
+   "id": "des-b654b6c0",
+   "k": "d",
+   "s": "¿Cuál es la dirección local de un equipo o servidor por defecto?:",
+   "o": [
+    "169.254.1.0",
+    "192.168.0.1",
+    "10.0.0.1",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     29
+    ],
+    [
+     "despliegue-preguntas-examen",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "des-f1c982c9",
+   "k": "d",
+   "s": "¿Cuáles son los estados del servidor una vez configurado el servicio?:",
+   "o": [
+    "Start y stop",
+    "Start, stop y reset",
+    "Start, stop y restart",
+    "Start"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     30
+    ],
+    [
+     "despliegue-preguntas-examen",
+     30
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     79
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     123
+    ],
+    [
+     "despliegue-app-web",
+     36
+    ]
+   ]
+  },
+  {
+   "id": "des-5bf9ef28",
+   "k": "d",
+   "s": "En phpDocumentor, ¿qué marca crea enlaces internos?:",
+   "o": [
+    "example",
+    "@link",
+    "@see",
+    "@internal"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     31
+    ],
+    [
+     "despliegue-preguntas-examen",
+     31
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     31
+    ]
+   ]
+  },
+  {
+   "id": "des-60695ad0",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la implementación:",
+   "o": [
+    "Todas las opciones son correctas.",
+    "Será útil para quienes actualicen los bloques de código de la aplicación.",
+    "Indicará el funcionamiento de cada componente o función.",
+    "Será útil para quienes depuren los bloques de código de la aplicación."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     32
+    ],
+    [
+     "despliegue-preguntas-examen",
+     32
+    ]
+   ]
+  },
+  {
+   "id": "des-c624b49b",
+   "k": "d",
+   "s": "En el control de versiones, ¿qué es un conjunto ordenado de veresiones?:",
+   "o": [
+    "Un repositorio",
+    "Un parche",
+    "Una rama de trabajo",
+    "Un tronco"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "des-bf39d36e",
+   "k": "d",
+   "s": "¿Qué características nos proporciona javadoc a la hora de comentar?:",
+   "o": [
+    "Ninguna respuesta es correcta.",
+    "Los comentarios empezarán con /* y terminarán con **/",
+    "Los comentarios empezarán con /** y terminarán con */",
+    "Las etiquetas se situarán al final de la línea"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     34
+    ],
+    [
+     "despliegue-preguntas-examen",
+     34
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     35
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     37
+    ]
+   ]
+  },
+  {
+   "id": "des-b4d69233",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la toma de decisiones:",
+   "o": [
+    "Es el canal a través el cual el usuario (de nivel especificado) se comunica con un software de nivel más bajo",
+    "Indicará el funcionamiento de cada componente o función.",
+    "Será útil para quienes depuren o actualicen los bloques de código de la aplicación.",
+    "Se indicará el por qué se ha decidido realizar cada acción de la aplicación."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     35
+    ],
+    [
+     "examen-despliegue-enero-2026",
+     31
+    ],
+    [
+     "despliegue-preguntas-examen",
+     35
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     86
+    ]
+   ]
+  },
+  {
+   "id": "des-e8e6e6dc",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la interfaz:",
+   "o": [
+    "Se indicará el por qué se ha decidido realizar cada acción de la aplicación.",
+    "Indicará el funcionamiento de cada componente o función.",
+    "Es el canal a través el cual el usuario (de nivel especificado) se comunica con un software de nivel más bajo",
+    "Será útil para quienes depuren o actualicen los bloques de código de la aplicación."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     36
+    ],
+    [
+     "despliegue-nuevas",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "des-e1b86d41",
+   "k": "d",
+   "s": "1. En un servidor web se caracteriza por estar estructurado en módulos, donde cada uno de ellos presenta una función perfectamente definida y referida a un aspecto de dicha aplicación web. El módulo base:",
+   "o": [
+    "Se encarga de las peticiones, aceptándolas y ejecutándolas.",
+    "Añaden funcionalidades al servidor.",
+    "Ninguna de las respuestas es correcta.",
+    "Se encarga de las funciones básicas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "des-e4e58058",
+   "k": "d",
+   "s": "Hay que tener en cuenta a la hora de elegir el servidor...",
+   "o": [
+    "Modularidad y escalabilidad son correctas.",
+    "Ninguna respuesta es correcta.",
+    "Modularidad.",
+    "Escalabilidad."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     6
+    ],
+    [
+     "despliegue-preguntas-examen",
+     46
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     49
+    ]
+   ]
+  },
+  {
+   "id": "des-6a674a16",
+   "k": "d",
+   "s": "¿Qué funcionamientos básicos tiene una página web dinámica?",
+   "o": [
+    "El procesador tiene poco trabajo.",
+    "Solo almacenamientos de información.",
+    "Solo se necesita que el servidor web disponga de soporte html/xhtml/css.",
+    "Necesita PHP y base de datos en funcionamiento."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "des-0361e9bc",
+   "k": "d",
+   "s": "La capa de negocio:",
+   "o": [
+    "Es la capa que recibe las peticiones de los usuarios.",
+    "Es la capa desde donde se envían las respuestas a las peticiones de los usuarios.",
+    "Es la capa donde se verifica que las reglas se cumplen.",
+    "Todas las opciones son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     10
+    ],
+    [
+     "despliegue-preguntas-examen",
+     47
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     3
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "des-c7702290",
+   "k": "d",
+   "s": "¿Qué realiza el siguiente comando de Ubuntu? sudo systemctl status apache2",
+   "o": [
+    "Verificar el estado del servicio systemctl.",
+    "Verificar el estado del servicio status.",
+    "Verificar el estado del servicio Nginx.",
+    "Verificar el estado del servicio Apache2."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     12
+    ],
+    [
+     "despliegue-preguntas-examen",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "des-294cba6e",
+   "k": "d",
+   "s": "¿Qué permite identificar y comprobar que el usuario está accediendo al sistema, es una persona habilitada por el sistema?",
+   "o": [
+    "Autenticación",
+    "Mecanismos preventivos",
+    "Autorización",
+    "Validación"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     13
+    ],
+    [
+     "despliegue-preguntas-examen",
+     51
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     19
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     66
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     109
+    ],
+    [
+     "despliegue-app-web",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "des-013f0683",
+   "k": "d",
+   "s": "El comando <user name = \"tomcatscript\" password=\"...\" roles=\"manager-script\"/> corresponde a:",
+   "o": [
+    "Configuración de la ruta TOMCAT",
+    "Configuración local de máquinas virtuales",
+    "Configuración de los permisos de usuario",
+    "Configuración de la ruta MANAGER"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "des-8423fed7",
+   "k": "d",
+   "s": "¿Qué indica la variable de entorno JAVA_HOME?",
+   "o": [
+    "La ruta de los archivos en Java.",
+    "La ubicación de los scripts en Java.",
+    "La ubicación de los scripts de Tomcat.",
+    "Ninguna respuesta es correcta."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     15
+    ],
+    [
+     "despliegue-preguntas-examen",
+     42
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     18
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     65
+    ],
+    [
+     "despliegue-app-web",
+     31
+    ]
+   ]
+  },
+  {
+   "id": "des-106d660b",
+   "k": "d",
+   "s": "¿A qué mecanismo se refiere? Permite que una vez dentro del sistema, según el rol que desempeñemos tengamos acceso a determinados módulos u opciones...",
+   "o": [
+    "Mecanismo preventivo",
+    "Autenticación",
+    "Autorización",
+    "Validación"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     16
+    ],
+    [
+     "despliegue-preguntas-examen",
+     52
+    ]
+   ]
+  },
+  {
+   "id": "des-652c615c",
+   "k": "d",
+   "s": "Single Sign On (SSO):",
+   "o": [
+    "Esta válvula es la que compara la IP del cliente con la expresión regular...",
+    "Es la válvula que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba.",
+    "Crea los ficheros log para acceder a la información de los clientes...",
+    "Esta herramienta de depuración describe los detalles de los registros log."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     18
+    ],
+    [
+     "despliegue-preguntas-examen",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "des-2f6ff078",
+   "k": "d",
+   "s": "Selecciona qué característica de seguridad corresponde al nivel de ataque al equipo cliente:",
+   "o": [
+    "Seguridad en sus navegadores.",
+    "Confidencialidad de los datos.",
+    "Acreditación de acceso.",
+    "Asegurar los permisos concedidos a cada usuario."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     19
+    ],
+    [
+     "despliegue-nuevas",
+     11
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "des-53528cfc",
+   "k": "d",
+   "s": "El protocolo FTP:",
+   "o": [
+    "Es un protocolo de transferencia de archivos.",
+    "Ninguna de las opciones es correcta.",
+    "Es un protocolo de resolución de direcciones.",
+    "Es un protocolo de transferencia de hipertexto."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     21
+    ],
+    [
+     "despliegue-preguntas-examen",
+     24
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     24
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     11
+    ],
+    [
+     "despliegue-app-web",
+     9
+    ],
+    [
+     "despliegue-app-web",
+     15
+    ],
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "des-42bddecc",
+   "k": "d",
+   "s": "La arquitectura Web consiste en un modelo de tres capas que son:",
+   "o": [
+    "Ninguna de las opciones es correcta.",
+    "Capa de bases de datos, servidores de aplicaciones y clientes de servicios web.",
+    "Servidor de aplicaciones web, capa OSI y capa de servicio de directorios.",
+    "Capa de directorios, servidores de aplicaciones y clientes de servicio web."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "des-7c551ae4",
+   "k": "d",
+   "s": "¿En qué puerto por defecto escucha el servidor DNS?",
+   "o": [
+    "443",
+    "53",
+    "110",
+    "8080"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     25
+    ],
+    [
+     "despliegue-preguntas-examen",
+     45
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     82
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     120
+    ],
+    [
+     "despliegue-app-web",
+     34
+    ]
+   ]
+  },
+  {
+   "id": "des-dd21e847",
+   "k": "d",
+   "s": "¿Qué significa DNS en castellano?",
+   "o": [
+    "Sistemas de Nombre de Dominio",
+    "Dominios Núcleos y Servidores",
+    "Directorio de Nombres del Servidor",
+    "Sistema de Servidores y Núcleos"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     26
+    ],
+    [
+     "despliegue-preguntas-examen",
+     48
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     74
+    ]
+   ]
+  },
+  {
+   "id": "des-3426debf",
+   "k": "d",
+   "s": "Una web dinámica, ¿Desde dónde debe cargar los datos?",
+   "o": [
+    "Todas las respuestas son correctas.",
+    "Base de datos",
+    "Conector",
+    "Propia página"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     27
+    ],
+    [
+     "despliegue-preguntas-examen",
+     41
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     81
+    ],
+    [
+     "despliegue-app-web",
+     48
+    ]
+   ]
+  },
+  {
+   "id": "des-34a8a2ad",
+   "k": "d",
+   "s": "Los directorios se diferencian del servicio DNS en:",
+   "o": [
+    "En los directorios la información no es fija y en los servidores DNS sí poseen una estructura fija.",
+    "Los directorios no realizan una acción concreta, mientras que los servidores DNS traducen nombres de dominios a direcciones IP.",
+    "Los directorios permiten actualizaciones mientras que el servicio DNS no.",
+    "Todas las opciones son correctas."
+   ],
+   "c": 3,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     29
+    ],
+    [
+     "despliegue-preguntas-examen",
+     38
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     26
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     73
+    ]
+   ]
+  },
+  {
+   "id": "des-b091efde",
+   "k": "d",
+   "s": "Para configurar la seguridad del servidor de aplicaciones:",
+   "o": [
+    "Ninguna de las opciones es correcta.",
+    "Primero debemos crear un almacén de clave con conector SSL...",
+    "Primero debemos crear un almacén de clave con certificado SSL y después debemos configurar un conector SSL en nuestro servidor de aplicaciones.",
+    "Primero configuramos un conector SSL..."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     30
+    ],
+    [
+     "despliegue-preguntas-examen",
+     49
+    ],
+    [
+     "despliegue-nuevas",
+     9
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     116
+    ],
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     9
+    ]
+   ],
+   "h": "pag 55"
+  },
+  {
+   "id": "des-2bb84bc7",
+   "k": "d",
+   "s": "¿Qué características nos proporciona Javadoc a la hora de comenzar?",
+   "o": [
+    "Las etiquetas se situarán al final de la línea.",
+    "Los comentarios empezarán con /* y terminarán con */",
+    "Los comentarios empezarán con /** y terminarán con */",
+    "Ninguna respuesta es correcta."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "des-b63ffb0b",
+   "k": "d",
+   "s": "¿Qué herramientas nos permitirán generar documentación automática a partir de código php y java?",
+   "o": [
+    "JavaDoc y phpDoc",
+    "JavaDoc y phpDocumentor",
+    "JavaDocumentor y phpDocumentor",
+    "JavaDocumentor y phpDoc"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     34
+    ],
+    [
+     "despliegue-preguntas-examen",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "des-324347f6",
+   "k": "d",
+   "s": "En phpDocumentor, ¿qué marca se usa para generar documentación sobre la interfaz?",
+   "o": [
+    "@global",
+    "@internal",
+    "@access",
+    "@example"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "examen-despliegue-enero-2026",
+     36
+    ],
+    [
+     "despliegue-preguntas-examen",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "des-8ac04814",
+   "k": "d",
+   "s": "¿Qué característica no corresponde a una arquitectura web?",
+   "o": [
+    "Recursos compartidos",
+    "Unión de responsabilidades",
+    "Escalabilidad",
+    "Amplia conectividad"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     3
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     3
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     52
+    ],
+    [
+     "despliegue-app-web",
+     2
+    ],
+    [
+     "despliegue-app-web",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "des-1d2d9fce",
+   "k": "d",
+   "s": "El fichero .htaccess…:",
+   "o": [
+    "Sirve para definir algunas reglas sobre directorios y ficheros, y apache tiene que seguir estas reglas",
+    "Sirve para definir algunas reglas sobre directorios, y apache tiene que seguir estas reglas",
+    "Sirve para definir algunas reglas sobre directorios y ficheros, apache no tiene porqué seguir estas reglas",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     6
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     59
+    ]
+   ],
+   "dis": [
+    "Sirve para definir algunas reglas sobre directorios, y apache tiene que seguir estas reglas (1)",
+    "Sirve para definir algunas reglas sobre directorios y ficheros, y apache tiene que seguir estas reglas (1)"
+   ]
+  },
+  {
+   "id": "des-1ae5698c",
+   "k": "d",
+   "s": "¿Cuál de los siguientes elementos es un elemento principal del funcionamiento del servicio web?:",
+   "o": [
+    "Proveedor del servicio web",
+    "Consumidor del servicio",
+    "Todas son correctas",
+    "Agente del servicio"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     11
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     4
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     95
+    ]
+   ]
+  },
+  {
+   "id": "des-aa6a75d9",
+   "k": "d",
+   "s": "Marca la respuesta correcta entre las siguientes afirmaciones sobre los servidores web:",
+   "o": [
+    "Puede ser un sistema operativo propietario o libre",
+    "El servidor más utilizado es Apache",
+    "Necesitamos un navegador web para visualizar el contenido",
+    "Todas las respuestas son correctas"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     12
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     51
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     99
+    ],
+    [
+     "despliegue-app-web",
+     14
+    ],
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-07212d22",
+   "k": "d",
+   "s": "Access Log Valve:",
+   "o": [
+    "Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiendo del resultado, el acceso será o no permitido.",
+    "Esta herramienta de depuración describe los detalles de los registros log.",
+    "Crea los ficheros log para acceder a la información de los clientes como por ejemplo la sesión o la autenticación de los usuarios.",
+    "Es la válvula que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     16
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "des-b7364ad5",
+   "k": "d",
+   "s": "<user username=\"tomcatscript\" password=\"despliegue\" roles=\"manager-script\"/> corresponde a:",
+   "o": [
+    "Configuración de la ruta de manager",
+    "Ninguna de las respuestas es correcta",
+    "Configuración de la ruta de tomcat",
+    "Configuración de permisos de usuario"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     17
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "des-e2ee8653",
+   "k": "d",
+   "s": "Eclipse y la librería Ant nos permiten:",
+   "o": [
+    "Configurar el servidor de aplicaciones",
+    "Subir archivos de video al servidor",
+    "Aplicar un nuevo estilo visual al servidor de tomcat",
+    "Ninguna respuesta es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     19
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "des-28d763a1",
+   "k": "d",
+   "s": "¿Qué es HTTP?",
+   "o": [
+    "Es un protocolo que nos permite enviar datos, pero solo en una red peer to peer (p2p)",
+    "Es un protocolo de hipertexto que nos permite la visualización de una página web en un navegador",
+    "Es un software privativo con una versión para la comunidad de desarrolladores",
+    "Es un protocolo de hipertexto que nos permite mantener un servidor"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     27
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     27
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     25
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     72
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     117
+    ],
+    [
+     "despliegue-app-web-examen-mayo-2026",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "des-a509b041",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la interfaz:",
+   "o": [
+    "Se indicará el por qué se ha decidido realizar cada acción de la aplicación",
+    "Indicará el funcionamiento de cada componente o función",
+    "Es el canal a través del cual el usuario (del nivel especificado) se comunica con un software de nivel más bajo",
+    "Será útil para quienes depuren o actualicen los bloques de código de la aplicación"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     36
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     36
+    ]
+   ]
+  },
+  {
+   "id": "des-5572f6c5",
+   "k": "d",
+   "s": "En un servidor web se caracteriza por estar estructurado en módulos, donde cada uno de ellos presenta una función perfectamente definida y referida a un aspecto de dicha aplicación web. El módulo base:",
+   "o": [
+    "Se encarga de las peticiones, aceptándolas y ejecutándolas.",
+    "Ninguna de las respuestas es correcta.",
+    "Se encarga de las funciones básicas.",
+    "Añaden funcionalidades al servidor."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     37
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     6
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     98
+    ]
+   ]
+  },
+  {
+   "id": "des-d34bc578",
+   "k": "d",
+   "s": "¿Qué característica de seguridad corresponde al nivel de ataque al equipo cliente?",
+   "o": [
+    "Seguridad en sus navegadores",
+    "Acreditación de acceso",
+    "Asegurar los permisos concedidos a cada usuario",
+    "Confidencialidad de los datos"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-preguntas-examen",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "des-5bbc5df1",
+   "k": "d",
+   "s": "El fichero .htaccess...",
+   "o": [
+    "Sirve para definir algunas reglas sobre directorios, y apache tiene que seguir estas reglas",
+    "Sirve para definir algunas reglas sobre directorios, apache no tiene porqué seguir estas reglas",
+    "Sirve para definir algunas reglas sobre directorios y ficheros, apache no tiene porqué seguir estas reglas",
+    "Sirve para definir algunas reglas sobre directorios y ficheros, y apache tiene que seguir estas reglas"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-nuevas",
+     1
+    ],
+    [
+     "despliegue-app-web",
+     18
+    ],
+    [
+     "despliegue-aplicaciones-web-68",
+     6
+    ]
+   ],
+   "dis": [
+    "Sirve para definir algunas reglas sobre directorios y ficheros, y apache tiene que seguir estas reglas (2)",
+    "Sirve para definir algunas reglas sobre directorios, y apache tiene que seguir estas reglas (1)"
+   ]
+  },
+  {
+   "id": "des-5d805d18",
+   "k": "d",
+   "s": "¿Qué comando utilizamos para instalar Apache?",
+   "o": [
+    "sudo apt install apache2-web",
+    "sudo apt install web-apache2",
+    "sudo apt install apache2",
+    "sudo apt install apache"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-nuevas",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "des-62466b19",
+   "k": "d",
+   "s": "Con qué comando podemos comprobar el estado del servicio de Apache en Ubuntu?",
+   "o": [
+    "system status apache",
+    "sudo apache system status",
+    "sudo systemctl status apache2",
+    "sudo systemctl status apache"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-nuevas",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "des-bbd1fa4e",
+   "k": "d",
+   "s": "¿Cómo podemos actualizar los repositorios del sistema?",
+   "o": [
+    "$ sudo apt update",
+    "sudo apt install apache2-web",
+    "$ apt update",
+    "$ sudo update"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-nuevas",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "des-f34428b6",
+   "k": "d",
+   "s": "Request Dumper",
+   "o": [
+    "Esta herramienta de depuración describe los detalles de los registros log",
+    "Crea los ficheros log para acceder a la información de los clientes como por ejemplo la sesión o la autenticación de los usuarios",
+    "Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiendo del resultado, el acceso será o no permitido",
+    "Es la válvula que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-nuevas",
+     6
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     106
+    ]
+   ]
+  },
+  {
+   "id": "des-abf28553",
+   "k": "d",
+   "s": "Para la gestión de las sesiones de Tomcat:",
+   "o": [
+    "Se debe realizar la configuración de elementos como sub-elementos dentro de la misma sesión",
+    "Se debe realizar la configuración de sub-elementos como elementos dentro de la misma sesión",
+    "Se debe realizar la configuración de elementos como sub-elementos fuera de la sesión",
+    "Se debe realizar la configuración de sub-elementos como elementos fuera de la sesión"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-nuevas",
+     8
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     24
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     61
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     111
+    ]
+   ]
+  },
+  {
+   "id": "des-74d9e0ab",
+   "k": "d",
+   "s": "Hay que tener en cuenta a la hora de elegir el servidor:",
+   "o": [
+    "Modularidad y escalabilidad",
+    "Escalabilidad",
+    "modularidad",
+    "Ninguna es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-nuevas",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-9009e560",
+   "k": "d",
+   "s": "¿A qué modelo de arquitectura web corresponde la siguiente imagen?",
+   "o": [
+    "Un modelo de 3 capas",
+    "Un modelo de 2 capas",
+    "Un modelo de 1 capa",
+    "Ninguna es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-nuevas",
+     13
+    ]
+   ],
+   "img": "img/938760_0.jpg"
+  },
+  {
+   "id": "des-0f7128fc",
+   "k": "d",
+   "s": "¿Cómo se llama el gestor de directorios en Linux?",
+   "o": [
+    "ADFS",
+    "Ninguna es correcta",
+    "Active Directory",
+    "cd command"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-nuevas",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "des-275450f2",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la interfaz:",
+   "o": [
+    "Es el canal a través el cual el usuario (del nivel especificado) se comunica con un software de nivel más bajo",
+    "Indicará el funcionamiento de cada componente o función",
+    "Se indicará el por qué se ha decidido realizar cada acción de la aplicación",
+    "Será útil para quienes depuren o actualicen los bloques de código de la aplicación"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-nuevas",
+     15
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     38
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     85
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     138
+    ]
+   ]
+  },
+  {
+   "id": "des-2160df97",
+   "k": "d",
+   "s": "La característica de una aplicación web:",
+   "o": [
+    "Está diseñada por código",
+    "Implementada mediante unos cuantos archivos",
+    "Implementada en Jsp, html, css, php o JavaScript",
+    "Todas son correctas"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "des-23a54380",
+   "k": "d",
+   "s": "¿Cuál de los siguientes elementos es un elementos principal del funcionamiento del servicio web?",
+   "o": [
+    "Proveedor de servicios web",
+    "Consumidor del servicio",
+    "Todas son correctas",
+    "Agente del servicio"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "des-cf100fe2",
+   "k": "d",
+   "s": "Marca la respuesta correcta entre las siguientes afirmaciones sobre los servidores web:",
+   "o": [
+    "Puede ser un sistema operativo propietario o libre",
+    "El servidor mas utilizado es Apache",
+    "Necesitamos un navegador web para visualizar el contenido",
+    "Todas las respuestas con correctas"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-33573cfb",
+   "k": "d",
+   "s": "¿Qué tipo de ataque no se produce en un servidor de aplicaciones?",
+   "o": [
+    "Ataques a dispositivos externos de entrada/salida",
+    "Ataque a la computadora cliente",
+    "Ataques al flujo de infirmación que se transmite",
+    "Ataques al equipo servidor"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "des-0a95b495",
+   "k": "d",
+   "s": "Eclipse y la librería Ant nos permite:",
+   "o": [
+    "Configurar el servidor de aplicaciones",
+    "Subir archivos de video al servidor",
+    "Aplicar un nuevo estilo visual al servidor de tomcat",
+    "Ninguna respuesta es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "des-919c457f",
+   "k": "d",
+   "s": "El cifraco de protocolo FTPS es:",
+   "o": [
+    "Asimetrico",
+    "simetrico",
+    "Aritmético",
+    "Ninguna respuesta es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "des-6e99982a",
+   "k": "d",
+   "s": "¿Cuál es la dirección local de un equipo o servidor por defecto?",
+   "o": [
+    "Ninguna es correcta",
+    "169.254.1.0",
+    "192.168.0.1",
+    "10.0.0.1"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "des-db23cd9a",
+   "k": "d",
+   "s": "¿Cuáles son los estados del servidor una vez configurado el servidor?",
+   "o": [
+    "Start y stop",
+    "Start, stop y reset",
+    "Start, stop y restart",
+    "Start"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "des-cac5bb27",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la implementación:",
+   "o": [
+    "Todas las respuestas son correctas",
+    "Será util para quienes actualicen los bloques de código de la aplicación",
+    "Indicará el funcionamiento de cada componente o función",
+    "Será útil para quienes depuren los bloques de códigos de la aplicación"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     32
+    ]
+   ]
+  },
+  {
+   "id": "des-57a9d0e7",
+   "k": "d",
+   "s": "A la hora de realizar la documentación, la toma de deciones:",
+   "o": [
+    "Es el canal a través el cual (del nivel especificado) se comunica con un software de nivel más bajo",
+    "Indicará el funcionamiento de cada componente o función",
+    "Será útil para quienes depuren o actualicen los bloques de código de la aplicación",
+    "Se indicará el por qué se ha decidido realizar cada acción"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-aplicaciones-web-68",
+     34
+    ]
+   ]
+  },
+  {
+   "id": "des-ccdea088",
+   "k": "d",
+   "s": "¿Cuál es el mejor modelo de capas?:",
+   "o": [
+    "Modelo de 3 capa",
+    "Lo mejor es un modelo con una sola capa",
+    "Ninguna de las opciones es correcta",
+    "Modelo a 2 capas"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "des-3fe1fcbe",
+   "k": "d",
+   "s": "Si al acceder a una página web no es necesaria la intervención de código en el Iado del servidor o en el Iado del cliente, entonces entenderemos que la página es:",
+   "o": [
+    "XML",
+    "Estática",
+    "Dinámica",
+    "Movible"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "des-8b3d978a",
+   "k": "d",
+   "s": "Marca la respuesta incorrecta: Una aplicación servlet",
+   "o": [
+    "Son utilizadas para ampliar las capacidades de un servidor",
+    "Es un archivo encargado de realizar un servicio dentro de un servidor web",
+    "Está escrito en JAVA",
+    "Está escrito en C"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     5
+    ],
+    [
+     "despliegue-app-web",
+     3
+    ],
+    [
+     "despliegue-app-web",
+     16
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     96
+    ]
+   ]
+  },
+  {
+   "id": "des-4d990cd2",
+   "k": "d",
+   "s": "El modelo de una arquitectura web:",
+   "o": [
+    "Está formada por la gestión de los sistemas de organización y estructuración de los contenidos",
+    "Está formada por la recuperación de información y visualización de contenidos por parte del cliente",
+    "Todas las respuestas son correctas",
+    "Tiene como objetivo principal comunicar 2 equipos como mínimo"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     7
+    ],
+    [
+     "despliegue-app-web",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "des-cb9a350b",
+   "k": "d",
+   "s": "En función de cómo se implementan cada una de las capas de aplicación web, podemos dividir el modelo en:",
+   "o": [
+    "2 capas",
+    "3 capas",
+    "4 capas",
+    "5 capas"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "des-e577866e",
+   "k": "d",
+   "s": "Hemos visto que las aplicaciones web son una herramienta que proporciona un conjunto de aplicaciones a los clientes que se conectan a él. Este tiene una serie de funciones, características, ventajas y desventajas. Marca la opción correcta de la siguiente afirmación: \"Las aplicaciones en servidores web...\":",
+   "o": [
+    "Todas las respuestas son correctas",
+    "Son más baratas",
+    "Están más expuestas a ataques externos",
+    "Son más rápidas"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     13
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     60
+    ],
+    [
+     "despliegue-ilerna-modelo-examen",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "des-38a5567a",
+   "k": "d",
+   "s": "<user username=\"tomcatscript\" password=\"despIiegue\" roles =\"manager-script\"/> corresponde a:",
+   "o": [
+    "Configuración de la ruta de manager.",
+    "Configuración de la ruta de tomcat",
+    "Configuración de permisos de usuario",
+    "Ninguna de las respuestas es correcta."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "des-d90b1773",
+   "k": "d",
+   "s": "La validación:",
+   "o": [
+    "Todas las opciones son correctas.",
+    "Permite según el rol que desempeñemos tengamos acceso a determinados módulos u opciones",
+    "Son entradas y comandos SQL que se utilizarán a su vez para validar las consultas",
+    "Permite identificar que el usuario está accediendo en ese instante al sistema."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     16
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     105
+    ],
+    [
+     "despliegue-nuevas",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "des-78b689a0",
+   "k": "d",
+   "s": "Tomcat por defecto se ejecuta en el puerto:",
+   "o": [
+    "8080",
+    "20",
+    "21",
+    "1024"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     17
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     108
+    ],
+    [
+     "despliegue-app-web",
+     24
+    ]
+   ]
+  },
+  {
+   "id": "des-e4972e42",
+   "k": "d",
+   "s": "Uno de los métodos para configurar los registros de acceso al servidor de aplicaciones Tomcat es:",
+   "o": [
+    "Válvula de control de paso",
+    "Válvula de logística operativa",
+    "Válvula de registro de acceso",
+    "Válvula de escape aplicativo"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     20
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     64
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     110
+    ],
+    [
+     "despliegue-app-web",
+     32
+    ]
+   ]
+  },
+  {
+   "id": "des-ecaac17e",
+   "k": "d",
+   "s": "El comando <user name = \"tomcatscript\" password=”despIiegue” roles =”manager-script”/> corresponde a::",
+   "o": [
+    "Configuración de los permisos de usuario",
+    "Configuración de la ruta MANAGER",
+    "Configuración local de máquinas virtuales",
+    "Configuración de la ruta TOMCAT"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "des-aaecc665",
+   "k": "d",
+   "s": "¿Qué son SOA y NS?:",
+   "o": [
+    "Diferentes puertos del servido",
+    "Registros",
+    "Servidores",
+    "Protocolos HTTP"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     27
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     118
+    ]
+   ]
+  },
+  {
+   "id": "des-f724bb95",
+   "k": "d",
+   "s": "¿Cómo se Ilama el gestor de directorios en Linux?",
+   "o": [
+    "ADFS",
+    "Active Directory",
+    "cd command",
+    "Ninguna de las opciones es correcta"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "des-61205d9f",
+   "k": "d",
+   "s": "En el directorio LDAP, ¿qué es una clase objeto?:",
+   "o": [
+    "Es una descripción general de un tipo de objeto",
+    "Es una interfaz implementada",
+    "Se caracteriza porque se puede heredar",
+    "Es una clase abstracta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     31
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     83
+    ]
+   ]
+  },
+  {
+   "id": "des-0d03e4ba",
+   "k": "d",
+   "s": "Cuando un cliente solicita una página .jsp, el código JSP de la página se ejecuta en:",
+   "o": [
+    "El servidor",
+    "El navegador",
+    "El cliente",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     32
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     77
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     122
+    ],
+    [
+     "despliegue-app-web",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "des-2c4462fe",
+   "k": "d",
+   "s": "¿Cuál es el fichero de configuración del servidor apache?:",
+   "o": [
+    "httpd.conf",
+    "http.conf",
+    "https.conf",
+    "ftps.conf"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "des-e26cf4da",
+   "k": "d",
+   "s": "¿Qué es un servicio de directorio centralizado?:",
+   "o": [
+    "Ninguna de las respuestas es correcta",
+    "Un solo servidor ofrece todo el servicio de directorios",
+    "Los datos están fraccionados",
+    "Varios servidores dan servicio a directorios"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     34
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     124
+    ]
+   ]
+  },
+  {
+   "id": "des-64be989d",
+   "k": "d",
+   "s": "¿Cuál de estos requisitos gramaticales debe cumplir un dominio?:",
+   "o": [
+    "No puede empezar ni terminar en guiones",
+    "Solo pueden estar compuesto de letras, número y guiones",
+    "Tener menos de 63 caracteres y más de uno o dos dependiendo del domino de primer nivel",
+    "Todas las opciones son correctas"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     35
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "des-941ca75b",
+   "k": "d",
+   "s": "¿En qué puerto por defecto escucha el servidor DNS?:",
+   "o": [
+    "443",
+    "Ninguna de las respuestas es correcta.",
+    "63",
+    "389"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     36
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     119
+    ]
+   ]
+  },
+  {
+   "id": "des-13833b63",
+   "k": "d",
+   "s": "¿A qué corresponde el código siguiente?:\n/**\n* Creacion de un constructor\n* @param parametro1, define un parametro\n* @author Ilerna Online\n*/\npublic Constructor (int parametro1){...}",
+   "o": [
+    "Ninguno es cierto",
+    "Código correspondiente a phpDocumentor",
+    "Código correspondiente a Doxygen",
+    "Código correspondiente a JavaDoc"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "des-cc1737c9",
+   "k": "d",
+   "s": "Un sistema de control de versiones debe permitir por lo menos:",
+   "o": [
+    "Almacenar elementos para evitar problemas entre distintos programadores",
+    "Todas las respuestas son correctas",
+    "Almacenar elementos, realizar cambios a los elementos almacenados, manteniendo la integridad de los datos y mantener un historial de los cambios efectuados, pudiendo regresar a estados anteriores si hiciera falta",
+    "Poder volver a estados anteriores si hiciera falta del proyecto"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     41
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     136
+    ],
+    [
+     "despliegue-app-web",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "des-256bfa2a",
+   "k": "d",
+   "s": "¿Es necesario transcribir la implementación fuera del código?:",
+   "o": [
+    "La implementación es necesaria en un manual de uso, pero la interfaz no",
+    "Ninguna es correcta",
+    "La implementación no es necesaria, pero la interfaz sí sería recomendable pasarla a un manual de uso",
+    "Todo hay que documentarlo"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     42
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     134
+    ]
+   ]
+  },
+  {
+   "id": "des-bcfa5b3d",
+   "k": "d",
+   "s": "¿Qué es javadoc?:",
+   "o": [
+    "Es una utilidad de tomcat para el acceso a servidor",
+    "Es una utilidad exclusiva de Linux para generar documentación",
+    "Es una utilidad de Oracle para la generación de documentación de APIs en formato HTML a partir de código fuente Java",
+    "Es una utilidad de Oracle para la generación de documentación de APIs en formato HTML a partir de código fuente php"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     43
+    ],
+    [
+     "despliegue-app-web",
+     54
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     89
+    ]
+   ]
+  },
+  {
+   "id": "des-ec297276",
+   "k": "d",
+   "s": "¿Qué herramientas nos permitirán generar documentación automática a partir de código JAVA?:",
+   "o": [
+    "Ninguna de las respuestas es correcta",
+    "Javadoc",
+    "phpDoc",
+    "JavaDocumentor"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     44
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     130
+    ],
+    [
+     "despliegue-app-web",
+     61
+    ]
+   ]
+  },
+  {
+   "id": "des-8a8b1d25",
+   "k": "d",
+   "s": "¿De qué dos formas podemos trabajar con una herramienta de generación de documentación?:",
+   "o": [
+    "Sólo en línea de comandos",
+    "Tanto en línea de comandos como en entorno web",
+    "Sólo en entorno web",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     46
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     133
+    ],
+    [
+     "despliegue-app-web",
+     53
+    ]
+   ]
+  },
+  {
+   "id": "des-a375f544",
+   "k": "d",
+   "s": "¿Qué característica nos proporciona javadoc a la hora de comentar?:",
+   "o": [
+    "Los comentarios empezarán con /* y terminarán con “”/",
+    "Ninguna respuesta es correcta",
+    "Las etiquetas que comiencen con @",
+    "Las etiquetas se situarán al final de la línea"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     47
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     93
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     132
+    ],
+    [
+     "despliegue-app-web",
+     56
+    ]
+   ]
+  },
+  {
+   "id": "des-16b17ca4",
+   "k": "d",
+   "s": "¿En qué capa se encuentra el nivel de transporte en la pila OSI?:",
+   "o": [
+    "10",
+    "7",
+    "4",
+    "3"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     53
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     103
+    ]
+   ]
+  },
+  {
+   "id": "des-f4960844",
+   "k": "d",
+   "s": "¿En qué capa se encuentra el nivel de presentación en la pila OSI?:",
+   "o": [
+    "4",
+    "7",
+    "6",
+    "3"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "des-b8a9c13b",
+   "k": "d",
+   "s": "La autorización:",
+   "o": [
+    "Permite según el rol que desempeñemos tengamos acceso a determinados módulos u opciones.",
+    "Permite comprobar que el usuario está accediendo en ese instante al sistema",
+    "Permite identificar que el usuario está accediendo en ese instante al sistema.",
+    "Todas las opciones son correctas."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     62
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     107
+    ],
+    [
+     "despliegue-nuevas",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "des-13a8dc93",
+   "k": "d",
+   "s": "Single Sing On:",
+   "o": [
+    "Esta herramienta de depuración describe los detalles de los registros log",
+    "Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiendo del resultado, el acceso será o no permitido",
+    "Es la válvula que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba",
+    "Crea los ficheros log para acceder a la información de los clientes como por ejemplo la sesión o la autenticación de los usuarios."
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     63
+    ]
+   ]
+  },
+  {
+   "id": "des-6c19109e",
+   "k": "d",
+   "s": "Para modificar el puerto por defecto del servidor Tomcat debes modificar el fichero...:",
+   "o": [
+    ".htaccess",
+    "apache.conf",
+    "CATALINA_HOME\\conf\\server.xml",
+    "php.ini"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     67
+    ]
+   ]
+  },
+  {
+   "id": "des-64ebda8f",
+   "k": "d",
+   "s": "Para ver la lista de aplicaciones desplegadas podemos usar el comando:",
+   "o": [
+    "list",
+    "applications",
+    "webapps",
+    "apps"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     69
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     113
+    ]
+   ]
+  },
+  {
+   "id": "des-51bd00ef",
+   "k": "d",
+   "s": "El despliegue de una aplicación web se puede realizar utilizando",
+   "o": [
+    "El método WAR",
+    "El método TAR",
+    "El método ZIP",
+    "Todas las respuestas son correctas"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     70
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     112
+    ],
+    [
+     "despliegue-app-web",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "des-cb45e895",
+   "k": "d",
+   "s": "Selecciona qué característica de seguridad corresponde al nivel de ataque al equipo servidor:",
+   "o": [
+    "Seguridad en el canal de transmisión",
+    "Confidencialidad de los datos",
+    "Asegurar los permisos concedidos a cada usuario",
+    "Seguridad en sus navegadores"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     71
+    ]
+   ]
+  },
+  {
+   "id": "des-493efc2e",
+   "k": "d",
+   "s": "En Linux, la administración de usuarios y grupos con el servicio de directorio LDAP se realiza mediante el paquete",
+   "o": [
+    "Ldapscripts",
+    "openldap",
+    "Ldapp",
+    "Ldap"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     76
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     121
+    ]
+   ]
+  },
+  {
+   "id": "des-ea63cdb1",
+   "k": "d",
+   "s": "¿Cuál es el fichero de configuración del servidor apache?:",
+   "o": [
+    "Ninguna de las respuestas es correcta.",
+    "hapache.conf",
+    "conf.conf",
+    "http.conf"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     78
+    ]
+   ]
+  },
+  {
+   "id": "des-32e416b6",
+   "k": "d",
+   "s": "En phpDocumentor, ¿en qué marca se muestra información en la documentación interna pero no debería aparecer en la documentación pública?:",
+   "o": [
+    "@global",
+    "@internal",
+    "@see",
+    "@example"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     84
+    ]
+   ]
+  },
+  {
+   "id": "des-b8a9cb1d",
+   "k": "d",
+   "s": "¿Qué es el Git?:",
+   "o": [
+    "Es un control de versiones de código cerrado",
+    "Un lenguaje de programación",
+    "Fue creado en los años 90",
+    "Un control de versiones escrito en C"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     87
+    ]
+   ]
+  },
+  {
+   "id": "des-f406a2ac",
+   "k": "d",
+   "s": "La importancia de mantener un control de versiones es básicamente...:",
+   "o": [
+    "Tener más servicios web que ofrecer a nuestros clientes",
+    "Disponer del código en un servidor público al alcance de todos",
+    "Disponer de un control de versiones, ordenado y común para un equipo de desarrollo",
+    "Facilitar que los programadores se peleen por cambios que se solapan"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     88
+    ],
+    [
+     "despliegue-app-web",
+     59
+    ]
+   ]
+  },
+  {
+   "id": "des-ed26fb6d",
+   "k": "d",
+   "s": "Un sistema de control de versiones:",
+   "o": [
+    "Permiten comparar versiones",
+    "Todas las respuestas son correctas",
+    "Permite realizar copias de las distintas versiones en un directorio",
+    "Se encargan de realizar copias de las distintas versiones en un directorio"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     90
+    ],
+    [
+     "despliegue-app-web",
+     55
+    ],
+    [
+     "despliegue-app-web",
+     58
+    ]
+   ]
+  },
+  {
+   "id": "des-5dbce4f8",
+   "k": "d",
+   "s": "¿Qué es phpDocumentor?:",
+   "o": [
+    "Un estándar para documentar clases en perl",
+    "Un estándar que se usa para documentar el código en PHP",
+    "Un estándar para documentar clases en Visual Code",
+    "Un estándar para documentar código en Visual Studio"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     92
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     135
+    ],
+    [
+     "despliegue-app-web",
+     60
+    ],
+    [
+     "modelo-examen-despliegue-servidor",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "des-dc0266ef",
+   "k": "d",
+   "s": "¿De qué formas pueden encontrarse los archivos en Git?:",
+   "o": [
+    "Confirmado, modificado y preparado",
+    "Modificado y confirmado",
+    "Preparado y modificado",
+    "Confirmado y preparado"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     94
+    ]
+   ]
+  },
+  {
+   "id": "des-ebc8051e",
+   "k": "d",
+   "s": "¿Qué comando ejecutaríamos para comprobar que git se ha instalado correctamente?:",
+   "o": [
+    "git -confirm",
+    "git -version",
+    "git -revision",
+    "git - control"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     127
+    ]
+   ]
+  },
+  {
+   "id": "des-660d83f2",
+   "k": "d",
+   "s": "En el control de versiones, ¿qué nos da visión en un momento dado del estado de archivos y directorios?:",
+   "o": [
+    "Repositorio",
+    "Revisión",
+    "Copia de trabajo",
+    "Rama de trabajo"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     128
+    ]
+   ]
+  },
+  {
+   "id": "des-593ebb58",
+   "k": "d",
+   "s": "A la hora de realizar la documentación deberemos tener en cuenta:",
+   "o": [
+    "Toma de decisiones: se indicará el por qué se ha decidido realizar cada acción de la aplicación",
+    "Todas las respuestas son correctas.",
+    "La interfaz que es el canal a través el cual el usuario se comunica con un software de nivel más bajo",
+    "La implementación indicará el funcionamiento de cada componente o función"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     131
+    ]
+   ]
+  },
+  {
+   "id": "des-65b86173",
+   "k": "d",
+   "s": "¿En qué se basan los sistemas de control centralizados?:",
+   "o": [
+    "Los archivos están en varios servidores",
+    "Se emplea cuando hay solo un desarrollador trabajando en un proyecto",
+    "Un desarrollador sabrá en qué está trabajando el resto de las personas del proyecto",
+    "Todas las respuestas son correctas"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "modelo-examen-despliegue-servidor",
+     137
+    ],
+    [
+     "despliegue-app-web",
+     52
+    ]
+   ]
+  },
+  {
+   "id": "des-2e5c291b",
+   "k": "d",
+   "s": "¿Qué es un Servlet y en qué capa de MVC se encuentra?",
+   "o": [
+    "Pequeño programa escrito en Java que se ejecuta en un servidor web. Actúa como un componente de servidor que procesa solicitudes HTTP y genera respuestas, y está en la capa de Controlador.",
+    "Archivo HTML que genera vistas dinámicas y está en la capa de Vista.",
+    "Un servlet es un componente de red que administra la base de datos directamente y está en la capa de Controlador.",
+    "Un servlet es una clase de Java que implementa la lógica de negocio y se encuentra en la capa de Modelo"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "des-d4ea4efd",
+   "k": "d",
+   "s": "¿Cuál es el puerto por defecto en el que recibe peticiones el protocolo HTTP?",
+   "o": [
+    "80",
+    "21",
+    "443",
+    "22"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     2
+    ]
+   ],
+   "h": "443: puerto por defecto para HTTPS (HTTP seguro).\n21: puerto por defecto para FTP (protocolo de transferencia de archivos).\n22: puerto por defecto para SSH (conexión segura a servidores)."
+  },
+  {
+   "id": "des-2e71afa2",
+   "k": "d",
+   "s": "¿A través de qué dos identificadores podemos acceder a un recurso web?",
+   "o": [
+    "IP y MAC",
+    "URL y URN",
+    "DNS y SMTP",
+    "HTTP y FTP"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     3
+    ]
+   ],
+   "h": "URL (Uniform Resource Locator): Indica cómo y dónde acceder al recurso.\nURN (Uniform Resource Name): Identifica el recurso de manera única, independientemente de su ubicación. /// IP, MAC, DNS, SMTP, HTTP y FTP están relacionados con redes o protocolos, pero no se utilizan directamente como identificadores de recursos web."
+  },
+  {
+   "id": "des-b8f034fa",
+   "k": "d",
+   "s": "¿En qué capa del modelo OSI opera el protocolo HTTP?",
+   "o": [
+    "Capa de Transporte",
+    "Capa de Sesión",
+    "Capa de Aplicación",
+    "Capa de Enlace de Datos"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     4
+    ]
+   ],
+   "h": "El protocolo HTTP opera en la Capa de Aplicación del modelo OSI, donde se gestionan las interacciones entre las aplicaciones y los usuarios finales. Esta capa se encarga de protocolos orientados a servicios como HTTP, FTP, y SMTP.\nLas demás capas tienen otras funciones:\n\nTransporte: Maneja la entrega fiable de datos (por ejemplo, TCP).\nSesión: Coordina las comunicaciones entre sistemas.\nEnlace de Datos: Gestiona la transmisión de datos a nivel de red local."
+  },
+  {
+   "id": "des-45b79f00",
+   "k": "d",
+   "s": "¿Qué significado tiene CATALINA_HOME en el contexto de Apache Tomcat?",
+   "o": [
+    "Es la carpeta donde se almacenan las páginas web servidas por Tomcat.",
+    "Es una variable de entorno que señala el directorio raíz de instalación de Apache Tomcat.",
+    "Es el archivo principal de configuración de Apache Tomcat.",
+    "Es el nombre del servicio que ejecuta Apache Tomcat en el sistema operativo."
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     5
+    ]
+   ],
+   "h": "es una variable de entorno utilizada para indicar el directorio donde está instalado Apache Tomcat. Este directorio contiene los archivos binarios, configuraciones y demás recursos necesarios para que Tomcat funcione correctamente.\n\nEjemplo: Si Tomcat está instalado en /usr/local/tomcat, entonces CATALINA_HOME apuntará a esa ruta."
+  },
+  {
+   "id": "des-859f78ad",
+   "k": "d",
+   "s": "¿Qué es JSP y en qué capa de MVC se encuentra?",
+   "o": [
+    "JSP es una tecnología que nos permite incrustar código JAVA en HTML para generar páginas dinámicas en el servidor y pertenece a la capa de Vista.",
+    "JSP es un lenguaje de programación para desarrollar la lógica de negocio y pertenece a la capa de Modelo.",
+    "JSP es una biblioteca de Java para manejar peticiones HTTP y pertenece a la capa de Controlador.",
+    "JSP es un sistema para gestionar bases de datos y pertenece a la capa de Persistencia."
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "des-c34d0fe3",
+   "k": "d",
+   "s": "Para la gestión de las sesiones en Tomcat:",
+   "o": [
+    "Se debe realizar la configuración de sub-elementos como elementos dentro de la misma sesión.",
+    "Se debe realizar la configuración de sub-elementos como elementos fuera de la sesión",
+    "Se debe realizar la configuración de elementos como sub-elementos dentro de la misma sesión.",
+    "Se debe realizar la configuración de elementos como sub-elementos fuera de la sesión"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     7
+    ]
+   ],
+   "h": "pag 51"
+  },
+  {
+   "id": "des-afea804f",
+   "k": "d",
+   "s": "En Linux, la administración de usuarios y grupos con el servicio LDAP se realiza mediante el paquete:",
+   "o": [
+    "ldapscripts",
+    "openldap",
+    "ldap",
+    "ldapp"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-aplicaciones-modelos-examen",
+     8
+    ]
+   ],
+   "h": "pag 67"
+  },
+  {
+   "id": "des-1ae74755",
+   "k": "d",
+   "s": "En una página web estática:",
+   "o": [
+    "Es tiempo de respuesta es muy largo",
+    "El procesador tiene mucho trabajo debido a ese tiempo de respuesta tan largo",
+    "Solo muestra información",
+    "Todas las opciones son correctas"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     1
+    ],
+    [
+     "despliegue-app-web",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "des-1f7f2f6e",
+   "k": "d",
+   "s": "El cifrado del protocolo HTTPs es:",
+   "o": [
+    "Simétrico",
+    "Aritmético",
+    "Arrítmico",
+    "Asimétrico"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "des-70b13970",
+   "k": "d",
+   "s": "Un servidor de aplicaciones…",
+   "o": [
+    "Es un servicio web integrado en una app en sistema IOS o Android",
+    "Es una herramienta que proporciona aplicaciones o programas a los equipos cliente de la",
+    "Es un equipo que hace el funcionamiento de la red sea más compacto y contiguo",
+    "Es un software para dispositivos móviles"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "des-71a9926a",
+   "k": "d",
+   "s": "¿Cuál es el mejor modelo de capas?",
+   "o": [
+    "Modelo a 2 capas",
+    "Lo mejor es un modelo con una sola capa",
+    "Modelo bicapa",
+    "Modelo de 3 a N capa"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "des-dd2ebfd5",
+   "k": "d",
+   "s": "Un servidor de aplicaciones…",
+   "o": [
+    "Es un equipo que hace el funcionamiento de la red sea más compacto y contiguo",
+    "Es un servicio web integrado en una app en sistema IOS o Android",
+    "Es un software para dispositivos móviles",
+    "Es una herramienta que proporciona aplicaciones o programas a los equipos cliente de la red"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "des-7c83594f",
+   "k": "d",
+   "s": "¿Cuál de los siguientes elementos es un elemento principal del funcionamiento del servicio web?",
+   "o": [
+    "Todas las opciones son correctas",
+    "Proveedor del servicio web",
+    "Consumidor del servicio",
+    "Agente del servicio"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "des-920f0044",
+   "k": "d",
+   "s": "Para modificar el puerto por defecto del servidor Tomcat debes modificar el fichero…",
+   "o": [
+    "CATALINA_HOME\\conf\\server.xm",
+    "php.ini",
+    "htaccess",
+    "apache.conf"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "des-3839d12e",
+   "k": "d",
+   "s": "¿A qué mecanismo se refiere? Permite que una vez dentro del sistema, según el\nrol que desempeñemos tengamos acceso a determinados módulos u opciones,\nrestringiendo el acceso en aquellos en los que no debemos entrar.",
+   "o": [
+    "Validación",
+    "Autorización",
+    "Autenticación",
+    "Mecanismo preventivo"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "des-4f45e48a",
+   "k": "d",
+   "s": "¿Qué es el CLASSPATH?",
+   "o": [
+    "Indica a la Máquina Virtual de Java dónde buscar paquetes y clases definidas por el usuario",
+    "Un máquina virtual dónde buscar parámetros",
+    "Un método de cifrado",
+    "Un servlet"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "des-d3140508",
+   "k": "d",
+   "s": "El comando:\n<user name = ”tomcatscript\" password=”despliegue” roles =”managerscript”/>\nCorresponde a:",
+   "o": [
+    "Configuración local de máquinas virtuales",
+    "Configuración de los permisos de usuario",
+    "Configuración de la ruta TOMCAT",
+    "Configuración de la ruta MANAGER"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "des-0749bf29",
+   "k": "d",
+   "s": "Hemos visto que las aplicaciones web son una herramienta que proporciona un\nconjunto de aplicaciones a los clientes que se conectan a él. Este tiene una serie\nde funciones, características, ventajas y desventajas.\nMarca la opción correcta de la siguiente afirmación:",
+   "o": [
+    "Son más baratas",
+    "Son más rápidas",
+    "Todas las respuestas son correctas",
+    "Están más expuestas a ataques externos"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     28
+    ]
+   ]
+  },
+  {
+   "id": "des-e69fc922",
+   "k": "d",
+   "s": "Un servidor web dispone de:",
+   "o": [
+    "Todas las opciones son correctas",
+    "Páginas JSP",
+    "Páginas HTML",
+    "Recursos empaquetables"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web",
+     29
+    ]
+   ]
+  },
+  {
+   "id": "des-75b2343b",
+   "k": "d",
+   "s": "Al detener el servidor de aplicaciones Tomcat:",
+   "o": [
+    "Las sesiones activas se almacenan en el disco",
+    "Las sesiones activas y pasivas se almacenan en el disco",
+    "Las sesiones pasivas se almacenan en el disco",
+    "Las sesiones expiran"
+   ],
+   "c": 0,
+   "src": [
+    [
+     "despliegue-app-web",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "des-2a5c7d84",
+   "k": "d",
+   "s": "¿En qué capa del MVC se encuentra el servlet?",
+   "o": [
+    "Modelo",
+    "Vista",
+    "Controlador",
+    "Componente"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     35
+    ]
+   ]
+  },
+  {
+   "id": "des-1d598f67",
+   "k": "d",
+   "s": "¿Cuál es la dirección local de un equipo o servidor?",
+   "o": [
+    "168.198.0.1",
+    "127.0.0.1",
+    "8080",
+    "1024"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web",
+     37
+    ]
+   ]
+  },
+  {
+   "id": "des-6e96ec4a",
+   "k": "d",
+   "s": "¿Cómo se llama el gestor de directorios en Linux?",
+   "o": [
+    "ADFS",
+    "LAPD",
+    "LDAP",
+    "Directorio Activo"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     38
+    ]
+   ]
+  },
+  {
+   "id": "des-e9e48dcb",
+   "k": "d",
+   "s": "Marca la respuesta incorrecta sobre los DNS:",
+   "o": [
+    "Son las siglas de Domain Name System",
+    "El proveedor de Internet no los proporciona",
+    "Se puede describir nombres que pertenecen a direcciones IP",
+    "Localiza una página web"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web",
+     40
+    ],
+    [
+     "despliegue-app-web",
+     47
+    ]
+   ]
+  },
+  {
+   "id": "des-8b42f0d3",
+   "k": "d",
+   "s": "¿Qué es un servicio centralizado?",
+   "o": [
+    "Los datos están fraccionados",
+    "Un servidor que replica los datos hacia otro servidor",
+    "Un solo servidor ofrece todo el servicio de directorios",
+    "Varios servidores dan servicio a directorios"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     41
+    ],
+    [
+     "despliegue-app-web",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "des-a34b4b61",
+   "k": "d",
+   "s": "En el nombre del dominio www.google.es, google se refiere a:",
+   "o": [
+    "Es un subdominio que identificará el equipo donde está catalogada la página web",
+    "Es un dominio de primer nivel y tiene como significado que es un servidor español",
+    "Es un subdominio, en este ejemplo un dominio de segundo nivel bajo es, que identifica el nombre de la empresa",
+    "Ninguna de las respuestas es correcta"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     42
+    ]
+   ]
+  },
+  {
+   "id": "des-2fb2ce5d",
+   "k": "d",
+   "s": "¿Cuál es el fichero del servidor apache para su configuración?",
+   "o": [
+    "apache.conf",
+    "http.conf",
+    "https.conf",
+    "httpd.conf"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "des-c4b7806b",
+   "k": "d",
+   "s": "¿Qué es nslookup?",
+   "o": [
+    "Es un servlet",
+    "Es un programa utilizado para saber si el DNS está resolviendo correctamente los nombres y las IPs",
+    "Es un comando para ejecutar la seguridad del servidor",
+    "Es un API de java"
+   ],
+   "c": 1,
+   "src": [
+    [
+     "despliegue-app-web",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "des-2dee18b0",
+   "k": "d",
+   "s": "¿Cuál es el protocolo más utilizado cuando un cliente se conecta a Internet?",
+   "o": [
+    "XAML",
+    "WWW",
+    "ARP",
+    "HTTP"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     46
+    ]
+   ]
+  },
+  {
+   "id": "des-6bd3486a",
+   "k": "d",
+   "s": "A la hora de realizar la documentación es necesario tener en cuenta es aspecto de la implementación. ¿Qué es?",
+   "o": [
+    "Es el canal a través el cual el usuario se comunica con el software",
+    "Indica la comunicación de un dispositivo remoto",
+    "Indica el funcionamiento de cada componente o función",
+    "Indica por qué se han tomado ciertas decisiones"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     49
+    ],
+    [
+     "despliegue-app-web",
+     62
+    ]
+   ]
+  },
+  {
+   "id": "des-b07712f8",
+   "k": "d",
+   "s": "¿De qué forma no se puede encontrar un archivo Git?",
+   "o": [
+    "Confirmado",
+    "Preparado",
+    "Modificado",
+    "Configurado"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     51
+    ]
+   ]
+  },
+  {
+   "id": "des-7219a726",
+   "k": "d",
+   "s": "A la hora de realizar la documentación tendremos que tener en cuenta",
+   "o": [
+    "La interfaz que es el canal a través el cual el usuario se comunica con un software de nivel más bajo",
+    "La implementación indicará el funcionamiento de cada componente o función",
+    "Todas las respuestas son correctas",
+    "Toma de decisiones: se indicará el por qué se ha decidido realizar cada acción de la aplicación"
+   ],
+   "c": 2,
+   "src": [
+    [
+     "despliegue-app-web",
+     57
+    ]
+   ]
+  },
+  {
+   "id": "des-7f337ae9",
+   "k": "d",
+   "s": "El puerto de conexión del cliente FTP es",
+   "o": [
+    "Puerto 21",
+    "Cualquier puerto inferior a 1024",
+    "Puerto 20",
+    "Cualquier puerto superior a 1024"
+   ],
+   "c": 3,
+   "src": [
+    [
+     "despliegue-app-web",
+     63
+    ]
+   ]
+  }
+ ],
+ "exams": [
+  {
+   "slug": "despliegue-aplicaciones-web-uf2-examen-ilerna",
+   "title": "Examen + recuperación UF2",
+   "when": "Junio 2026",
+   "ym": "2026-06",
+   "q": [
+    "des-986fe236",
+    "des-4f13465c",
+    "des-f449fa83",
+    "des-d30d52b9",
+    "des-1381f1a0",
+    "des-c36f6ac5",
+    "des-0f86e200",
+    "des-ff11010b",
+    "des-3b4b0e63",
+    "des-0ef7df58",
+    "des-25398afe",
+    "des-770dcbff",
+    "des-2dc33bee",
+    "des-4e533992",
+    "des-ccf3c603",
+    "des-aa744e09",
+    "des-56880d79",
+    "des-d78c590c",
+    "des-eaad4ac6",
+    "des-d34a013f",
+    "des-aa97cdbe",
+    "des-116f52ae",
+    "des-9ab27013",
+    "des-40c00fc9",
+    "des-87d6ecef",
+    "des-f5a02abc",
+    "des-a11da28d",
+    "des-2cd3f168",
+    "des-1246d68b",
+    "des-669b4232",
+    "des-d0ccde96",
+    "des-1d0e12ff",
+    "des-8516a580",
+    "des-979aaed4",
+    "des-265e7909",
+    "des-82ef80bd",
+    "des-9e24d3f2",
+    "des-2787dd17",
+    "des-2f0ae55e",
+    "des-4d138b34",
+    "des-15bb15e1",
+    "des-35323311",
+    "des-bd7b580a",
+    "des-8868c52c",
+    "des-c73b20af",
+    "des-c8965d45",
+    "des-541b118c"
+   ]
+  },
+  {
+   "slug": "despliegue-ilerna-modelo-examen",
+   "title": "Despliegue Ilerna",
+   "when": "Mayo 2026",
+   "ym": "2026-05",
+   "q": [
+    "des-931d5c65",
+    "des-3faf128e",
+    "des-d3f3aafa",
+    "des-44a13237",
+    "des-980210db",
+    "des-2337df36",
+    "des-ed304649",
+    "des-be723676",
+    "des-15f9a1d0",
+    "des-e577866e",
+    "des-a70f9076",
+    "des-4c0c3c6e",
+    "des-183ef0e5",
+    "des-bd015bb7",
+    "des-bc201c42",
+    "des-6b300392",
+    "des-20888407",
+    "des-d7623700",
+    "des-366f2116",
+    "des-221c2e8a",
+    "des-2dcf6bb3",
+    "des-4d3f3b04",
+    "des-e14751ae",
+    "des-92fb2453",
+    "des-dc8e9f7f",
+    "des-4780a33f",
+    "des-c5e35391",
+    "des-06e5d570",
+    "des-1f1df907",
+    "des-74701fb5",
+    "des-221759d1",
+    "des-59d4ba95",
+    "des-96dce088",
+    "des-c3c468eb",
+    "des-56fc61ec",
+    "des-228d3ee5",
+    "des-45492434",
+    "des-0de62b3b",
+    "des-8b762b86",
+    "des-c3fcb3fa",
+    "des-57069d8f",
+    "des-d1d211b0",
+    "des-0fa9e14c",
+    "des-34e4af0e",
+    "des-49db0259",
+    "des-e7ec83c0",
+    "des-fdd2a567",
+    "des-7abe8c39",
+    "des-1d378b37",
+    "des-eaa180bc",
+    "des-2d0f47b4",
+    "des-fd32a5e3",
+    "des-aa58b355",
+    "des-1a6bd84a",
+    "des-91e12620",
+    "des-c8e48ce2",
+    "des-ddfe01c3",
+    "des-edc00f54"
+   ]
+  },
+  {
+   "slug": "despliegue-app-web-examen-mayo-2026",
+   "title": "Examen despliegue",
+   "when": "Mayo 2026",
+   "ym": "2026-05",
+   "q": [
+    "des-78cca2c4",
+    "des-6bf399ca",
+    "des-c4a8528e",
+    "des-773c223c",
+    "des-c5e35391",
+    "des-96d0fcd1",
+    "des-812d1e31",
+    "des-f6893c5a",
+    "des-fcf6794d",
+    "des-48bae686",
+    "des-d8275de3",
+    "des-aa6a75d9",
+    "des-75ec640e",
+    "des-15656938",
+    "des-7ecfb44e",
+    "des-11122a4c",
+    "des-fa27f117",
+    "des-6526c447",
+    "des-c06b15bc",
+    "des-20888407",
+    "des-4a47a334",
+    "des-649593de",
+    "des-181122ca",
+    "des-53528cfc",
+    "des-5e62ae94",
+    "des-44981a96",
+    "des-28d763a1",
+    "des-873c2fa5",
+    "des-b654b6c0",
+    "des-f1c982c9",
+    "des-5bf9ef28",
+    "des-60695ad0",
+    "des-c624b49b",
+    "des-bf39d36e",
+    "des-b4d69233",
+    "des-e8e6e6dc"
+   ]
+  },
+  {
+   "slug": "examen-despliegue-enero-2026",
+   "title": "Examen despliegue",
+   "when": "Enero 2026",
+   "ym": "2026-01",
+   "q": [
+    "des-e1b86d41",
+    "des-78cca2c4",
+    "des-6bf399ca",
+    "des-773c223c",
+    "des-e14751ae",
+    "des-e4e58058",
+    "des-6a674a16",
+    "des-812d1e31",
+    "des-fcf6794d",
+    "des-0361e9bc",
+    "des-f6893c5a",
+    "des-c7702290",
+    "des-294cba6e",
+    "des-013f0683",
+    "des-8423fed7",
+    "des-106d660b",
+    "des-15656938",
+    "des-652c615c",
+    "des-2f6ff078",
+    "des-649593de",
+    "des-53528cfc",
+    "des-4a47a334",
+    "des-181122ca",
+    "des-42bddecc",
+    "des-7c551ae4",
+    "des-dd21e847",
+    "des-3426debf",
+    "des-873c2fa5",
+    "des-34a8a2ad",
+    "des-b091efde",
+    "des-b4d69233",
+    "des-183ef0e5",
+    "des-2bb84bc7",
+    "des-b63ffb0b",
+    "des-2337df36",
+    "des-324347f6"
+   ]
+  },
+  {
+   "slug": "despliegue-preguntas-examen",
+   "title": "Preguntas de examen",
+   "when": "Enero 2026",
+   "ym": "2026-01",
+   "q": [
+    "des-78cca2c4",
+    "des-6bf399ca",
+    "des-8ac04814",
+    "des-773c223c",
+    "des-c5e35391",
+    "des-1d2d9fce",
+    "des-812d1e31",
+    "des-f6893c5a",
+    "des-fcf6794d",
+    "des-48bae686",
+    "des-1ae5698c",
+    "des-aa6a75d9",
+    "des-75ec640e",
+    "des-15656938",
+    "des-7ecfb44e",
+    "des-07212d22",
+    "des-b7364ad5",
+    "des-6526c447",
+    "des-e2ee8653",
+    "des-20888407",
+    "des-4a47a334",
+    "des-649593de",
+    "des-181122ca",
+    "des-53528cfc",
+    "des-5e62ae94",
+    "des-44981a96",
+    "des-28d763a1",
+    "des-873c2fa5",
+    "des-b654b6c0",
+    "des-f1c982c9",
+    "des-5bf9ef28",
+    "des-60695ad0",
+    "des-183ef0e5",
+    "des-bf39d36e",
+    "des-b4d69233",
+    "des-a509b041",
+    "des-5572f6c5",
+    "des-34a8a2ad",
+    "des-b63ffb0b",
+    "des-d34bc578",
+    "des-3426debf",
+    "des-8423fed7",
+    "des-2337df36",
+    "des-324347f6",
+    "des-7c551ae4",
+    "des-e4e58058",
+    "des-0361e9bc",
+    "des-dd21e847",
+    "des-b091efde",
+    "des-652c615c",
+    "des-294cba6e",
+    "des-106d660b",
+    "des-e14751ae",
+    "des-c7702290"
+   ]
+  },
+  {
+   "slug": "despliegue-nuevas",
+   "title": "Recopilación de nuevas",
+   "when": "Enero 2026",
+   "ym": "2026-01",
+   "q": [
+    "des-5bbc5df1",
+    "des-5d805d18",
+    "des-62466b19",
+    "des-bbd1fa4e",
+    "des-d90b1773",
+    "des-f34428b6",
+    "des-b8a9c13b",
+    "des-abf28553",
+    "des-b091efde",
+    "des-e8e6e6dc",
+    "des-2f6ff078",
+    "des-74d9e0ab",
+    "des-9009e560",
+    "des-0f7128fc",
+    "des-275450f2"
+   ]
+  },
+  {
+   "slug": "despliegue-aplicaciones-web-68",
+   "title": "Despliegue apps web",
+   "when": "Enero 2026",
+   "ym": "2026-01",
+   "q": [
+    "des-2160df97",
+    "des-6bf399ca",
+    "des-8ac04814",
+    "des-773c223c",
+    "des-c5e35391",
+    "des-5bbc5df1",
+    "des-812d1e31",
+    "des-f6893c5a",
+    "des-fcf6794d",
+    "des-48bae686",
+    "des-23a54380",
+    "des-cf100fe2",
+    "des-75ec640e",
+    "des-15656938",
+    "des-33573cfb",
+    "des-07212d22",
+    "des-b7364ad5",
+    "des-6526c447",
+    "des-0a95b495",
+    "des-20888407",
+    "des-919c457f",
+    "des-649593de",
+    "des-181122ca",
+    "des-53528cfc",
+    "des-5e62ae94",
+    "des-44981a96",
+    "des-28d763a1",
+    "des-873c2fa5",
+    "des-6e99982a",
+    "des-db23cd9a",
+    "des-5bf9ef28",
+    "des-cac5bb27",
+    "des-183ef0e5",
+    "des-57a9d0e7",
+    "des-bf39d36e",
+    "des-a509b041"
+   ]
+  },
+  {
+   "slug": "modelo-examen-despliegue-servidor",
+   "title": "Modelo de examen",
+   "when": "Diciembre 2024",
+   "ym": "2024-12",
+   "q": [
+    "des-ccdea088",
+    "des-3fe1fcbe",
+    "des-0361e9bc",
+    "des-1ae5698c",
+    "des-8b3d978a",
+    "des-5572f6c5",
+    "des-4d990cd2",
+    "des-181122ca",
+    "des-fcf6794d",
+    "des-4a47a334",
+    "des-53528cfc",
+    "des-cb9a350b",
+    "des-e577866e",
+    "des-38a5567a",
+    "des-6526c447",
+    "des-d90b1773",
+    "des-78b689a0",
+    "des-8423fed7",
+    "des-294cba6e",
+    "des-e4972e42",
+    "des-2f6ff078",
+    "des-e2ee8653",
+    "des-ecaac17e",
+    "des-abf28553",
+    "des-28d763a1",
+    "des-34a8a2ad",
+    "des-aaecc665",
+    "des-5e62ae94",
+    "des-44981a96",
+    "des-f724bb95",
+    "des-61205d9f",
+    "des-0d03e4ba",
+    "des-2c4462fe",
+    "des-e26cf4da",
+    "des-64be989d",
+    "des-941ca75b",
+    "des-bf39d36e",
+    "des-275450f2",
+    "des-59d4ba95",
+    "des-13833b63",
+    "des-cc1737c9",
+    "des-256bfa2a",
+    "des-bcfa5b3d",
+    "des-ec297276",
+    "des-5dbce4f8",
+    "des-8a8b1d25",
+    "des-a375f544",
+    "des-2337df36",
+    "des-e4e58058",
+    "des-48bae686",
+    "des-aa6a75d9",
+    "des-8ac04814",
+    "des-16b17ca4",
+    "des-f4960844",
+    "des-6bf399ca",
+    "des-1d2d9fce",
+    "des-b8a9c13b",
+    "des-13a8dc93",
+    "des-6c19109e",
+    "des-64ebda8f",
+    "des-51bd00ef",
+    "des-cb45e895",
+    "des-dd21e847",
+    "des-493efc2e",
+    "des-ea63cdb1",
+    "des-f1c982c9",
+    "des-3426debf",
+    "des-7c551ae4",
+    "des-32e416b6",
+    "des-b4d69233",
+    "des-b8a9cb1d",
+    "des-f406a2ac",
+    "des-ed26fb6d",
+    "des-ddfe01c3",
+    "des-dc0266ef",
+    "des-20888407",
+    "des-7ecfb44e",
+    "des-f34428b6",
+    "des-fa27f117",
+    "des-b091efde",
+    "des-873c2fa5",
+    "des-ebc8051e",
+    "des-660d83f2",
+    "des-a70f9076",
+    "des-593ebb58",
+    "des-65b86173"
+   ]
+  },
+  {
+   "slug": "despliegue-aplicaciones-modelos-examen",
+   "title": "Correcciones al modelo de 138",
+   "when": "Diciembre 2024",
+   "ym": "2024-12",
+   "q": [
+    "des-2e5c291b",
+    "des-d4ea4efd",
+    "des-2e71afa2",
+    "des-b8f034fa",
+    "des-45b79f00",
+    "des-859f78ad",
+    "des-c34d0fe3",
+    "des-afea804f",
+    "des-b091efde"
+   ]
+  },
+  {
+   "slug": "despliegue-app-web",
+   "title": "Despliegue app web",
+   "when": "Enero 2022",
+   "ym": "2022-01",
+   "q": [
+    "des-1ae74755",
+    "des-8ac04814",
+    "des-8b3d978a",
+    "des-48bae686",
+    "des-1f7f2f6e",
+    "des-649593de",
+    "des-70b13970",
+    "des-4d990cd2",
+    "des-53528cfc",
+    "des-71a9926a",
+    "des-aa6a75d9",
+    "des-dd2ebfd5",
+    "des-5bbc5df1",
+    "des-7c83594f",
+    "des-920f0044",
+    "des-51bd00ef",
+    "des-294cba6e",
+    "des-78b689a0",
+    "des-3839d12e",
+    "des-4f45e48a",
+    "des-d3140508",
+    "des-0749bf29",
+    "des-e69fc922",
+    "des-75b2343b",
+    "des-8423fed7",
+    "des-e4972e42",
+    "des-7ecfb44e",
+    "des-7c551ae4",
+    "des-2a5c7d84",
+    "des-f1c982c9",
+    "des-1d598f67",
+    "des-6e96ec4a",
+    "des-0d03e4ba",
+    "des-e9e48dcb",
+    "des-8b42f0d3",
+    "des-a34b4b61",
+    "des-2fb2ce5d",
+    "des-c4b7806b",
+    "des-2dee18b0",
+    "des-3426debf",
+    "des-6bd3486a",
+    "des-cc1737c9",
+    "des-b07712f8",
+    "des-65b86173",
+    "des-8a8b1d25",
+    "des-bcfa5b3d",
+    "des-ed26fb6d",
+    "des-a375f544",
+    "des-7219a726",
+    "des-f406a2ac",
+    "des-5dbce4f8",
+    "des-ec297276",
+    "des-7f337ae9"
+   ]
+  }
+ ]
+}

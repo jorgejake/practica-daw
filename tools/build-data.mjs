@@ -1,0 +1,137 @@
+// Junta las preguntas de Daypo (content/daypo-*.json), su tema (content/temas-*.json, corregido con
+// content/ajustes-temas.json) y las de Claude (content/claude-*.json) en lo que carga la app: data/<asignatura>.json.
+// Uso: node tools/build-data.mjs
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+import { readdirSync } from 'node:fs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+const opt = (p, empty) => (existsSync(join(ROOT, p)) ? read(p) : empty);
+
+const SUBJECTS = [
+  { id: 'cliente', name: 'Desarrollo web en entorno cliente', short: 'Cliente', module: 'M06' },
+  { id: 'servidor', name: 'Desarrollo web en entorno servidor', short: 'Servidor', module: 'M07' },
+  { id: 'despliegue', name: 'Despliegue de aplicaciones web', short: 'Despliegue', module: 'M08' },
+  { id: 'diseno', name: 'Diseño de interfaces web', short: 'Diseño', module: 'M09' },
+];
+
+// Opciones que se refieren a otras por su posición o al conjunto: no se barajan.
+const FIXED = /anterior|ningun[ao]|ambas|\btodas\b|\btodos\b|\b[a-d]\)? y (la )?[a-d]\)?(?=[\s.,)]|$)|son correctas|es correcta|respuestas? [a-d]\b|las dos\b|verdadero|falso/i;
+// Tests de DAM (fondo amarillo): lo que no trata el libro de DAW se aparta como «fuera del libro».
+const DAM_TESTS = new Set(['ilerna-desarrollo-interfaces-2025', 'desarrollo-interfaces-dam-ilerna-creado-2025', 'desarrollo-interface-dam-2025']);
+const DAM_ONLY = /\bprueba|\binforme|nuget|xaml|visual studio|\bjava\b|\.jar\b|swing|jframe|jbutton|listener|constructor|\bclase\b|\.sln\b|netbeans|eclipse|ghostdoc|regresi[oó]n|caja (negra|blanca)|\balfa\b|\bbeta\b|paquete|instalador|instalaci[oó]n|manual de|jasper|ireport|getter|setter|public void|public string|\bm[eé]todo\b|checkbox|ischecked|combobox|textbox|wpf|windows forms|componente|\bjavabean|\bbean\b|throwable|excepci[oó]n|distribuci[oó]n de aplicaciones|firma de componentes|ayuda|tooltip|metadatos|documentaci[oó]n|depuraci[oó]n|versiones|asociaci[oó]n(es)? de archivo|\bsender\b|\bxul\b|key(pressed|released|typed)|gu[ií]a (de usuario|r[aá]pida)|publicaci[oó]n/i;
+
+// Notas que alguien dejó como pregunta en un Daypo («mirar pacs uf4», sí / no): no son preguntas.
+const JUNK = /^mirar pacs/i;
+
+function seededOrder(id, n) {
+  let h = parseInt(createHash('sha1').update(id).digest('hex').slice(0, 8), 16);
+  const a = [...Array(n).keys()];
+  for (let i = n - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = (h >>> 16) % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+const clean = (s) => s.replace(/^(?:uf\s*\d+\s*[-–:.]|EX\.?)\s*/i, '').replace(/…\.$/, '…').trim();
+
+const errors = [];
+const fail = (m) => errors.push(m);
+const fixes = opt('content/ajustes-temas.json', {});
+
+for (const subj of SUBJECTS) {
+  const book = read(`content/libro-${subj.id}.json`);
+  const daypo = read(`content/daypo-${subj.id}.json`);
+  const temas = read(`content/temas-${subj.id}.json`);
+  const apdo = new Map();
+  for (const t of book.topics) for (const a of t.apdos) apdo.set(a.id, { ...a, topic: t.id });
+
+  const questions = [];
+  let outOfBook = 0;
+  const junk = new Set(daypo.questions.filter((d) => JUNK.test(d.s.trim())).map((d) => d.id));
+  for (const d of daypo.questions) {
+    if (junk.has(d.id)) continue;
+    const [guess, conf] = temas[d.id];
+    let a = guess;
+    const onlyDam = d.src.every(([slug]) => DAM_TESTS.has(slug));
+    if (onlyDam && (conf < 0.1 || DAM_ONLY.test(`${d.s} ${d.o[d.c]}`))) a = null;
+    if (d.id in fixes) a = fixes[d.id];
+    if (a && !apdo.has(a)) fail(`${d.id}: apartado desconocido ${a}`);
+    if (!a) outOfBook++;
+    const q = { id: d.id, k: 'r', a, t: a ? apdo.get(a).topic : null, s: clean(d.s), o: d.o, c: d.c, src: d.src };
+    if (d.h) q.n = d.h;
+    if (d.img) q.img = d.img;
+    if (d.dis) q.dis = d.dis;
+    if (d.o.some((o) => FIXED.test(o)) || d.o.length === 2) q.fix = 1;
+    questions.push(q);
+  }
+
+  // Preguntas de Claude, escritas a partir del libro: siempre con clave, cita y página.
+  let nClaude = 0;
+  const seen = new Set(questions.map((q) => q.id));
+  const files = readdirSync(join(ROOT, 'content')).filter((f) => f.startsWith(`claude-${subj.id}`) && f.endsWith('.json')).sort();
+  for (const c of files.flatMap((f) => read(`content/${f}`))) {
+    const where = `claude-${subj.id} ${c.id}`;
+    if (!c.id || seen.has(c.id)) fail(`${where}: id repetido o vacío`);
+    seen.add(c.id);
+    if (!apdo.has(c.apdo)) fail(`${where}: apartado desconocido ${c.apdo}`);
+    if (!Array.isArray(c.options) || c.options.length !== 4) fail(`${where}: debe tener 4 opciones`);
+    if (!(c.correct >= 0 && c.correct < 4)) fail(`${where}: respuesta fuera de rango`);
+    if (new Set(c.options).size !== c.options.length) fail(`${where}: opciones repetidas`);
+    if (!c.stem || !c.clave || !c.pagina) fail(`${where}: falta enunciado, clave o página`);
+    // Se escriben con la buena en primer lugar: se barajan aquí, siempre igual para cada id, para que en los
+    // simulacros (que respetan el orden guardado) la respuesta no caiga siempre en la a.
+    const order = seededOrder(c.id, c.options.length);
+    const q = { id: c.id, k: 'c', a: c.apdo, t: apdo.get(c.apdo)?.topic, s: c.stem, o: order.map((i) => c.options[i]), c: order.indexOf(c.correct), e: c.clave, p: c.pagina };
+    if (c.cita) q.cita = c.cita;
+    if (c.mas) q.x = c.mas;
+    if (c.options.some((o) => FIXED.test(o))) q.fix = 1;
+    questions.push(q);
+    nClaude++;
+  }
+
+  for (const q of questions) if (!(q.c >= 0 && q.c < q.o.length)) fail(`${q.id}: respuesta fuera de rango`);
+
+  const exams = daypo.exams.map((e) => {
+    e = { ...e, q: e.q.filter((id) => !junk.has(id)) };
+    const n = e.q.length;
+    return {
+      id: e.slug, title: e.title, when: e.when, sub: e.title.includes(e.when) ? `${n} preguntas` : `${e.when} · ${n} preguntas`, rec: e.rec || null,
+      url: `https://www.daypo.com/${e.slug}.html`,
+      penalty: 0, main: n, min: Math.max(15, Math.round(n * 1.2)), pts: +(10 / n).toFixed(4), q: e.q,
+    };
+  });
+  const inBook = questions.filter((q) => q.t);
+  const out = {
+    id: subj.id, name: subj.name, short: subj.short, module: subj.module, unit: 'Tema', nOpts: 4,
+    sim: { n: 30, min: 45, pts: 1 / 3, label: '30 preguntas de todos los temas, 45 minutos', sub: 'Mezcla de Daypo y de Claude' },
+    topics: book.topics.map((t) => ({ id: t.id, title: t.title, page: t.page, apdos: t.apdos })),
+    questions,
+    exams,
+  };
+  writeFileSync(join(ROOT, `data/${subj.id}.json`), JSON.stringify(out));
+  console.log(`${subj.id}: ${questions.length - nClaude} de Daypo (${outOfBook} fuera del libro), ${nClaude} de Claude, ${inBook.length} en temas, ${questions.filter((q) => q.fix).length} con orden fijo, ${exams.length} tests`);
+}
+
+if (errors.length) {
+  console.error('\nERRORES:\n' + errors.join('\n'));
+  process.exit(1);
+}
+
+// Lista de archivos del modo sin conexión (con las imágenes de las preguntas) y su versión:
+// cambia cuando cambia cualquier archivo de la app.
+const swPath = join(ROOT, 'sw.js');
+const assets = [
+  'index.html', 'styles.css', 'manifest.webmanifest',
+  ...readdirSync(join(ROOT, 'js')).filter((f) => f.endsWith('.js')).sort().map((f) => `js/${f}`),
+  ...SUBJECTS.map((s) => `data/${s.id}.json`),
+  ...readdirSync(join(ROOT, 'icons')).filter((f) => f.endsWith('.png')).sort().map((f) => `icons/${f}`),
+  ...readdirSync(join(ROOT, 'img')).sort().map((f) => `img/${f}`),
+];
+let sw = readFileSync(swPath, 'utf8');
+sw = sw.replace(/const ASSETS = \[[\s\S]*?\];/, `const ASSETS = [\n  './',\n${assets.map((a) => `  '${a}',`).join('\n')}\n];`);
+const hash = createHash('sha1');
+for (const a of assets) hash.update(readFileSync(join(ROOT, a)));
+const version = hash.digest('hex').slice(0, 10);
+writeFileSync(swPath, sw.replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`));
+console.log(`versión ${version} (${assets.length} archivos)`);
