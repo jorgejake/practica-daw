@@ -2,6 +2,8 @@
 
 La misma app que la de Paula (mismo diseño, mismo motor de repaso), con las cuatro asignaturas del 3.er semestre de DAW en Ilerna.
 
+Está publicada en https://jorgejake.github.io/practica-daw/ (GitHub Pages, rama `main`). Para actualizarla basta con regenerar los datos y hacer `git push`: la versión nueva de `sw.js` hace que los móviles la descarguen.
+
 ## Qué tiene
 
 - **M06 Desarrollo web en entorno cliente**, **M07 Entorno servidor**, **M08 Despliegue de aplicaciones web** y **M09 Diseño de interfaces web**.
