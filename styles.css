@@ -273,6 +273,8 @@ button.banner { width: 100%; border: 0; text-align: left; }
 .fb .sheet-head { margin-bottom: 0.375rem; font-size: 1.0625rem; }
 .fb-clave { font-size: 1.0625rem; font-weight: 600; line-height: 1.36; text-wrap: pretty; -webkit-user-select: text; user-select: text; }
 .fb-more { margin-top: 0.5rem; font-size: 1rem; line-height: 1.42; color: var(--label); text-wrap: pretty; -webkit-user-select: text; user-select: text; }
+/* Las preguntas de código de los Daypo traen saltos de línea: se respetan. */
+.q-stem, .opt-t, .fb-more { white-space: pre-line; }
 .fb-cita { margin-top: 0.625rem; padding: 0.625rem 0.75rem; background: var(--fill); border-radius: 0.75rem; font-size: 0.9375rem; line-height: 1.42; -webkit-user-select: text; user-select: text; }
 .fb-cita::before { content: "En los apuntes"; display: block; margin-bottom: 0.125rem; font-size: 0.75rem; font-weight: 600; color: var(--label-2); }
 .fb-ref { display: flex; gap: 0.375rem; margin-top: 0.75rem; font-size: 0.8125rem; font-weight: 600; color: var(--label-2); }
