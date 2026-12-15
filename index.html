@@ -17,6 +17,16 @@
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <link rel="icon" href="icons/icon-192.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Pone el tema elegido antes de pintar, para que el modo oscuro no parpadee en claro al abrir.
+    try {
+      var t = (JSON.parse(localStorage.getItem('daw.v1')) || {}).settings || {};
+      if (t.theme === 1 || (t.theme === 2 && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+        document.querySelector('meta[name="theme-color"]').content = '#161514';
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <main id="view"></main>

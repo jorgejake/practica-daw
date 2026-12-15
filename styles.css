@@ -1,7 +1,8 @@
 /* DAW · estilos
    Papel y tinta: fondo de papel, tarjetas blancas con borde fino, texto casi negro y un solo azul,
    que va únicamente en el botón principal de cada pantalla y en las barras de progreso.
-   Verde y rojo, solo para acierto y fallo. Sin degradados, sin cristal, sin sombras difusas y sin modo oscuro.
+   Verde y rojo, solo para acierto y fallo. Sin degradados, sin cristal y sin sombras difusas.
+   Siempre empieza en claro; el modo oscuro solo se enciende si se elige en Ajustes (Oscuro o Sistema).
    Cada asignatura es un separador de archivador: su color va en la pestaña con el código del módulo,
    en la franja de arriba de sus pantallas y en los números de tema. Nunca en botones ni en barras. */
 
@@ -28,7 +29,14 @@
   --miss: #c8372d;
   --miss-bg: #fbeae8;
 
+  --on-ink: #ffffff;      /* texto sobre un relleno de tinta */
+  --on-status: #ffffff;   /* texto sobre un relleno verde o rojo */
+  --knob: #ffffff;
+  --knob-on: #ffffff;
+  --backdrop: rgb(28 27 26 / 0.35);
+
   --subj: var(--ink);
+  --subj-text: var(--subj);
 
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
   --r-card: 0.875rem;
@@ -47,10 +55,38 @@
 }
 
 /* Los separadores: violeta, frambuesa, ámbar y verde azulado. Todos pasan 5:1 con texto blanco y sobre el papel. */
-[data-subject="cliente"] { --subj: #6a45c2; }
-[data-subject="servidor"] { --subj: #b02a68; }
-[data-subject="despliegue"] { --subj: #9a5a00; }
-[data-subject="diseno"] { --subj: #0b7574; }
+[data-subject="cliente"] { --subj: #6a45c2; --subj-lift: #a98bf0; }
+[data-subject="servidor"] { --subj: #b02a68; --subj-lift: #f07aa8; }
+[data-subject="despliegue"] { --subj: #9a5a00; --subj-lift: #e0a040; }
+[data-subject="diseno"] { --subj: #0b7574; --subj-lift: #3fc0bd; }
+[data-subject] { --subj-text: var(--subj); }
+
+/* Modo oscuro, solo si se elige: tinta caliente sobre papel apagado, el mismo azul y las mismas pestañas.
+   Verde y rojo se aclaran para leerse sobre fondo oscuro y el texto encima pasa a oscuro. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #161514;
+  --card: #1f1e1c;
+  --line: #33302c;
+  --line-strong: #4a4640;
+  --wash: #282623;
+  --track: #33302c;
+  --ink: #f2eee8;
+  --ink-2: #a8a297;
+  --ink-3: #6b665e;
+  --accent-press: #2448c4;
+  --accent-hover: #3d67f0;
+  --ok: #4cbb77;
+  --ok-bg: #16301f;
+  --miss: #ef6b5f;
+  --miss-bg: #3b1f1c;
+  --on-ink: #161514;
+  --on-status: #161514;
+  --knob: #a8a297;
+  --knob-on: #161514;
+  --backdrop: rgb(0 0 0 / 0.6);
+}
+:root[data-theme="dark"][data-subject], :root[data-theme="dark"] [data-subject] { --subj-text: var(--subj-lift); }
 
 html { font-size: 17px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scrollbar-color: var(--line-strong) transparent; }
 html[data-text="1"] { font-size: 19px; }
@@ -137,10 +173,10 @@ a.tint { text-decoration: underline; text-underline-offset: 0.18em; text-decorat
 .row-detail { flex: none; color: var(--ink-2); font-size: 1rem; font-variant-numeric: tabular-nums; }
 /* Número de tema: una pestaña pequeña del color de la asignatura. */
 .row-icon { flex: none; display: grid; place-items: center; width: 1.875rem; height: 1.875rem; border-radius: 0.375rem; background: var(--subj); color: #fff; font-size: 0.9375rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.row-num { flex: none; min-width: 2.25rem; color: var(--subj); font-size: 0.9375rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.row-num { flex: none; min-width: 2.25rem; color: var(--subj-text); font-size: 0.9375rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .row-control { flex-wrap: wrap; row-gap: 0.625rem; }
 /* Preguntas falladas por repasar */
-.badge { display: inline-grid; place-items: center; min-width: 1.5rem; height: 1.5rem; padding: 0 0.4375rem; border-radius: 1rem; background: var(--miss); color: #fff; font-size: 0.875rem; font-weight: 600; }
+.badge { display: inline-grid; place-items: center; min-width: 1.5rem; height: 1.5rem; padding: 0 0.4375rem; border-radius: 1rem; background: var(--miss); color: var(--on-status); font-size: 0.875rem; font-weight: 600; }
 
 /* Barras de progreso: lo dominado, en el azul. */
 .meter { display: block; height: 0.375rem; background: var(--track); border-radius: 1rem; overflow: hidden; }
@@ -191,8 +227,9 @@ button.banner { width: 100%; text-align: left; }
 
 /* Interruptor: encendido, en tinta (el verde queda para los aciertos). */
 .switch { position: relative; flex: none; width: 3.1875rem; height: 1.9375rem; padding: 0; border: 0; border-radius: 1rem; background: var(--line-strong); transition: background-color 0.2s; }
-.switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 1.6875rem; height: 1.6875rem; border-radius: 1rem; background: #fff; transition: transform var(--sp-bouncy-d) var(--sp-bouncy), width var(--sp-bouncy-d) var(--sp-bouncy); }
+.switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 1.6875rem; height: 1.6875rem; border-radius: 1rem; background: var(--knob); transition: background-color 0.2s, transform var(--sp-bouncy-d) var(--sp-bouncy), width var(--sp-bouncy-d) var(--sp-bouncy); }
 .switch[aria-checked="true"] { background: var(--ink); }
+.switch[aria-checked="true"]::after { background: var(--knob-on); }
 .switch[aria-checked="true"]::after { transform: translateX(1.25rem); }
 .switch.pressing::after { width: 2.0625rem; }
 .switch[aria-checked="true"].pressing::after { transform: translateX(0.875rem); }
@@ -230,11 +267,11 @@ button.banner { width: 100%; text-align: left; }
 
 /* Marcada en el examen (sin corregir): en tinta. */
 .opt.is-selected { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
-.opt.is-selected .opt-k { background: var(--ink); color: #fff; }
+.opt.is-selected .opt-k { background: var(--ink); color: var(--on-ink); }
 .opt.is-correct { background: var(--ok-bg); border-color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok); }
-.opt.is-correct .opt-k { background: var(--ok); color: #fff; }
+.opt.is-correct .opt-k { background: var(--ok); color: var(--on-status); }
 .opt.is-wrong { background: var(--miss-bg); border-color: var(--miss); box-shadow: inset 0 0 0 1px var(--miss); }
-.opt.is-wrong .opt-k { background: var(--miss); color: #fff; }
+.opt.is-wrong .opt-k { background: var(--miss); color: var(--on-status); }
 .opt.is-dim { opacity: 0.5; }
 .q-review .opt.is-correct { animation: none; }
 
@@ -285,7 +322,7 @@ button.banner { width: 100%; text-align: left; }
 
 /* Tests que recomienda la hoja de la clase: ahora en tinta, antes con borde. */
 .rec { display: inline-block; margin-left: 0.25rem; padding: 0.125rem 0.4375rem; border-radius: 0.375rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0; vertical-align: 0.1em; }
-.rec-now { background: var(--ink); color: #fff; }
+.rec-now { background: var(--ink); color: var(--on-ink); }
 .rec-past { border: 1px solid var(--line-strong); color: var(--ink-2); }
 
 /* ---------- avisos ---------- */
@@ -301,7 +338,7 @@ button.banner { width: 100%; text-align: left; }
 
 /* Texto del progreso para copiarlo a mano cuando el portapapeles no deja */
 .code-dialog { position: fixed; inset: 0; margin: auto; width: min(22rem, calc(100vw - 2rem)); height: fit-content; max-height: calc(100dvh - 2rem); padding: 1.125rem; border: 1px solid var(--line); border-radius: var(--r-card); color: var(--ink); background: var(--card); }
-.code-dialog::backdrop { background: rgb(28 27 26 / 0.35); }
+.code-dialog::backdrop { background: var(--backdrop); }
 .code-dialog p { margin: 0 0 0.75rem; font-size: 0.9375rem; line-height: 1.4; }
 .code-dialog textarea { width: 100%; padding: 0.625rem; border: 1px solid var(--line); border-radius: 0.625rem; background: var(--wash); color: var(--ink); font: 0.75rem/1.35 ui-monospace, monospace; word-break: break-all; resize: none; }
 .code-dialog form { margin-top: 0.75rem; display: flex; justify-content: flex-end; }

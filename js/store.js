@@ -6,7 +6,7 @@ export const SAFE = 'daw.v1.safe';
 const defaults = () => ({
   v: 1,
   subject: 'cliente',
-  settings: { size: 10, text: 0, ne: false, hideTimer: false },
+  settings: { size: 10, text: 0, theme: 0, ne: false, hideTimer: false }, // theme: 0 claro, 1 oscuro, 2 como el sistema
   prog: {}, // id de pregunta → { b: nivel 0-4, d: día del último ascenso, due: día en que vuelve, rv: pendiente de repaso }
   best: {}, // "asignatura:examen" → mejor nota
   flagged: {}, // preguntas apartadas como dudosas

@@ -773,6 +773,7 @@ function viewSettings() {
     <ul class="card rows">
       <li><div class="row row-control"><span class="row-title">Preguntas por tanda</span>${seg('size', st.size, [[5, '5'], [10, '10'], [20, '20']])}</div></li>
       <li><div class="row row-control"><span class="row-title">Tamaño del texto</span>${seg('text', st.text, [[0, 'A'], [1, 'A+'], [2, 'A++']])}</div></li>
+      <li><div class="row row-control"><span class="row-title">Aspecto</span>${seg('theme', st.theme, [[0, 'Claro'], [1, 'Oscuro'], [2, 'Sistema']])}</div></li>
       <li><div class="row row-control"><span class="row-title">Preguntas de DAM fuera del libro</span>
         <button class="switch" role="switch" aria-checked="${st.ne}" aria-label="Practicar también las preguntas de DAM que no están en el libro de DAW" data-act="set" data-key="ne" data-val="${!st.ne}"></button></div></li>
       ${nFlag ? `<li><button class="row" data-act="unflag-all"><span class="row-title tint">Recuperar ${plural(nFlag, 'pregunta apartada', 'preguntas apartadas')}</span></button></li>` : ''}
@@ -1049,8 +1050,17 @@ const actions = {
   update: () => navigator.serviceWorker.getRegistration().then((reg) => reg?.waiting?.postMessage('skip')),
 };
 
+// Claro siempre por defecto; oscuro solo si se elige (Oscuro, o Sistema con el móvil en oscuro).
+const darkOS = matchMedia('(prefers-color-scheme: dark)');
+darkOS.addEventListener?.('change', () => applyText());
 function applyText() {
-  document.documentElement.dataset.text = state.settings.text;
+  const root = document.documentElement;
+  root.dataset.text = state.settings.text;
+  const t = state.settings.theme;
+  const dark = t === 1 || (t === 2 && darkOS.matches);
+  root.dataset.theme = dark ? 'dark' : 'light';
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#161514' : '#faf7f2');
+  document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', dark ? 'dark' : 'light');
 }
 
 document.addEventListener('click', (ev) => {
