@@ -6,6 +6,8 @@ import { CLOUD } from './config.js';
 import { state, save, absorb, onSave } from './store.js';
 
 const AUTH = 'daw.auth';
+// Tabla propia de DAW: la de la app de Paula (progress) guarda otro progreso y no se toca.
+const TABLE = 'daw_progress';
 const enabled = () => !!(CLOUD.url && CLOUD.key);
 
 let session = null;
@@ -99,7 +101,7 @@ async function token() {
 async function rest(method, body, extra = {}) {
   const t = await token();
   if (!t) throw new Error('sin sesión');
-  const r = await fetch(`${CLOUD.url}/rest/v1/progress${method === 'GET' ? '?select=data' : ''}`, {
+  const r = await fetch(`${CLOUD.url}/rest/v1/${TABLE}${method === 'GET' ? '?select=data' : ''}`, {
     method,
     headers: { apikey: CLOUD.key, Authorization: `Bearer ${t}`, 'Content-Type': 'application/json', ...(method === 'POST' ? { Prefer: 'resolution=merge-duplicates,return=minimal' } : {}) },
     body: body ? JSON.stringify(body) : undefined,
@@ -163,7 +165,7 @@ function flush() {
   timer = 0;
   const body = JSON.stringify(payload());
   if (body.length > 60_000) return;
-  fetch(`${CLOUD.url}/rest/v1/progress`, {
+  fetch(`${CLOUD.url}/rest/v1/${TABLE}`, {
     method: 'POST',
     keepalive: true,
     headers: { apikey: CLOUD.key, Authorization: `Bearer ${session.access}`, 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' },
