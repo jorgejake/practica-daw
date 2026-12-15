@@ -1,11 +1,12 @@
-// Dibuja el icono de la app (tres opciones de respuesta, una marcada) sobre un degradado violeta → rosa,
-// para distinguirlo del azul de la app de Paula. Lo guarda como PNG sin dependencias.
+// Dibuja el icono de la app (tres opciones de respuesta, una marcada) en papel y tinta:
+// fondo de papel, las opciones en gris tinta y la marcada en el azul de la app. Lo guarda como PNG sin dependencias.
 import { writeFileSync } from 'node:fs';
 import { deflateSync } from 'node:zlib';
 
-const BG_A = [118, 72, 222];
-const BG_B = [220, 63, 108];
-const FG = [255, 255, 255];
+const BG = [250, 247, 242]; // #faf7f2, papel
+const INK = [28, 27, 26]; // #1c1b1a
+const BLUE = [47, 91, 234]; // #2f5bea
+const OFF = 0.22; // las opciones sin marcar, tinta muy aguada
 
 // Distancia con signo a un rectángulo redondeado (coordenadas en 0..1).
 function rrect(x, y, cx, cy, hw, hh, r) {
@@ -15,14 +16,16 @@ function rrect(x, y, cx, cy, hw, hh, r) {
 }
 
 const rows = [0.33, 0.5, 0.67];
+// Devuelve [tinta, azul]: cuánto cubre este punto una opción sin marcar y cuánto la marcada.
 function sample(x, y) {
-  let a = 0;
+  let off = 0;
+  let on = 0;
   rows.forEach((cy, i) => {
-    const on = i === 1;
-    if (Math.hypot(x - 0.275, y - cy) < 0.048) a = Math.max(a, on ? 1 : 0.42);
-    if (rrect(x, y, 0.56, cy, 0.19, 0.04, 0.04) < 0) a = Math.max(a, on ? 1 : 0.42);
+    const hit = Math.hypot(x - 0.275, y - cy) < 0.048 || rrect(x, y, 0.56, cy, 0.19, 0.04, 0.04) < 0;
+    if (hit && i === 1) on = 1;
+    else if (hit) off = 1;
   });
-  return a;
+  return [off, on];
 }
 
 function render(size) {
@@ -31,14 +34,19 @@ function render(size) {
   for (let py = 0; py < size; py++) {
     raw[py * (size * 4 + 1)] = 0;
     for (let px = 0; px < size; px++) {
-      let a = 0;
-      for (let sy = 0; sy < SS; sy++) for (let sx = 0; sx < SS; sx++) a += sample((px + (sx + 0.5) / SS) / size, (py + (sy + 0.5) / SS) / size);
-      a /= SS * SS;
+      let off = 0;
+      let on = 0;
+      for (let sy = 0; sy < SS; sy++) for (let sx = 0; sx < SS; sx++) {
+        const [f, n] = sample((px + (sx + 0.5) / SS) / size, (py + (sy + 0.5) / SS) / size);
+        off += f;
+        on += n;
+      }
+      off /= SS * SS;
+      on /= SS * SS;
       const o = py * (size * 4 + 1) + 1 + px * 4;
-      const t = (px + py) / (2 * size);
       for (let c = 0; c < 3; c++) {
-        const bg = BG_A[c] + (BG_B[c] - BG_A[c]) * t;
-        raw[o + c] = Math.round(bg + (FG[c] - bg) * a);
+        const inked = BG[c] + (INK[c] - BG[c]) * OFF * off;
+        raw[o + c] = Math.round(inked + (BLUE[c] - inked) * on);
       }
       raw[o + 3] = 255;
     }

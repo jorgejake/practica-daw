@@ -18,7 +18,7 @@ let booted = false; // la primera pintura no se anima
 let entering = false; // true mientras se pinta una pantalla nueva
 let examJust = false; // la opción del examen se acaba de marcar
 let skipNextTransition = false; // el navegador ya animó el gesto de volver
-const ringMemo = new Map(); // último porcentaje mostrado en cada anillo
+const meterMemo = new Map(); // último porcentaje mostrado en cada barra de progreso
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 /* ---------- utilidades ---------- */
@@ -41,21 +41,16 @@ const icon = (name) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">$
 const CHEV = '<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
 
 /**
- * Anillo de dominio. Con `label`, escribe el porcentaje dentro.
- * Con `key`, recuerda el último valor mostrado y, si ha cambiado, el anillo crece desde él.
+ * Barra de progreso (lo dominado). Con `label`, la acompaña el porcentaje en cifra.
+ * Con `key`, recuerda el último valor mostrado y, si ha cambiado, la barra crece desde él.
  */
-function ring(pct, size, width, label = false, key = null) {
-  const r = (size - width) / 2;
-  const c = 2 * Math.PI * r;
-  const mid = size / 2;
-  const from = key && ringMemo.has(key) ? ringMemo.get(key) : pct;
-  if (key) ringMemo.set(key, pct);
+function meter(pct, key = null, label = false) {
+  const from = key && meterMemo.has(key) ? meterMemo.get(key) : pct;
+  if (key) meterMemo.set(key, pct);
   const moves = from !== pct;
-  return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${pct} % dominado"${moves ? ` data-from="${from}" data-to="${pct}" data-c="${c}"` : ''}>
-    <circle class="ring-track" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}"/>
-    ${pct > 0 || from > 0 ? `<circle class="ring-val" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - from / 100)}" transform="rotate(-90 ${mid} ${mid})"/>` : ''}
-    ${label ? `<text x="50%" y="50%" dy="0.35em" text-anchor="middle">${from}%</text>` : ''}
-  </svg>`;
+  const bar = `<span class="meter" role="img" aria-label="${pct} % dominado"><span class="meter-fill" style="width:${from}%"${moves ? ` data-width="${pct}%"` : ''}></span></span>`;
+  if (!label) return bar;
+  return `<span class="meter-line">${bar}<span class="meter-pct" aria-hidden="true"${moves ? ` data-from="${from}" data-to="${pct}"` : ''}>${from} %</span></span>`;
 }
 
 /**
@@ -100,21 +95,15 @@ function tween(el, from, to, ms, fmt) {
   requestAnimationFrame(step);
 }
 
-/** Tras pintar: anillos y barras crecen hasta su valor, y los números grandes cuentan. */
+/** Tras pintar: las barras crecen hasta su valor, y sus porcentajes y los números grandes cuentan. */
 function settle() {
-  const rings = $view.querySelectorAll('.ring[data-to]');
   const bars = $view.querySelectorAll('[data-width]');
+  const pcts = $view.querySelectorAll('[data-to]');
   const counts = $view.querySelectorAll('[data-count]');
-  if (!rings.length && !bars.length && !counts.length) return;
+  if (!bars.length && !pcts.length && !counts.length) return;
   requestAnimationFrame(() => requestAnimationFrame(() => {
-    for (const svg of rings) {
-      const to = +svg.dataset.to;
-      const val = svg.querySelector('.ring-val');
-      if (val) val.style.strokeDashoffset = +svg.dataset.c * (1 - to / 100);
-      const text = svg.querySelector('text');
-      if (text) tween(text, +svg.dataset.from, to, 900, (n) => `${Math.round(n)}%`);
-    }
     for (const el of bars) el.style.width = el.dataset.width;
+    for (const el of pcts) tween(el, +el.dataset.from, +el.dataset.to, 900, (n) => `${Math.round(n)} %`);
     for (const el of counts) {
       const dec = el.dataset.dec === '1';
       tween(el, 0, +el.dataset.count, 900, (n) => (dec ? nota(Math.round(n * 100) / 100) : String(Math.round(n))));
@@ -221,6 +210,9 @@ function nav({ back, backLabel, action = '' } = {}) {
   </header>`;
 }
 
+/** Pestaña de separador con el código del módulo, en el color de la asignatura. */
+const tab = (d) => `<span class="tab">${esc(d.module)}</span>`;
+
 function sourceTag(d, q) {
   if (q.k === 'c') return '<span class="tag tag-claude">Pregunta nueva · Claude</span>';
   const [slug, n] = q.src[0];
@@ -283,27 +275,38 @@ const figure = (q) => (q.img ? `<figure class="q-img"><img src="${q.img}" alt="I
 
 /* ---------- inicio ---------- */
 
-function subjectCard(d) {
+/** La asignatura que se practicó por última vez (o la primera, si no hay nada): su «Practicar» va en azul. */
+function lastSubject() {
+  let at = 0;
+  let qid = null;
+  for (const [id, p] of Object.entries(state.prog)) if ((p.t || 0) > at) { at = p.t; qid = id; }
+  const d = qid && Object.values(DATA).find((x) => x.byId.has(qid));
+  return d ? d.id : Object.keys(DATA)[0];
+}
+
+/** Tarjeta de asignatura: un separador de archivador, con su pestaña de color encima. */
+function subjectCard(d, main) {
   const qs = pool(d);
   const m = E.mastery(qs);
   const learning = learningIn(qs);
   const started = m.done + learning > 0;
   const nTopics = topicsOf(d).length;
-  return `<section class="card subject" data-subject="${d.id}">
-    <div class="subject-head">
-      ${ring(m.pct, 60, 7, true, `s:${d.id}`)}
-      <div>
+  return `<section class="subject" data-subject="${d.id}">
+    ${tab(d)}
+    <div class="card">
+      <div class="subject-head">
         <h2>${esc(d.name)}</h2>
         <p class="meta">${started ? `${plural(m.done, 'dominada', 'dominadas')} · ${learning} en práctica, de ${m.n}` : `${m.n} preguntas`}</p>
+        ${meter(m.pct, `s:${d.id}`, true)}
       </div>
+      <button class="btn ${main ? 'btn-primary' : 'btn-secondary'}" data-act="start" data-s="${d.id}" data-kind="all">Practicar</button>
+      <ul class="rows">
+        ${m.review ? `<li><button class="row" data-act="start" data-s="${d.id}" data-kind="review">
+          <span class="row-title">Repasar</span><span class="row-detail"><span class="badge">${m.review}</span></span>${CHEV}</button></li>` : ''}
+        <li><a class="row" href="#/${d.id}/temas"><span class="row-title">Temas</span><span class="row-detail">${nTopics} ${d.units}</span>${CHEV}</a></li>
+        <li><a class="row" href="#/${d.id}/examenes"><span class="row-title">Exámenes</span><span class="row-detail">Simulacro y ${d.exams.length} tests</span>${CHEV}</a></li>
+      </ul>
     </div>
-    <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="all">Practicar</button>
-    <ul class="rows">
-      ${m.review ? `<li><button class="row" data-act="start" data-s="${d.id}" data-kind="review">
-        <span class="row-title">Repasar</span><span class="row-detail"><span class="badge">${m.review}</span></span>${CHEV}</button></li>` : ''}
-      <li><a class="row" href="#/${d.id}/temas"><span class="row-title">Temas</span><span class="row-detail">${nTopics} ${d.units}</span>${CHEV}</a></li>
-      <li><a class="row" href="#/${d.id}/examenes"><span class="row-title">Exámenes</span><span class="row-detail">Simulacro y ${d.exams.length} tests</span>${CHEV}</a></li>
-    </ul>
   </section>`;
 }
 
@@ -318,6 +321,7 @@ function viewHome() {
   const last = state.settings.lastBackup || 0;
   const backupDue = !signedIn && nAnswered >= 20 && today() - last >= 7;
   const askLogin = Cloud.isOn() && !signedIn;
+  const main = lastSubject();
   return `${nav({ action: `<a class="nav-btn" href="#/ajustes" aria-label="Ajustes">${icon('settings')}</a>` })}
     <h1>DAW · 3.er semestre</h1>
     <p class="sub">Elige asignatura y practica. Cada tanda son ${state.settings.size} preguntas.</p>
@@ -330,7 +334,7 @@ function viewHome() {
     ${backupDue ? `<button class="card banner" data-act="export">
       <span><strong>Guarda una copia de tu progreso</strong><small>${last ? `La última es de hace ${today() - last} días.` : 'Aún no has hecho ninguna.'} Elige «Guardar en Archivos».</small></span>
       <span class="banner-go">Guardar</span></button>` : ''}
-    ${Object.values(DATA).map(subjectCard).join('')}
+    ${Object.values(DATA).map((d) => subjectCard(d, d.id === main)).join('')}
     ${anyProgress ? '' : '<p class="foot">Una pregunta queda dominada cuando la aciertas dos días distintos. Las falladas vuelven solas hasta que salen bien. Las preguntas salen de los Daypo de la clase y de preguntas nuevas de Claude sacadas del libro.</p>'}
     ${outside ? `<p class="foot"><strong>Estás en el navegador, no en la app.</strong> El progreso se guarda aparte en cada sitio: aquí no ves el de la app del icono, ni al revés. Usa siempre la app del icono (en Safari: Compartir → «Añadir a pantalla de inicio») y no abras el enlace desde WhatsApp.
       <button class="link" data-act="hint-off">Entendido</button></p>` : ''}`;
@@ -339,7 +343,7 @@ function viewHome() {
 /* ---------- temas ---------- */
 
 function viewTopics(d) {
-  return `${nav({ back: '#/', backLabel: 'Inicio' })}
+  return `${nav({ back: '#/', backLabel: 'Inicio', action: tab(d) })}
     <h1>Temas</h1>
     <p class="sub">${esc(d.name)}</p>
     <ul class="card rows">
@@ -351,7 +355,7 @@ function viewTopics(d) {
             <span class="row-title">${esc(t.title)}</span>
             <span class="row-sub">${plural(m.n, 'pregunta', 'preguntas')} · ${m.pct} % dominado${m.review ? ` · ${m.review} por repasar` : ''}</span>
           </span>
-          ${ring(m.pct, 24, 4, false, `t:${d.id}:${t.id}`)}${CHEV}
+          ${meter(m.pct, `t:${d.id}:${t.id}`)}${CHEV}
         </a></li>`;
       }).join('')}
     </ul>`;
@@ -362,13 +366,14 @@ function viewTopic(d, id) {
   if (!t) return viewTopics(d);
   const qs = topicQs(d, id);
   const m = E.mastery(qs);
-  return `${nav({ back: `#/${d.id}/temas`, backLabel: 'Temas' })}
+  return `${nav({ back: `#/${d.id}/temas`, backLabel: 'Temas', action: tab(d) })}
     <h1>${esc(topicLabel(d, t))}</h1>
     <p class="sub">${esc(t.title)}</p>
     <section class="card hero">
       <div class="subject-head">
-        ${ring(m.pct, 60, 7, true, `t:${d.id}:${t.id}`)}
-        <div><h2>${m.done} de ${m.n} dominadas</h2><p class="meta">${learningIn(qs)} en práctica${m.review ? ` · ${m.review} por repasar` : ''}</p></div>
+        <h2>${m.done} de ${m.n} dominadas</h2>
+        <p class="meta">${learningIn(qs)} en práctica${m.review ? ` · ${m.review} por repasar` : ''}</p>
+        ${meter(m.pct, `t:${d.id}:${t.id}`, true)}
       </div>
       <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="topic" data-id="${t.id}" ${m.n ? '' : 'disabled'}>Practicar ${id === 'x' ? 'estas preguntas' : `este ${d.unit.toLowerCase()}`}</button>
     </section>
@@ -384,7 +389,7 @@ function viewTopic(d, id) {
         return `<li><button class="row row-tall" data-act="start" data-s="${d.id}" data-kind="apdo" data-id="${a.id}" ${aq.length ? '' : 'disabled'}>
           <span class="row-num">${a.id}</span>
           <span class="row-main"><span class="row-title">${esc(a.title)}</span><span class="row-sub">${meta}</span></span>
-          ${aq.length ? ring(am.pct, 24, 4, false, `a:${d.id}:${a.id}`) : ''}${CHEV}
+          ${aq.length ? meter(am.pct, `a:${d.id}:${a.id}`) : ''}${CHEV}
         </button></li>`;
       }).join('')}
     </ul>
@@ -402,7 +407,7 @@ function startSession(scope) {
     return;
   }
   const scoped = E.mastery(scope.kind === 'review' ? pool(d) : qs);
-  if (!ringMemo.has(`s:${d.id}`)) ringMemo.set(`s:${d.id}`, E.mastery(pool(d)).pct);
+  if (!meterMemo.has(`s:${d.id}`)) meterMemo.set(`s:${d.id}`, E.mastery(pool(d)).pct);
   session = {
     scope,
     items: ids.map((id, n) => ({ id, n: n + 1 })),
@@ -520,9 +525,9 @@ function viewSummary() {
   const pending = E.mastery(pool(d)).review;
   const where = scope.kind === 'review' ? d.name : scopeName(scope);
   return `<header class="run-top"><span class="run-count">${esc(scopeName(scope))}</span></header>
-    <section class="result${session.first / session.asked >= 0.8 ? ' great' : ''}">
-      ${(entering && ringMemo.set('result', 0), ring(Math.round((session.first / session.asked) * 100), 132, 12, false, 'result'))}
+    <section class="result">
       <h1><span${entering ? ` data-count="${session.first}"` : ''}>${session.first}</span> de ${session.asked}</h1>
+      ${(entering && meterMemo.set('result', 0), meter(Math.round((session.first / session.asked) * 100), 'result'))}
       <p class="sub">acertadas a la primera${gained > 0 ? ` · ${plural(gained, 'dominada nueva', 'dominadas nuevas')}` : ''}</p>
     </section>
     <ul class="card rows">
@@ -531,8 +536,8 @@ function viewSummary() {
     </ul>
     <div class="stack">
       <button class="btn btn-primary" data-act="again">Otra tanda</button>
-      ${pending ? `<button class="btn btn-tinted" data-act="start" data-s="${d.id}" data-kind="review">Repasar ${pending === 1 ? 'la pendiente' : `las ${pending} pendientes`}</button>` : ''}
-      <button class="btn btn-plain" data-act="quit">Hecho</button>
+      ${pending ? `<button class="btn btn-secondary" data-act="start" data-s="${d.id}" data-kind="review">Repasar ${pending === 1 ? 'la pendiente' : `las ${pending} pendientes`}</button>` : ''}
+      <button class="btn btn-secondary" data-act="quit">Hecho</button>
     </div>`;
 }
 
@@ -544,7 +549,7 @@ const REC = { now: 'Lo recomienda la clase ahora', past: 'Lo recomendaban otros 
 function viewExams(d) {
   const best = (id) => state.best[`${d.id}:${id}`];
   const mark = (id) => (best(id) !== undefined ? `<span class="row-detail">${nota(best(id))}</span>` : '');
-  return `${nav({ back: '#/', backLabel: 'Inicio' })}
+  return `${nav({ back: '#/', backLabel: 'Inicio', action: tab(d) })}
     <h1>Exámenes</h1>
     <p class="sub">${esc(d.name)}</p>
     <ul class="card rows">
@@ -579,7 +584,7 @@ function viewExamIntro(d, id) {
   const other = state.exam && !state.exam.done ? state.exam : null;
   const reserve = e.n - e.main;
   const kv = (k, v) => `<li><span class="row"><span class="row-title">${k}</span><span class="row-detail">${v}</span></span></li>`;
-  return `${nav({ back: `#/${d.id}/examenes`, backLabel: 'Exámenes' })}
+  return `${nav({ back: `#/${d.id}/examenes`, backLabel: 'Exámenes', action: tab(d) })}
     <h1>${esc(e.title)}</h1>
     <p class="sub">${esc(d.name)} · ${esc(e.sub)}</p>
     <ul class="card rows">
@@ -631,6 +636,8 @@ function viewExam() {
   const blanks = x.ans.filter((a) => a === null).length;
   const last = x.i === total - 1;
   const tags = [x.i >= x.main ? 'Reserva: no puntúa' : '', q.t ? '' : 'Fuera del libro de DAW'].filter(Boolean);
+  // Un solo botón azul por pantalla: con la cuadrícula abierta lo es «Entregar el examen».
+  const ahead = gridOpen ? 'btn-secondary' : 'btn-primary';
 
   return `<header class="run-top">
       <button class="nav-btn" data-act="exam-pause" aria-label="Salir y seguir luego">${icon('close')}</button>
@@ -649,10 +656,10 @@ function viewExam() {
       ${options(q, perm, picked, 'exam', examJust)}
     </article>
     <footer class="dock">
-      <button class="btn btn-tinted" data-act="exam-go" data-i="${x.i - 1}" ${x.i ? '' : 'disabled'}>Anterior</button>
+      <button class="btn btn-secondary" data-act="exam-go" data-i="${x.i - 1}" ${x.i ? '' : 'disabled'}>Anterior</button>
       ${last
-        ? '<button class="btn btn-primary" data-act="grid-open">Revisar y entregar</button>'
-        : `<button class="btn btn-primary" data-act="exam-go" data-i="${x.i + 1}">Siguiente</button>`}
+        ? `<button class="btn ${ahead}" data-act="grid-open">Revisar y entregar</button>`
+        : `<button class="btn ${ahead}" data-act="exam-go" data-i="${x.i + 1}">Siguiente</button>`}
     </footer>`;
 }
 
@@ -684,9 +691,9 @@ function viewExamResult(d, x) {
   const shown = showAllReview ? rows : rows.filter((row) => !row.ok);
   const kv = (k, v) => `<li><span class="row"><span class="row-title">${k}</span><span class="row-detail">${v}</span></span></li>`;
   return `<header class="run-top"><span class="run-count">${esc(d.short)} · ${esc(x.title)}</span></header>
-    <section class="result${r.nota >= 8 ? ' great' : ''}">
-      ${(entering && ringMemo.set('result', 0), ring(Math.round((r.nota / 10) * 100), 132, 12, false, 'result'))}
+    <section class="result">
       <h1${entering ? ` data-count="${r.nota}" data-dec="1"` : ''}>${nota(r.nota)}</h1>
+      ${(entering && meterMemo.set('result', 0), meter(Math.round((r.nota / 10) * 100), 'result'))}
       <p class="sub">${r.nota >= 5 ? 'Aprobado' : 'El aprobado está en 5'}${x.record && r.nota > 0 ? ' · tu mejor nota' : ''}</p>
     </section>
     <ul class="card rows">
@@ -707,7 +714,7 @@ function viewExamResult(d, x) {
       </section>
     </article>`).join('')}
     <div class="stack">
-      <button class="btn btn-plain" data-act="review-toggle">${showAllReview ? 'Ver solo las que hay que repasar' : 'Ver también las acertadas'}</button>
+      <button class="btn btn-secondary" data-act="review-toggle">${showAllReview ? 'Ver solo las que hay que repasar' : 'Ver también las acertadas'}</button>
     </div>`;
 }
 
@@ -741,7 +748,7 @@ function profileSection() {
       <label class="field"><span>Correo</span><input type="email" name="email" autocomplete="username" inputmode="email" autocapitalize="off" spellcheck="false" required></label>
       <label class="field"><span>Contraseña</span><input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
       <button class="btn btn-primary" type="submit" value="in">Entrar</button>
-      <button class="btn btn-tinted" type="submit" value="up">Crear cuenta</button>
+      <button class="btn btn-secondary" type="submit" value="up">Crear cuenta</button>
     </form>
     <p class="foot">La primera vez, pulsa «Crear cuenta» con tu correo y una contraseña que elijas (8 caracteres o más). Con tu perfil, el progreso se guarda en la nube: no se pierde aunque borres la app o cambies de iPhone, y da igual desde dónde la abras.</p>`;
   }
@@ -847,7 +854,7 @@ function showCode(code) {
   dlg.className = 'code-dialog card';
   dlg.innerHTML = `<p><strong>Copia este texto</strong><br>Mantén pulsado, «Seleccionar todo» y «Copiar».</p>
     <textarea readonly rows="5"></textarea>
-    <form method="dialog"><button class="btn btn-tinted">Cerrar</button></form>`;
+    <form method="dialog"><button class="btn btn-secondary">Cerrar</button></form>`;
   dlg.querySelector('textarea').value = code;
   dlg.addEventListener('close', () => dlg.remove());
   document.body.append(dlg);
@@ -885,7 +892,7 @@ function route() {
  * ni se anima la opacidad de contenedores: ambas cosas impiden al cristal desenfocar el fondo y,
  * al terminar, el desenfoque «salta». Se animan las piezas una a una: cada tarjeta lleva su cristal.
  */
-const PIECES = ':scope > h1, :scope > .sub, :scope > .group, :scope > .foot, :scope > .card, :scope > .result, :scope > .grid-panel, .stack > .btn, .q-tags, .q-stem, .opt, .fb';
+const PIECES = ':scope > h1, :scope > .sub, :scope > .group, :scope > .foot, :scope > .card, :scope > .subject, :scope > .result, :scope > .grid-panel, .stack > .btn, .q-tags, .q-stem, .opt, .fb';
 let transitionToken = 0;
 
 const onScreen = (el) => {

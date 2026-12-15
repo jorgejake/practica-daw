@@ -1,6 +1,6 @@
 // Guarda la app entera en el dispositivo para que funcione sin conexión.
 // VERSION la reescribe tools/build-data.mjs cuando cambia cualquier archivo.
-const VERSION = '281cea0f60';
+const VERSION = '008786a6f1';
 const CACHE = `daw-${VERSION}`;
 const ASSETS = [
   './',
