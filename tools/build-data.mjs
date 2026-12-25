@@ -39,6 +39,30 @@ const errors = [];
 const fail = (m) => errors.push(m);
 const fixes = opt('content/ajustes-temas.json', {});
 
+/** Resúmenes de content/resumen-*.md: «# 1» o «## 1.1», una línea de esencia, «- » claves y «! » avisos. */
+function readSummaries(subj, book) {
+  const file = `content/resumen-${subj.id}.md`;
+  const all = new Map();
+  let cur = null;
+  for (const line of readFileSync(join(ROOT, file), 'utf8').split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const head = line.match(/^##? (\S+)$/);
+    if (head) {
+      if (all.has(head[1])) fail(`${file}: ${head[1]} repetido`);
+      all.set(head[1], cur = { e: '', k: [], o: [] });
+    } else if (!cur) fail(`${file}: texto antes del primer título`);
+    else if (line.startsWith('- ')) cur.k.push(line.slice(2));
+    else if (line.startsWith('! ')) cur.o.push(line.slice(2));
+    else if (cur.e) fail(`${file}: dos párrafos de esencia cerca de «${line.slice(0, 40)}»`);
+    else cur.e = line;
+    if ((line.match(/`/g) || []).length % 2 || (line.replace(/`[^`]*`/g, '').match(/\*\*/g) || []).length % 2) fail(`${file}: marca sin cerrar en «${line.slice(0, 50)}»`);
+  }
+  const ids = new Set(book.topics.flatMap((t) => [t.id, ...t.apdos.map((a) => a.id)]));
+  for (const id of ids) { const r = all.get(id); if (!r || !r.e || r.k.length < 3) fail(`${file}: falta el resumen de ${id}`); }
+  for (const id of all.keys()) if (!ids.has(id)) fail(`${file}: ${id} no existe en el libro`);
+  return all;
+}
+
 for (const subj of SUBJECTS) {
   const book = read(`content/libro-${subj.id}.json`);
   const daypo = read(`content/daypo-${subj.id}.json`);
@@ -102,10 +126,11 @@ for (const subj of SUBJECTS) {
     };
   });
   const inBook = questions.filter((q) => q.t);
+  const res = readSummaries(subj, book);
   const out = {
     id: subj.id, name: subj.name, short: subj.short, module: subj.module, unit: 'Tema', nOpts: 4,
     sim: { n: 30, min: 45, pts: 1 / 3, label: '30 preguntas de todos los temas, 45 minutos', sub: 'Mezcla de Daypo y de Claude' },
-    topics: book.topics.map((t) => ({ id: t.id, title: t.title, page: t.page, apdos: t.apdos })),
+    topics: book.topics.map((t) => ({ id: t.id, title: t.title, page: t.page, res: res.get(t.id), apdos: t.apdos.map((a) => ({ ...a, res: res.get(a.id) })) })),
     questions,
     exams,
   };

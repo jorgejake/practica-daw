@@ -23,6 +23,8 @@ node tools/classify.mjs                         # → content/temas-*.json
 node tools/build-data.mjs                       # → data/*.json y la versión de sw.js
 ```
 
+Los resúmenes de temas y apartados están en `content/resumen-*.md` (`# 1` tema, `## 1.1` apartado, una línea de esencia, `- ` claves, `! ` avisos cuando el libro está desfasado). El generador falla si falta alguno.
+
 Las preguntas de Claude están en `content/claude-*.json` (la buena va primero; el generador las baraja). Para corregir el apartado de una pregunta de Daypo, se añade en `content/ajustes-temas.json` (`id → apartado`, o `null` para dejarla fuera del libro).
 
 El perfil en la nube está desactivado (`js/config.js` vacío): necesitaría su propia tabla.

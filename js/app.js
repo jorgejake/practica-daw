@@ -213,6 +213,18 @@ function nav({ back, backLabel, action = '' } = {}) {
 /** Pestaña de separador con el código del módulo, en el color de la asignatura. */
 const tab = (d) => `<span class="tab">${esc(d.module)}</span>`;
 
+/** Texto de los resúmenes: `código` y **negrita**, nada más. */
+const rich = (s) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+
+/** Resumen de un tema o apartado: la esencia, las claves y, si el libro está desfasado, el aviso. */
+const summary = (r, title) => (r ? `<section class="card resumen">
+      <h2>${title}</h2>
+      <p>${rich(r.e)}</p>
+      <h3>Qué tienes que saber</h3>
+      <ul>${r.k.map((k) => `<li>${rich(k)}</li>`).join('')}</ul>
+      ${r.o.map((o) => `<p class="ojo"><strong>Ojo:</strong> ${rich(o)}</p>`).join('')}
+    </section>` : '');
+
 function sourceTag(d, q) {
   if (q.k === 'c') return '<span class="tag tag-claude">Pregunta nueva · Claude</span>';
   const [slug, n] = q.src[0];
@@ -377,23 +389,55 @@ function viewTopic(d, id) {
       </div>
       <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="topic" data-id="${t.id}" ${m.n ? '' : 'disabled'}>Practicar ${id === 'x' ? 'estas preguntas' : `este ${d.unit.toLowerCase()}`}</button>
     </section>
+    ${summary(t.res, 'Lo esencial del tema')}
     ${t.apdos.length ? `<h3 class="group">Apartados</h3>
     <ul class="card rows">
       ${t.apdos.map((a) => {
         const aq = qs.filter((q) => q.a === a.id);
         const am = E.mastery(aq);
-        const fell = d.examWeight[a.id] || 0;
-        const meta = aq.length
-          ? `${plural(aq.length, 'pregunta', 'preguntas')}${fell ? ` · ${plural(fell, 'vez', 'veces')} en los Daypo` : ''}`
-          : 'Sin preguntas todavía';
-        return `<li><button class="row row-tall" data-act="start" data-s="${d.id}" data-kind="apdo" data-id="${a.id}" ${aq.length ? '' : 'disabled'}>
+        return `<li><a class="row row-tall" href="#/${d.id}/apartado/${a.id}">
           <span class="row-num">${a.id}</span>
-          <span class="row-main"><span class="row-title">${esc(a.title)}</span><span class="row-sub">${meta}</span></span>
+          <span class="row-main"><span class="row-title">${esc(a.title)}</span><span class="row-sub">${apdoMeta(d, a, aq)}</span></span>
           ${aq.length ? meter(am.pct, `a:${d.id}:${a.id}`) : ''}${CHEV}
-        </button></li>`;
+        </a></li>`;
       }).join('')}
     </ul>
-    <p class="foot">Toca un apartado para practicar solo sus preguntas.</p>` : ''}`;
+    <p class="foot">Toca un apartado para leer su resumen y practicar solo sus preguntas.</p>` : ''}`;
+}
+
+const apdoMeta = (d, a, aq) => {
+  const fell = d.examWeight[a.id] || 0;
+  return aq.length
+    ? `${plural(aq.length, 'pregunta', 'preguntas')}${fell ? ` · ${plural(fell, 'vez', 'veces')} en los Daypo` : ''}`
+    : 'Sin preguntas todavía';
+};
+
+function viewApdo(d, id) {
+  const all = d.topics.flatMap((t) => t.apdos.map((a) => ({ a, t })));
+  const at = all.findIndex((x) => x.a.id === id);
+  if (at < 0) return viewTopics(d);
+  const { a, t } = all[at];
+  const qs = topicQs(d, t.id).filter((q) => q.a === a.id);
+  const m = E.mastery(qs);
+  const step = (x, label) => (x ? `<li><a class="row row-tall" href="#/${d.id}/apartado/${x.a.id}">
+      <span class="row-num">${x.a.id}</span>
+      <span class="row-main"><span class="row-title">${esc(x.a.title)}</span><span class="row-sub">${label}</span></span>${CHEV}
+    </a></li>` : '');
+  return `${nav({ back: `#/${d.id}/tema/${t.id}`, backLabel: topicLabel(d, t), action: tab(d) })}
+    <h1>${a.id}</h1>
+    <p class="sub">${esc(a.title)}</p>
+    ${summary(a.res, 'Lo esencial')}
+    <section class="card hero">
+      <div class="subject-head">
+        <h2>${m.done} de ${m.n} dominadas</h2>
+        <p class="meta">${apdoMeta(d, a, qs)}</p>
+        ${meter(m.pct, `a:${d.id}:${a.id}`, true)}
+      </div>
+      <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="apdo" data-id="${a.id}" ${qs.length ? '' : 'disabled'}>Practicar este apartado</button>
+    </section>
+    <h3 class="group">Seguir leyendo</h3>
+    <ul class="card rows">${step(all[at + 1], 'Siguiente')}${step(all[at - 1], 'Anterior')}</ul>
+    <p class="foot">Resumen hecho por Claude a partir del libro, página ${a.page}. Para el detalle, ve al libro.</p>`;
 }
 
 /* ---------- tanda de práctica ---------- */
@@ -877,12 +921,13 @@ async function pasteCode() {
 
 function route() {
   const [a, b, c] = location.hash.replace(/^#\/?/, '').split('/');
-  if (a === 'tanda') return { depth: 3, run: true, subject: session?.scope.s, html: viewSession };
-  if (a === 'examen') return { depth: 3, run: true, subject: state.exam?.subject, html: viewExam };
+  if (a === 'tanda') return { depth: 4, run: true, subject: session?.scope.s, html: viewSession };
+  if (a === 'examen') return { depth: 4, run: true, subject: state.exam?.subject, html: viewExam };
   if (a === 'ajustes') { prepareCode(); return { depth: 1, html: viewSettings }; }
   const d = DATA[a];
   if (d && b === 'temas') return { depth: 1, subject: a, html: () => viewTopics(d) };
   if (d && b === 'tema') return { depth: 2, subject: a, html: () => viewTopic(d, c) };
+  if (d && b === 'apartado') return { depth: 3, subject: a, html: () => viewApdo(d, c) };
   if (d && b === 'examenes') return { depth: 1, subject: a, html: () => viewExams(d) };
   if (d && b === 'examen') return { depth: 2, subject: a, html: () => viewExamIntro(d, c) };
   return { depth: 0, html: viewHome };
