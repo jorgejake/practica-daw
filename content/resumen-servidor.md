@@ -1,11 +1,11 @@
 # 1
 > El servidor es el ordenador que guarda la web y prepara cada página cuando alguien la pide. Este tema explica cómo trabaja y con qué lenguajes se programa. Sirve para entender qué pasa «al otro lado» de tu pantalla.
-Qué hace el servidor cuando alguien pide una página y con qué lenguajes se programa. La idea central: el servidor ejecuta código y devuelve HTML ya preparado.
-- **Estática**: contenido fijo. **Dinámica**: se genera en cada visita con programación y base de datos.
-- Lenguajes de servidor: PHP, Perl, Python, ASP, JSP y servlets.
-- Cliente y servidor se entienden con HTTP: `GET` pide, `POST` envía.
-- CGI fue la primera tecnología para generar páginas dinámicas.
-- Un IDE reúne en un programa todo lo necesario para desarrollar.
+El servidor ejecuta código y te devuelve la página ya preparada.
+- Una página **estática** es igual para todos. Una **dinámica** se prepara en cada visita, como tu bandeja de correo.
+- PHP, Perl, Python, ASP y JSP son lenguajes para programar la parte del servidor. Cambia cómo se escriben, no para qué sirven.
+- HTTP son las reglas para pedir y recibir páginas. `GET` se usa para pedir algo y `POST` para enviar datos, como un formulario.
+- CGI fue el primer sistema que permitió a un servidor crear páginas en el momento.
+- Un IDE es un programa que lo trae todo para programar: escribir, probar y buscar errores.
 ## 1.1
 > Hay dos lugares donde puede funcionar el código: en el ordenador de quien visita la web o en el que la guarda. En esta asignatura se estudia el segundo, donde se hacen las cosas importantes, como comprobar tu contraseña.
 La programación web se divide según dónde se ejecuta el código.
@@ -59,12 +59,12 @@ Las herramientas de programación hacen el código más legible y reducen errore
 
 # 2
 > Explica cómo se mezcla código con la página y qué ocurre con él. Lo importante: el código se queda en el servidor y a ti solo te llega la página terminada, como en un restaurante recibes el plato, no la receta.
-Cómo se mete código de servidor dentro de una página y cómo se convierte en el HTML que recibe el cliente. Incluye los tipos de datos y las variables de PHP.
-- El código se ejecuta en el servidor: al cliente solo le llega HTML.
-- PHP se delimita con `<?php ?>`; ASP y JSP, con `<% %>`.
-- PHP se interpreta; JSP se traduce a servlet, se compila y se ejecuta.
-- En PHP el tipo lo decide el valor que guarda la variable.
-- Ámbito: una variable **local** no existe fuera de su función.
+Cómo se mezcla el código del servidor con la página.
+- El código se queda en el servidor. A tu navegador solo llega la página terminada, en HTML.
+- Unas marcas avisan de dónde hay código: `<?php ?>` en PHP y `<% %>` en ASP y JSP.
+- PHP se lee y ejecuta en cada visita. JSP se traduce antes a un lenguaje que la máquina entiende mejor: a eso se le llama compilar.
+- En PHP no dices qué tipo de dato guardas: lo decide él según lo que metas.
+- Una variable **local** solo existe dentro de su función. Fuera, es como si no existiera.
 ## 2.1
 > Tu navegador no entiende PHP. Por eso el servidor lee el código, hace lo que pone y te manda una página normal. Por ejemplo, el código dice «escribe la fecha de hoy» y tú recibes ya la fecha escrita.
 El navegador no entiende PHP ni Java. El servidor interpreta el código y va generando HTML.
@@ -106,12 +106,12 @@ Una variable es un espacio de memoria con nombre. Lo que más se pregunta es dó
 
 # 3
 > Es la programación básica en el servidor: decidir, repetir, agrupar código y recoger lo que envía la gente. Con esto ya puedes hacer, por ejemplo, una página que reciba un formulario y responda.
-La programación básica aplicada a la web: decidir, repetir, agrupar en funciones y recoger lo que envía el usuario.
-- Decidir: `if/else` para sí o no; `switch` para varios valores.
-- Repetir: `while` por condición, `for` por número de vueltas, `foreach` para recorrer.
-- Las funciones encapsulan código que se reutiliza.
-- `GET` va en la URL; `POST`, en el cuerpo de la petición.
-- Los datos se validan en cliente **y** en servidor.
+La programación básica: decidir, repetir y recoger datos.
+- `if/else` decide entre dos caminos. `switch` elige entre muchos valores, como los días de la semana.
+- `for` repite un número fijo de veces, `while` repite mientras se cumpla algo y `foreach` pasa por cada elemento de una lista.
+- Una función es una tarea con nombre que escribes una vez y usas muchas.
+- Con `GET` los datos se ven en la dirección de la página; con `POST` van dentro del envío y no se ven ahí.
+- Los datos se revisan en el navegador (rápido) **y** en el servidor (seguro), porque la primera revisión se puede saltar.
 ## 3.1
 > Sirve para que el programa elija un camino. «Si la contraseña es correcta, entra; si no, muestra un error». Eso es un `if`. Cuando hay muchas opciones, como los días de la semana, se usa `switch`.
 Las estructuras condicionales deciden qué parte del código se ejecuta según lo que elige el usuario.
@@ -166,12 +166,12 @@ Los comentarios documentan el código para quien lo mantenga después, incluido 
 
 # 4
 > La web no te recuerda por sí sola: cada clic es como si llegaras por primera vez. Este tema explica cómo consigue recordarte, cómo comprueba que eres tú y cómo decide qué puedes hacer.
-Cómo recordar a un usuario entre páginas, comprobar quién es y decidir qué puede hacer, además de probar que todo funciona.
-- HTTP no recuerda nada: el estado se mantiene con **sesiones** y **cookies**.
-- Sesión: datos en el servidor. Cookie: archivo en el navegador.
-- En PHP: `session_start()`, `$_SESSION`, `setcookie()`, `$_COOKIE`.
-- **Autenticar** es saber quién eres; los **roles** dicen qué puedes hacer.
-- Caja blanca prueba la lógica interna; caja negra, la interfaz.
+Cómo te recuerda una web y cómo sabe quién eres.
+- La web olvida todo entre un clic y otro. Para recordarte usa **sesiones** y **cookies**.
+- La sesión guarda tus datos en el servidor. La cookie es una notita guardada en tu navegador.
+- En PHP, `session_start()` empieza la sesión y `$_SESSION` guarda cosas en ella; `setcookie()` crea una cookie y `$_COOKIE` la lee.
+- **Autenticar** es comprobar quién eres, con tu contraseña. El **rol** dice qué puedes hacer: alumno, profesor, administrador.
+- Para probar un programa hay dos formas: **caja blanca**, mirando el código por dentro, y **caja negra**, mirando solo si el resultado es correcto.
 ## 4.1
 > Una sesión es la memoria que la web tiene de ti mientras la visitas. Es como la pulsera de un hotel: la enseñas y ya saben quién eres. Sin ella tendrías que poner la contraseña en cada página.
 Las **sesiones** conservan los datos del usuario mientras navega, sin pedirle que se identifique en cada página.
@@ -217,12 +217,12 @@ Probar es comparar el resultado obtenido con el esperado. Depurar es seguir la e
 
 # 5
 > Trata de cómo ordenar una aplicación por partes. En un restaurante hay sala, cocina y almacén: si cambias la decoración, la cocina sigue igual. En una web se separan la pantalla, las reglas y los datos.
-Separar una aplicación en capas para que un cambio en una no rompa las demás, y generar interfaces que se adaptan a cada petición.
-- Tres capas: **presentación**, **negocio** y **datos**.
-- **MVC**: Modelo (datos), Vista (lo que se ve) y Controlador (coordina).
-- Los controles de servidor ofrecen elementos web ya preparados.
-- AJAX actualiza una parte de la página sin recargarla.
-- `.htaccess` y `robots.txt` configuran accesos y buscadores.
+Cómo ordenar una aplicación en partes para poder cambiarla sin romperla.
+- Se divide en tres capas: **presentación** (lo que ves), **negocio** (las reglas, lo que decide) y **datos** (lo que se guarda).
+- **MVC** es una forma de hacerlo: el Modelo son los datos, la Vista es la pantalla y el Controlador los coordina.
+- Los controles de servidor son piezas de pantalla ya hechas, como un calendario.
+- AJAX cambia un trozo de la página sin recargarla entera.
+- `.htaccess` es un archivo que decide quién entra en una carpeta. `robots.txt` dice a los buscadores qué pueden mirar.
 ## 5.1
 > Es dividir la aplicación en tres partes: lo que ves, lo que decide y lo que guarda. Sirve para poder cambiar una sin romper las otras, y para que varias personas trabajen a la vez.
 Dividir la aplicación en capas hace que cada cambio afecte solo a su parte.
@@ -262,12 +262,12 @@ Un recordatorio de lo visto en el 4.6: probar y depurar acompaña a todo el desa
 
 # 6
 > Una base de datos es como un armario de fichas muy ordenado donde la web guarda usuarios, productos o mensajes. Este tema enseña a abrirlo, buscar, añadir y cambiar fichas sin estropear nada.
-Conectar la aplicación con la base de datos, consultar y modificar datos con SQL y hacerlo de forma segura y consistente.
-- Pasos: conectar, preparar la sentencia, ejecutarla, recorrer los resultados y cerrar.
-- Datos de conexión: **host, usuario, contraseña y base de datos**.
-- `SELECT`, `INSERT`, `UPDATE` y `DELETE`.
-- Cada usuario, solo con los permisos que necesita.
-- Una **transacción** se completa entera o no se hace nada.
+Cómo pide y guarda información una web en una base de datos.
+- Los pasos son siempre los mismos: conectar, preparar la orden, ejecutarla, leer el resultado y cerrar.
+- Para conectar hacen falta cuatro cosas: en qué ordenador está (**host**), **usuario**, **contraseña** y qué **base de datos** quieres.
+- SQL es el idioma para hablar con ella: `SELECT` busca, `INSERT` añade, `UPDATE` cambia y `DELETE` borra.
+- A cada usuario se le dan solo los permisos que necesita. Así, si alguien roba su cuenta, hace menos daño.
+- Una **transacción** es un grupo de pasos que se hacen todos o ninguno, como en una transferencia de dinero.
 ## 6.1
 > Son las herramientas que hacen de puente entre tu programa y el armario de datos. Unas guardan los datos, otras te dan órdenes ya hechas para pedirlos y otras traducen las fichas al lenguaje de tu programa.
 Hay varias tecnologías para que la aplicación llegue a los datos, y la elección influye mucho en el rendimiento.
@@ -322,12 +322,12 @@ Las pruebas se hacen de forma periódica para encontrar errores cuanto antes.
 
 # 7
 > Un servicio web es una ventanilla donde un programa pide algo a otro programa. Cuando una app muestra el tiempo, se lo ha pedido a un servicio de meteorología. Sirve para que programas distintos compartan información.
-Un servicio web permite que aplicaciones distintas, en lenguajes y plataformas distintas, intercambien datos por internet.
-- Independiente de la plataforma y del lenguaje; normalmente sobre HTTP.
-- **SOAP**: mensajes XML, más complejo y más seguro.
-- **REST**: ligero, sin estado, usa GET, POST, PUT y DELETE, y admite JSON.
-- **WSDL** describe el servicio; **UDDI** lo publica y permite encontrarlo.
-- Se prueba sobre todo el tiempo de respuesta y la concurrencia.
+Un servicio web deja que un programa pida información a otro.
+- Da igual en qué lenguaje esté hecho cada programa, porque se comunican con las mismas reglas de la web (HTTP).
+- **SOAP** es una forma de pedir estricta y segura, con mensajes largos. Se usa en bancos.
+- **REST** es más sencilla y rápida, y por eso la más usada. Aprovecha las órdenes de la web: `GET` pide, `POST` crea, `PUT` cambia y `DELETE` borra.
+- **WSDL** es el manual del servicio: qué puedes pedirle. **UDDI** es la guía donde se busca qué servicios existen.
+- Al probarlo importa cuánto tarda en contestar y si aguanta a muchos a la vez.
 ## 7.1
 > Es un programa que no está hecho para personas, sino para que otros programas le pregunten. Da igual en qué lenguaje esté hecho cada uno, porque han acordado una forma común de hablar.
 Un servicio web es un conjunto de protocolos y estándares para que las aplicaciones intercambien datos.
@@ -375,12 +375,12 @@ La interfaz define qué ofrece el servicio y cómo pedirlo. Está bien hecha si 
 
 # 8
 > Junta todo lo anterior: páginas que responden a lo que haces, usando a la vez tu navegador y el servidor. También cuenta los pasos para crear una web desde la idea hasta publicarla.
-Cómo se combinan cliente y servidor para crear páginas interactivas, con qué tecnologías y en qué fases se construye una aplicación web.
-- El cliente provoca eventos; el servidor ejecuta scripts y devuelve la página.
-- Cada tecnología pide su entorno: ASP con Windows e IIS, PHP con casi cualquiera, JSP con Tomcat.
-- XAMPP y WAMP simulan un servidor en tu equipo.
-- **Front-end**: la interfaz. **Back-end**: la lógica en el servidor.
-- Seis fases: identificar, interfaz, base de datos, código, publicación y pruebas.
+Cómo trabajan juntos tu navegador y el servidor, y cómo se crea una web completa.
+- Tú haces algo, por ejemplo pulsar un botón; el servidor ejecuta su código y te devuelve la página cambiada.
+- Cada lenguaje necesita su programa: ASP usa IIS, que es de Windows; PHP funciona en casi cualquier sistema; JSP necesita Tomcat, que ejecuta Java.
+- XAMPP y WAMP convierten tu ordenador en un servidor de prueba, para practicar sin publicar nada.
+- **Front-end** es la parte que ves. **Back-end** es la que trabaja por detrás.
+- Las seis fases: decidir qué hace falta, dibujar las pantallas, preparar los datos, programar, publicar y probar.
 ## 8.1
 > Explica cómo se reparten el trabajo tu navegador y el servidor. Tú pulsas «comprar» (navegador), el servidor comprueba que quedan unidades y te devuelve la página con el pedido hecho.
 La aplicación está en un servidor con una IP. El cliente la abre desde el navegador y ahí empieza el intercambio.
@@ -426,11 +426,12 @@ Crear una aplicación web completa sigue unas fases ordenadas.
 
 # 9
 > Trata de webs que se comportan como una app del móvil y de cómo aprovechar cosas que otros ya han hecho. Sirve para llegar a más gente con menos trabajo.
-Aplicaciones web que se comportan casi como nativas y que aprovechan código, servicios y datos ya existentes.
-- **Híbrida**: hecha con tecnología web, pero capaz de usar cámara, GPS o contactos.
-- Más barata que una nativa por plataforma, con algo menos de rendimiento.
-- Reutilizar bien exige funciones, comentarios y librerías.
-- **UDDI** es el directorio de servicios web; una **API** da acceso a los métodos de otra aplicación.
+Webs que se comportan como apps y cómo aprovechar lo que ya existe.
+- Una app **híbrida** se hace con tecnología web, pero puede usar la cámara o la ubicación del móvil.
+- Se hace una vez y vale para Android y iPhone. Es más barata, aunque algo más lenta que una hecha para cada uno.
+- Para reutilizar código hay que tenerlo ordenado: en funciones y con comentarios que lo expliquen.
+- Una librería es código de otra persona que puedes usar en tu programa.
+- **UDDI** es una guía para encontrar servicios web. Una **API** es la lista de cosas que un programa te deja pedirle.
 ## 9.1
 > Una aplicación híbrida está hecha como una web, pero se instala y puede usar la cámara o la ubicación. La haces una vez y sirve para Android y iPhone, en lugar de hacer dos distintas.
 Una aplicación híbrida une la versatilidad web con la integración en el dispositivo. Con un solo desarrollo llegas a todos.

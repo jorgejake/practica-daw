@@ -1,11 +1,11 @@
 # 1
 > Una interfaz es todo lo que ves y tocas en una web. Este tema enseña a pensarla antes de programarla: qué poner, dónde y con qué colores, para que la gente entienda la página a la primera.
-Planificar una interfaz antes de programarla: qué elementos lleva, cómo se colocan y cómo se comunican con el usuario.
-- El objetivo es **comunicar**: equilibrio y nada que distraiga.
-- Color en RGB o hexadecimal; no más de tres tipografías.
-- Partes de una página: cabecera, navegación, cuerpo y pie.
-- Antes de desarrollar: **mapa de navegación** y **prototipo**.
-- Se maqueta con capas (`div`) y CSS, no con tablas.
+Pensar la pantalla antes de programarla.
+- Una página existe para **comunicar** algo. Lo que no ayuda a eso, distrae.
+- Los colores se escriben con un código: `#FF0000` es rojo. Se recomienda no usar más de tres tipos de letra.
+- Casi todas las páginas tienen cuatro zonas: cabecera (logo), navegación (menú), cuerpo (contenido) y pie (contacto).
+- Primero se dibuja el **mapa de navegación**, que es el plano de las páginas, y un **prototipo**, que es el boceto. Corregir un dibujo es barato.
+- Las cosas se colocan con cajas (`div`) y CSS. Antes se usaban tablas, pero daban muchos problemas.
 ## 1.1
 > Antes de leer, ya te haces una idea de la página por cómo se ve. Aquí se aprende a colocar las cosas con orden para que se vea primero lo importante, como en un buen cartel.
 Lo primero que percibe el usuario es lo visual. Tamaño, posición, color y letra cambian cómo se interpreta la página.
@@ -88,12 +88,13 @@ Una plantilla es un sitio prediseñado que se usa como base.
 
 # 2
 > CSS es lo que viste a la página. HTML pone el contenido y CSS decide los colores, tamaños y posiciones. Sirve para cambiar el aspecto de toda una web tocando un solo archivo.
-CSS separa el aspecto del contenido. Aprende a seleccionar elementos, a enlazar estilos y a saber cuál gana cuando se contradicen.
-- Regla: `selector { propiedad: valor; }`.
-- Etiqueta `p`, clase `.nombre`, identificador `#nombre`.
-- Prioridad: **en línea**, luego interno y por último externo; `!important` gana a todos.
-- **Frameworks** (Bootstrap, Tailwind) dan estilos ya hechos.
-- **Preprocesadores** (SASS) añaden variables, mixins y anidación, y se compilan a CSS.
+CSS decide el aspecto: colores, tamaños y posiciones.
+- Una regla dice a quién y qué: `p { color: blue; }` significa «todos los párrafos, en azul».
+- `p` es una etiqueta. `.nombre` es una clase, que puedes poner a muchos elementos. `#nombre` es un identificador, para uno solo.
+- Si dos reglas se contradicen, gana la escrita en el propio elemento; después, la de la página, y por último, la del archivo aparte.
+- `!important` hace que una regla gane a las demás.
+- Un **framework** (Bootstrap, Tailwind) te da estilos ya hechos para ir más rápido.
+- Un **preprocesador** (SASS) te deja escribir CSS de forma más cómoda y luego lo convierte en CSS normal.
 ## 2.1
 > Para dar estilo tienes que decir a qué se lo das. Eso es el selector: «a todos los párrafos», «a los que tengan esta etiqueta» o «solo a este». Después dices el estilo: `color: blue` lo pone azul.
 El **selector** dice a qué elementos se aplica el estilo.
@@ -141,12 +142,12 @@ Un preprocesador amplía CSS con funciones de programación. Lo que escribes se 
 
 # 3
 > Trata de las fotos, sonidos y vídeos de una web. Enseña a elegir el tipo de archivo, a que pesen poco para que la página cargue rápido y a no usar cosas de otros sin permiso.
-Preparar imágenes, audio, vídeo y animaciones para la web: qué formato elegir, cómo reducir peso y qué puedes usar legalmente.
-- **Mapa de bits**: píxeles, pierde calidad al ampliar. **Vectorial**: fórmulas, no la pierde.
-- GIF anima, JPG va bien para fotos y PNG tiene transparencia variable.
-- Regla de oro: que pese poco y se vea bien.
-- **Copyright**, **copyleft** y **Creative Commons** no son lo mismo.
-- Ofrece audio y vídeo en varios formatos para cubrir todos los navegadores.
+Fotos, sonidos y vídeos: qué archivo elegir y qué puedes usar.
+- Una imagen de **mapa de bits** está hecha de puntitos y se ve borrosa al ampliarla. Una **vectorial** está hecha de líneas calculadas y siempre se ve nítida.
+- JPG para fotos, PNG para fondos transparentes y GIF para imágenes que se mueven.
+- Cuanto menos pesa una imagen, antes se abre la página. Hay que reducirla sin que se note.
+- **Copyright**: necesitas permiso. **Copyleft**: puedes usarla y compartirla. **Creative Commons**: el autor dice qué te deja hacer.
+- Cada navegador entiende unos archivos de vídeo y sonido, así que se ponen varios y cada uno usa el suyo.
 ## 3.1
 > Hay dos clases de imagen. Unas están hechas de puntitos, como una foto: si las amplías mucho, se ven borrosas. Otras están hechas de líneas calculadas, como un logo: las amplías lo que quieras y siguen nítidas.
 Elegir el tipo de imagen es equilibrar calidad y peso.
@@ -217,12 +218,12 @@ La guía de estilo también fija cómo se usan imágenes, logos e iconos para qu
 
 # 4
 > Enseña a que la página reaccione: que algo aparezca, se deslice o cambie al pulsar. Se usa jQuery, un código ya hecho que permite conseguirlo con muy pocas líneas.
-Dar vida a la página con jQuery: detectar lo que hace el usuario y responder con efectos.
-- Para hacer una web bastan un **editor** y un **navegador**.
-- `$()` selecciona elementos; `$(document).ready()` espera a que cargue el HTML.
-- `on()` asocia eventos y `off()` los quita.
-- Efectos: `show/hide`, `fadeIn/fadeOut`, `slideDown/slideUp`, `animate`.
-- Un **callback** se ejecuta cuando el efecto ha terminado.
+Hacer que la página reaccione usando jQuery, que es código ya hecho.
+- Para crear una página bastan un programa donde escribir (**editor**) y uno donde verla (**navegador**).
+- `$()` sirve para elegir algo de la página. `$(document).ready()` espera a que la página esté lista antes de tocar nada.
+- `on()` dice «cuando pase esto, haz esto», y `off()` lo anula.
+- Hay efectos preparados: `show/hide` muestra y esconde, `fadeIn/fadeOut` lo hace poco a poco y `slideDown/slideUp` despliega y recoge.
+- Un **callback** es una tarea que se hace justo cuando termina otra, por ejemplo avisar cuando el menú ya se ha cerrado.
 ## 4.1
 > Un editor es donde escribes la página. Vale hasta el Bloc de notas, si guardas el archivo terminado en `.html`. Los avanzados ponen colores y te ayudan a ver los errores.
 Los editores de HTML van desde el más simple hasta los que te ayudan a no equivocarte.
@@ -261,12 +262,12 @@ Repertorio de efectos y eventos de jQuery. Los parámetros se repiten: duración
 
 # 5
 > Tiene dos partes. La primera: que pueda usar tu web cualquier persona, también quien no ve o no puede usar el ratón. La segunda: que la gente la encuentre al buscar en Google.
-Hacer webs que pueda usar todo el mundo y que además se encuentren en los buscadores.
-- **Accesibilidad**: acceso universal, también para personas con discapacidad.
-- W3C crea los estándares; su iniciativa **WAI** se ocupa de la accesibilidad y las **WCAG** son las pautas.
-- Cuatro principios: **perceptible, operable, comprensible y robusto**.
-- Niveles: **A**, **AA** y **AAA**, de menor a mayor exigencia.
-- **SEO** es posicionamiento orgánico; **SEM**, anuncios de pago.
+Que cualquiera pueda usar tu web y que la gente la encuentre.
+- **Accesibilidad** significa que la pueda usar todo el mundo, también quien no ve o no puede mover el ratón.
+- El W3C pone las normas de la web. Su grupo **WAI** se dedica a la accesibilidad, y su lista de reglas se llama **WCAG**.
+- Las reglas se resumen en cuatro: que se pueda ver u oír (**perceptible**), manejar (**operable**), entender (**comprensible**) y que funcione en cualquier aparato (**robusto**).
+- Hay tres notas: **A** es lo mínimo, **AA** está bien y **AAA** es lo máximo.
+- **SEO** es salir arriba en Google sin pagar. **SEM** es pagar anuncios para salir.
 ## 5.1
 > El W3C es la organización que pone las reglas de cómo deben hacerse las webs. Sirve para que una página funcione igual en cualquier navegador y para cualquier persona. Una parte suya, WAI, se dedica a la accesibilidad.
 El **W3C** es la asociación internacional que desarrolla los estándares de la web.
@@ -337,12 +338,12 @@ La mejor estrategia combina **SEO** (gratis por clic, a largo plazo) y **SEM** (
 
 # 6
 > Usabilidad significa que algo sea fácil de usar. Este tema explica cómo conseguir que la gente encuentre lo que busca en tu web sin pensar demasiado ni enfadarse.
-Que la web sea fácil de usar: conocer al usuario, seguir estándares y cuidar tanto la interfaz como la experiencia.
-- **Usabilidad**: facilidad para lograr un objetivo sin frustrarse.
-- Se prueba con usuarios reales y variados **antes** de publicar.
-- Los estándares dan compatibilidad, accesibilidad, SEO y mantenimiento.
-- **UI** es lo que se ve y se toca; **UX**, lo que se siente al usarlo.
-- Si cuesta encontrar algo, el usuario se va.
+Que tu web sea fácil de usar.
+- **Usabilidad** es que alguien consiga lo que quiere sin pensar demasiado ni enfadarse.
+- Se comprueba viendo a personas distintas usarla **antes** de publicarla.
+- Los estándares son normas comunes: hacen que la página funcione en todos los navegadores y sea más fácil de mantener.
+- **UI** es lo que ves y tocas, como botones y colores. **UX** es cómo te sientes al usarlo.
+- Si cuesta encontrar algo, la gente se va a otra web.
 ## 6.1
 > Una puerta que no sabes si empujar o tirar tiene mala usabilidad. En una web pasa igual: si la gente duda, está mal hecha. La forma de saberlo es ver a personas reales usándola antes de publicarla.
 La usabilidad es la facilidad con la que alguien usa algo para conseguir un objetivo concreto.

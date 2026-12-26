@@ -1,11 +1,11 @@
 # 1
 > Desplegar es poner una web en marcha para que la gente pueda usarla. Este tema explica qué ordenadores y programas hacen falta y cómo se comunican entre sí.
-Qué hay detrás de una web en marcha: la arquitectura, los servidores que la sirven y el modelo de red que lo hace posible.
-- Capas: **presentación**, **negocio** y **acceso a datos**.
-- Cliente-servidor tiene papeles fijos; en P2P todos hacen de ambos.
-- **Servidor web** (Apache): sirve páginas. **Servidor de aplicaciones** (Tomcat): ejecuta aplicaciones.
-- Las carpetas `WEB-INF` y `META-INF` no son accesibles para el cliente.
-- OSI tiene 7 capas; TCP/IP, 4.
+Qué hace falta para que una web esté funcionando en internet.
+- Una web se divide en tres partes: lo que ves (**presentación**), las reglas (**negocio**) y lo que se guarda (**datos**).
+- En cliente-servidor, un ordenador atiende y los demás piden. En P2P todos dan y todos piden.
+- Un **servidor web**, como Apache, entrega páginas. Un **servidor de aplicaciones**, como Tomcat, además ejecuta programas.
+- `WEB-INF` y `META-INF` son carpetas privadas, como la trastienda de una tienda: el visitante no puede abrirlas.
+- OSI y TCP/IP explican por qué pasos viaja la información en una red: OSI la divide en **7** y TCP/IP, en **4**.
 ## 1.1
 > La arquitectura es cómo se organiza una web por dentro: qué ordenador hace qué. Lo más normal es que uno central atienda a todos (cliente-servidor). La otra opción es que todos compartan entre ellos (P2P), como en los programas de descargas.
 La arquitectura web define cómo se conectan los equipos y cómo se reparte el trabajo de una aplicación.
@@ -39,12 +39,12 @@ Una aplicación web es un conjunto de archivos (código, páginas, imágenes, v�
 
 # 2
 > Apache es el programa que entrega las páginas web. Aquí aprendes a ajustarlo: añadirle funciones, tener varias webs en el mismo ordenador, pedir contraseña y hacer que la conexión sea segura.
-Administrar Apache de verdad: módulos, varios sitios en un servidor, control de acceso y conexiones cifradas.
-- Una web estática pide pocos recursos; una dinámica necesita PHP y base de datos.
-- `a2enmod` activa módulos en Linux.
-- Los **hosts virtuales** alojan varios dominios en el mismo servidor.
-- Acceso restringido con autenticación **Basic** o **Digest**.
-- **HTTPS** cifra con SSL/TLS y usa el puerto **443**.
+Cómo ajustar Apache, el programa que entrega las páginas.
+- Una web que siempre es igual pide poco al ordenador. Una que cambia necesita además PHP (ejecuta el código) y una base de datos.
+- Un módulo es una pieza que añade una función a Apache. En Linux se activa con la orden `a2enmod`.
+- Los **hosts virtuales** permiten tener varias webs en un mismo ordenador.
+- Se puede pedir contraseña de dos formas: **Basic**, que la manda casi a la vista, y **Digest**, que la manda disimulada.
+- **HTTPS** cifra la conexión (el candado). Entra por la «puerta» número **443** del ordenador; la web sin cifrar, por la **80**. Se llaman puertos.
 ## 2.1
 > Antes de montar el servidor hay que pensar qué web va a tener. Una sencilla necesita poco; una tienda con miles de productos, mucho más. Es como elegir local según el negocio que vas a abrir.
 Antes de configurar hay que saber qué va a servir la máquina: el contenido decide los recursos.
@@ -79,11 +79,12 @@ Sirve para que solo ciertos usuarios entren en una parte de la web.
 - Después se edita la configuración del sitio y se reinicia Apache.
 ## 2.5
 > Es el candado que ves en el navegador. HTTPS cifra lo que envías, es decir, lo convierte en algo ilegible para quien lo intercepte. Es imprescindible para contraseñas y pagos.
-**HTTPS** es HTTP con la información cifrada entre el cliente y el servidor.
-- Usa **SSL/TLS**, que aporta autenticación y privacidad.
-- Puertos: HTTP **80**, HTTPS **443**.
-- Cifrar consume procesador, así que el libro aconseja decidir qué se protege: accesos, compras, banca.
-- Apache puede emitir certificados propios, pero el navegador puede marcarlos como no fiables.
+HTTPS es la misma forma de pedir páginas que HTTP, pero con la información cifrada: si alguien la intercepta, no puede leerla.
+- El cifrado lo hacen **SSL** y **TLS**, que además comprueban que hablas con la web correcta.
+- Un ordenador tiene «puertas» numeradas, llamadas **puertos**, para que cada programa atienda en la suya. HTTP usa la **80** y HTTPS, la **443**.
+- No tienes que escribir esos números: el navegador ya los sabe.
+- Cifrar da más trabajo al ordenador. Por eso el libro aconseja decidir qué se protege: contraseñas, compras, bancos.
+- Apache puede crear su propio certificado (el «DNI» de la web), pero el navegador avisará de que no se fía.
 ! Hoy lo normal es servir toda la web por HTTPS, no solo una parte.
 ## 2.6
 > Un certificado es como el DNI de una web: demuestra que es quien dice ser. Lo da una entidad de confianza. Si el navegador no lo reconoce, te muestra el aviso de «conexión no segura».
@@ -101,19 +102,20 @@ Una web dinámica necesita que el servidor tenga instalado algo más que Apache.
 
 # 3
 > FTP es una forma de pasar archivos de un ordenador a otro por internet. Su uso típico es subir los archivos de tu web al ordenador donde va a estar publicada.
-FTP sirve para subir y descargar archivos entre un cliente y un servidor. Es sencillo, pero inseguro si no se cifra.
-- Cliente-servidor, orientado a conexión y con **dos puertos**; el 21 es el de control.
-- Usuarios anónimos, del sistema y virtuales.
-- Modo **activo** (en desuso) y **pasivo** (evita problemas con cortafuegos).
-- **FTPS** añade cifrado SSL/TLS, implícito o explícito.
-- Herramienta típica: FileZilla. Uso típico: subir la web al hosting.
+Cómo pasar archivos de un ordenador a otro, por ejemplo para publicar tu web.
+- Usa dos conexiones: por una van las órdenes («dame este archivo») y por otra viaja el archivo. La de las órdenes usa la puerta número **21**.
+- Hay tres tipos de usuario: anónimo (casi no puede hacer nada), del sistema (tiene cuenta en el ordenador) y virtual (cuenta creada solo para esto).
+- La diferencia entre **activo** y **pasivo** es quién abre la conexión del archivo. En pasivo la abre tu ordenador, y así su protección no la bloquea.
+- FTP lo manda todo a la vista. **FTPS** es lo mismo, pero cifrado.
+- FileZilla es el programa más usado para subir y bajar archivos.
 ## 3.1
 > Funciona como un almacén a distancia: te identificas, ves las carpetas y subes o bajas archivos. Su problema es que lo envía todo sin proteger, así que alguien podría leerlo por el camino.
-**FTP** transfiere archivos entre un cliente que los pide y un servidor que los ofrece.
-- Es **orientado a conexión**: primero se conecta y se identifica.
-- Usa **dos puertos TCP**: el **21** controla la conexión y otro mueve los datos.
-- Los datos viajan **sin cifrar**: ese es su gran defecto.
-- El administrador asigna permisos y cuotas (espacio) a cada usuario.
+FTP sirve para pasar archivos entre tu ordenador (cliente) y otro que los guarda (servidor).
+- Primero te conectas y te identificas; después pasas los archivos. A eso se le llama ser **orientado a conexión**.
+- Usa dos **puertos**, que son «puertas» numeradas del ordenador. Por la **21** van las órdenes y por otra viajan los archivos.
+- Va por **TCP**, una forma de enviar datos que comprueba que todo ha llegado.
+- Lo manda todo **sin cifrar**: alguien podría leer tu contraseña por el camino. Es su gran defecto.
+- El administrador decide qué puede hacer cada usuario y cuánto espacio tiene (cuota).
 ## 3.2
 > No todos pueden hacer lo mismo en el almacén. Un visitante sin nombre apenas puede mirar; un empleado tiene su propia carpeta; y hay cuentas creadas solo para entrar ahí.
 Lo que puedes hacer en un servidor FTP depende de tu tipo de usuario.
@@ -158,89 +160,97 @@ El uso más habitual de FTP para un desarrollador es subir su web a un **hosting
 
 # 4
 > Tomcat es un programa que hace funcionar webs hechas en Java. Este tema enseña a colocar una aplicación dentro, vigilarla y protegerla.
-Desplegar y administrar aplicaciones Java en **Tomcat**: estructura, usuarios, sesiones, registros y HTTPS.
-- La aplicación se despliega en la carpeta `webapps`.
-- Lo más correcto es empaquetarla en un archivo **WAR**.
-- `web.xml` describe la aplicación; `server.xml` configura el servidor; `tomcat-users.xml`, los usuarios.
-- Tomcat escucha en el **8080** y, con SSL, en el **8443**.
-- La seguridad se cuida en el cliente, en el servidor y en los datos que viajan.
+Tomcat es un programa que se instala en un ordenador y hace funcionar webs escritas en Java. Sin él, tu web en Java serían solo archivos parados.
+- **Dónde se pone la web:** en una carpeta de Tomcat llamada `webapps`. Lo que dejas ahí, Tomcat lo pone en marcha.
+- **Cómo se lleva:** metida en un solo archivo **WAR**, que es como un ZIP con toda la web dentro.
+- **Tres archivos de ajustes:** `web.xml` son los de tu web, `server.xml` los del propio Tomcat y `tomcat-users.xml` la lista de quién puede entrar a administrarlo.
+- **Qué son 8080 y 8443:** un ordenador tiene muchas «puertas» numeradas, llamadas **puertos**, y cada programa atiende en la suya. Tomcat atiende en la **8080**; si la conexión va cifrada, en la **8443**.
+- **Por qué esos números:** las webs normales usan la 80 y la 443. Tomcat trae otras parecidas para no chocar con otro programa, como Apache, que ya use esas. Se pueden cambiar.
+- **Cómo se usa:** en tu ordenador escribes `http://localhost:8080`. `localhost` significa «este mismo ordenador» y lo que va tras los dos puntos es la puerta.
+- **Seguridad:** hay que proteger tres sitios: el ordenador del visitante, el servidor y los datos mientras viajan entre los dos.
 ## 4.1
 > Explica en qué carpetas va cada cosa dentro de Tomcat y cómo evitar que te ataquen: contraseñas fuertes, tener todo actualizado y apagar lo que no uses.
-El servidor de aplicaciones centraliza programas y datos valiosos, así que hay que conocer su estructura y protegerlo.
-- Ataques en tres niveles: **cliente**, **servidor** y **flujo de información**.
-- Autenticación (quién eres), autorización (qué puedes hacer) y validación de entradas contra la inyección SQL.
-- Buenas prácticas: desactivar lo que no uses, actualizar, contraseñas fuertes, cortafuegos y revisar registros.
-- Despliegue con **WAR** (el más correcto) o editando `web.xml` y `server.xml`.
-- En `WEB-INF`: `lib` para los `.jar`, `classes` para los binarios y `web.xml` para las rutas de los servlets.
+Tomcat es el programa que hace funcionar webs hechas en Java. Aquí ves qué carpetas usa y cómo protegerlo.
+- Te pueden atacar en tres sitios: el ordenador del visitante, el servidor o los datos mientras viajan.
+- **Autenticar** es comprobar quién eres. **Autorizar** es decidir qué puedes hacer.
+- También hay que revisar lo que la gente escribe en los formularios, para que no cuelen órdenes a la base de datos (**inyección SQL**).
+- Para protegerlo: apaga lo que no uses, actualiza, pon contraseñas fuertes, usa un cortafuegos y revisa el diario del servidor (los registros).
+- La web se instala de dos formas: con un archivo **WAR**, que la lleva entera dentro (lo más correcto), o cambiando a mano `web.xml` y `server.xml`.
+- `WEB-INF` es la carpeta privada de tu web. Dentro, `lib` guarda código de otros, `classes` guarda el tuyo ya preparado y `web.xml` dice qué dirección abre cada parte.
 ## 4.2
 > Son los pasos para poner en marcha tu aplicación. Se empaqueta todo en un solo archivo (WAR), como una maleta, y se deja en la carpeta de Tomcat. Así puedes llevarla a otro ordenador sin rehacer nada.
-Pasos para poner una aplicación en marcha en Tomcat y poder llevarla a otros servidores sin cambiar código.
-- Variables de entorno: **`JAVA_HOME`** (Java) y **`CATALINA_HOME`** (Tomcat).
-- Se copia la aplicación en `$CATALINA_HOME/webapps` y se abre desde `localhost`.
-- `web.xml` es el **descriptor** y va dentro de `WEB-INF`.
-- El archivo **WAR** empaqueta todo y facilita la portabilidad.
-- El servidor debe tener activos los servicios de servlets y JSP.
+Los pasos para poner una web hecha en Java a funcionar en Tomcat.
+- Primero le dices al ordenador dónde están los programas, con dos «notas» llamadas variables de entorno: **`JAVA_HOME`** (dónde está Java) y **`CATALINA_HOME`** (dónde está Tomcat).
+- Luego copias tu web en la carpeta `webapps`, que está dentro de la de Tomcat.
+- La abres en el navegador con `http://localhost:8080/` y el nombre de tu web. `localhost` es «este mismo ordenador» y **8080** es la puerta en la que atiende Tomcat.
+- `web.xml` es la hoja de instrucciones de tu web. Se llama **descriptor de despliegue** y va dentro de `WEB-INF`.
+- Un archivo **WAR** lleva toda la web dentro, como un ZIP. Sirve para pasarla a otro ordenador sin cambiar nada.
+- Tomcat tiene que tener activado lo que ejecuta los servlets y las páginas JSP, que son las piezas de Java de tu web.
 ## 4.3
 > Una válvula es un filtro en la entrada, como el portero de un edificio: puede apuntar quién entra o cerrar el paso a ciertas direcciones antes de que lleguen a la aplicación.
-Tomcat usa **válvulas**: clases Java que procesan la petición antes de que llegue a la aplicación.
-- Existen desde Tomcat 4 y son **exclusivas** de Tomcat.
-- **Access Log Valve**: crea los registros de acceso.
-- **Remote Address Filter**: permite o deniega según la **IP** del cliente.
-- **Request Dumper**: herramienta de depuración que detalla las peticiones.
-- **Single Sign On**: una sola identificación para toda la red.
+Las válvulas de Tomcat son filtros por los que pasa cada visita antes de llegar a tu web.
+- Existen desde la versión 4 y solo las tiene Tomcat, no otros servidores.
+- **Access Log Valve** apunta quién ha entrado y a qué hora.
+- **Remote Address Filter** deja pasar o bloquea según la IP, que es el número del ordenador que visita.
+- **Request Dumper** apunta con todo detalle lo que pide cada visita. Sirve para buscar errores.
+- **Single Sign On** permite poner la contraseña una sola vez y entrar en todas las aplicaciones.
 ## 4.4
 > Una sesión es lo que la web recuerda de ti mientras la usas, como tu carrito. Aquí se guarda en el disco para que no se pierda si el servidor se reinicia.
-Una sesión **persistente** se guarda en disco, así no se pierde si cae la conexión o se reinicia el servidor.
-- Tomcat ya lo hace por defecto al detenerse.
-- Guardar en disco las sesiones inactivas **libera memoria**.
-- Se puede configurar para todas las aplicaciones o para una concreta.
-- El archivo es `context.xml`: el de `/conf` es global y el de la aplicación, local.
+Una sesión es lo que la web recuerda de ti mientras la usas. Si es persistente, se guarda en el disco y no se pierde.
+- La memoria del ordenador se borra al apagarlo; el disco, no. Por eso, si Tomcat se reinicia, tu carrito sigue ahí.
+- Tomcat ya guarda las sesiones cuando se apaga de forma normal.
+- Pasar al disco las sesiones de quien lleva un rato sin hacer nada **deja memoria libre** para los demás.
+- Se ajusta en un archivo llamado `context.xml`. El de la carpeta `/conf` vale para todas las webs; el de una web, solo para ella.
 ## 4.5
 > Un registro (log) es el diario del servidor: apunta qué ha pasado y a qué hora. Sirve para averiguar por qué falló algo, como la caja negra de un avión.
-Los registros (logs) cuentan qué ha pasado en el servidor: son lo primero que se mira ante un fallo.
-- Se configuran en `000-default.conf` de Apache, en Linux.
-- **`ErrorLog`**: ruta del fichero `error.log`.
-- **`LogLevel`**: nivel de prioridad de lo que se registra.
-- Hace falta un usuario administrador.
+Los registros (logs) son el diario del servidor: apuntan qué ha pasado y cuándo.
+- Son lo primero que se mira cuando algo falla.
+- En este apartado se ajustan los de **Apache**, el programa que entrega páginas, en un archivo llamado `000-default.conf`.
+- **`ErrorLog`** dice en qué archivo se apuntan los errores, normalmente `error.log`.
+- **`LogLevel`** dice cuánto se apunta: solo lo grave o también los avisos pequeños.
+- Para cambiarlo hay que entrar como administrador.
 ## 4.6
 > Es una página de control de Tomcat. Entras con tu contraseña, ves todas las aplicaciones instaladas y puedes encenderlas o apagarlas con un clic.
-**Tomcat Web Manager** es la página desde la que se administran las aplicaciones desplegadas.
-- Se entra en `http://IP-del-servidor:8080/manager/html` con usuario y contraseña.
-- El **Gestor de Aplicaciones** las lista con su estado.
-- Antes de abrir una aplicación, comprueba que está arrancada; si no, dará error.
+Es la página de control de Tomcat: desde ella ves y manejas las webs que tiene instaladas.
+- Se abre en el navegador con `http://IP-del-servidor:8080/manager/html`.
+- Esa dirección tiene tres partes: qué ordenador (la **IP**, su número en la red), qué puerta (**8080**, la de Tomcat) y qué página (`/manager/html`).
+- Pide usuario y contraseña, porque desde ahí se puede encender, apagar o quitar cualquier web.
+- El **Gestor de Aplicaciones** es la lista de webs y dice si cada una está en marcha.
+- Si una web está parada y la abres, dará error: enciéndela primero.
 ## 4.7
 > Ant es un programa que hace por ti tareas repetitivas. Le escribes una vez los pasos para publicar tu aplicación y luego los repite solo. Sirve para ahorrar tiempo y no equivocarte.
-**Ant** automatiza el despliegue: defines las tareas en un fichero y las ejecutas desde Eclipse.
-- Las tareas se escriben en **`build.xml`**, en la raíz del proyecto.
-- El usuario necesita el rol **`manager-script`**, que se asigna en `tomcat-users.xml`; después se reinicia.
-- El comando `list` muestra las aplicaciones desplegadas.
-- En Eclipse se añaden librerías de Tomcat como `catalina-ant.jar` y se crea el WAR desde la vista Ant.
+Ant es un programa que repite por ti los pasos para preparar y publicar tu web.
+- Los pasos se escriben una vez en un archivo llamado **`build.xml`**, en la carpeta principal del proyecto.
+- Para que pueda dar órdenes a Tomcat necesita un usuario con el permiso (rol) **`manager-script`**. Se le da en `tomcat-users.xml`, la lista de usuarios, y después se reinicia Tomcat.
+- La orden `list` enseña qué webs hay instaladas.
+- Se puede usar desde **Eclipse**, un programa para programar. Hay que añadirle unas piezas de Tomcat, como `catalina-ant.jar`.
+- Desde ahí también se crea el archivo **WAR**, el paquete con toda la web dentro.
 ! El libro llama a Ant «servidor», pero es una herramienta de automatización.
 ## 4.8
 > Es poner el candado (HTTPS) a las aplicaciones de Tomcat. Primero creas un certificado, luego le dices a Tomcat que lo use y, por último, obligas a que todo el mundo entre por la puerta segura.
-Para que Tomcat acepte conexiones seguras hay que darle un certificado y abrir un conector SSL.
-- 1: crear el **almacén de claves** con `keytool` y un certificado autofirmado.
-- 2: configurar el **conector SSL** en `server.xml` y reiniciar.
-- 3: comprobar que escucha en **8080** y **8443**.
-- La aplicación se configura para aceptar solo HTTPS y se vuelve a desplegar en WAR.
-- Si entras por HTTP, el servidor te **redirige** a HTTPS.
+Los pasos para que la conexión con Tomcat vaya cifrada (el candado del navegador).
+- **1.** Creas un certificado, que es como el DNI de tu web, con un programa llamado `keytool`. Se guarda en un archivo protegido: el **almacén de claves**.
+- Es **autofirmado**: lo has hecho tú y no una entidad oficial. Sirve para practicar, pero el navegador avisará.
+- **2.** Le dices a Tomcat que lo use, en su archivo de ajustes `server.xml`, y lo reinicias.
+- **3.** Compruebas que atiende en dos puertas: **8080** es la normal y **8443**, la cifrada. Son las versiones de Tomcat de la 80 y la 443 de cualquier web.
+- **4.** Dices en los ajustes de tu web que solo acepte la cifrada y vuelves a instalarla. Quien entre por la normal será enviado a la segura.
 
 # 5
 > En una red hacen falta dos agendas. Una dice qué número tiene cada web (DNS), como los contactos del móvil. La otra guarda quién trabaja ahí y qué puede usar (LDAP), como la lista de empleados de una empresa.
-Dos servicios de red que toda aplicación acaba usando: **DNS**, que traduce nombres a direcciones IP, y **LDAP**, que guarda usuarios y recursos en un directorio.
-- El DNS usa el puerto **53**.
-- `nslookup` y `dig` consultan servidores DNS.
-- Registros: **A** (nombre a IP), **CNAME** (alias), **NS** (servidor de nombres), **SOA** (zona), **PTR** (IP a nombre).
-- LDAP organiza los datos en árbol (**DIT**).
-- Un directorio centraliza los usuarios de la red.
+Las dos agendas de una red: la de nombres (DNS) y la de personas y equipos (LDAP).
+- El DNS cambia un nombre, como google.es, por el número del ordenador (su IP). Atiende en la puerta número **53**.
+- `nslookup` y `dig` son órdenes para preguntarle: escribes un nombre y te dice el número.
+- Cada apunte de esa agenda tiene un tipo: **A** da el número de un nombre, **CNAME** es un segundo nombre, **NS** dice quién responde por el dominio, **SOA** quién manda en él y **PTR** va al revés, del número al nombre.
+- LDAP guarda la lista de usuarios en forma de árbol: país, empresa, departamento, persona. Ese árbol se llama **DIT**.
+- Sirve para tener una sola cuenta que valga en todos los ordenadores de la empresa.
 ## 5.1
 > Cada ordenador en internet tiene un número, llamado IP, difícil de recordar. El DNS es la agenda que cambia nombres por números: escribes `google.es` y él encuentra el número. Sin él tendrías que memorizarlos.
-El **DNS** traduce nombres fáciles de recordar en direcciones IP. Si cambia la IP, el nombre sigue igual.
-- Es un servicio cliente-servidor que usan otras aplicaciones de forma transparente.
-- El nombre se lee de **derecha a izquierda**: en `www.google.es`, `es` es el primer nivel.
-- Nombres: letras, números y guiones; no pueden empezar ni acabar en guion y tienen menos de 63 caracteres.
-- `nslookup nombre` da la IP y `nslookup IP` da el nombre; `dig` hace lo mismo en Linux.
-- El servidor escucha en el puerto **53**, TCP y UDP.
+El DNS cambia nombres fáciles de recordar por el número (IP) del ordenador. Si el número cambia, el nombre sigue siendo el mismo.
+- Trabaja solo: cada vez que escribes una dirección, el navegador le pregunta sin que te enteres.
+- El nombre se lee de **derecha a izquierda**. En `www.google.es`, `es` es lo más general (primer nivel), `google` es el dominio y `www`, el ordenador o servicio.
+- Un nombre lleva letras, números y guiones. No puede empezar ni acabar en guion, y cada parte tiene menos de 63 caracteres.
+- `nslookup` es una orden para preguntarle: con un nombre te da el número, y con un número, el nombre. `dig` hace lo mismo en Linux.
+- El servidor atiende en el puerto **53**, que es su «puerta» numerada. Acepta las dos formas de enviar datos: TCP (comprueba que llega) y UDP (más rápida).
 ## 5.2
 > Aquí montas tu propia agenda de nombres para una red, por ejemplo la de una oficina. Vas apuntando «este nombre corresponde a este ordenador», y cada tipo de apunte tiene unas letras (A, CNAME, NS...).
 Práctica de configuración de un servidor DNS en Windows Server para una red local.
@@ -276,12 +286,12 @@ Con los usuarios en LDAP, una sola base de cuentas sirve para toda la red.
 
 # 6
 > Trata de dos cosas que te salvan cuando un proyecto crece: dejar explicado qué hace el código y guardar cada versión, para poder volver atrás si algo se rompe.
-Documentar el código y controlar sus versiones: lo que hace posible trabajar en equipo y mantener un proyecto.
-- La documentación se genera desde los comentarios: **JavaDoc** (Java) y **phpDocumentor** (PHP).
-- Los comentarios de documentación empiezan por `/**` y usan etiquetas con `@`.
-- El control de versiones guarda la historia y permite volver atrás.
-- **Centralizado** (CVS, SVN) o **distribuido** (Git, Mercurial).
-- En Git: modificar, preparar (`git add`) y confirmar (`git commit`).
+Explicar tu código y guardar cada versión para no perder nada.
+- JavaDoc (para Java) y phpDocumentor (para PHP) leen las notas del código y crean el manual solos.
+- Esas notas empiezan por `/**` y llevan palabras con arroba: `@author` dice quién lo hizo y `@param`, qué dato recibe.
+- Un control de versiones es el historial de tu proyecto: puedes ver qué cambió y volver atrás.
+- **Centralizado** (CVS, SVN): el historial está en un solo ordenador. **Distribuido** (Git, Mercurial): cada persona tiene una copia completa.
+- En Git hay tres pasos: cambias algo, eliges qué quieres guardar (`git add`) y lo guardas con una nota (`git commit`).
 ## 6.1
 > Documentar es escribir las instrucciones de tu código: qué hace, cómo se usa y por qué lo hiciste así. Sirve para que otra persona, o tú dentro de un año, lo entienda sin adivinar.
 Documentar es explicar qué hace el código, cómo se usa y por qué se hizo así.

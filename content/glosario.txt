@@ -36,7 +36,11 @@ TCP, TCP/IP | Transmission Control Protocol: protocolo de control de transmisió
 UDP | User Datagram Protocol: protocolo de datagramas de usuario | Forma de enviar datos muy rápida, pero que no comprueba si han llegado.
 OSI | Open Systems Interconnection: interconexión de sistemas abiertos | Esquema que divide la comunicación por red en 7 pasos o capas.
 Ethernet | | La conexión de red por cable.
-puerto, puertos | | Número de «puerta» de un ordenador. Cada servicio usa la suya: las webs, la 80 o la 443.
+puerto, puertos | | «Puerta» numerada de un ordenador. Cada programa atiende en la suya, para no mezclarse con los demás.
+8080, 8443 | | Las puertas (puertos) en las que atiende Tomcat: 8080 la normal y 8443 la cifrada. Son como la 80 y la 443, pero sin chocar con otro programa que ya las use.
+80, 443 | | Las puertas (puertos) de las webs: 80 la normal y 443 la cifrada, la del candado.
+ZIP | | Un archivo que lleva muchos dentro, comprimidos para que ocupen menos.
+localhost | | Significa «este mismo ordenador». Se usa para probar tu web sin publicarla.
 cortafuegos | | Programa que bloquea conexiones no permitidas.
 SSL, TLS, SSL/TLS | Secure Sockets Layer / Transport Layer Security | Los sistemas que cifran la conexión. TLS es el moderno; SSL, el antiguo.
 certificado digital, certificado, certificados | | Documento que demuestra que una web es quien dice ser, como un DNI.

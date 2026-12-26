@@ -1,11 +1,11 @@
 # 1
 > Cuando abres una web hay dos ordenadores hablando: el tuyo, que la muestra, y otro lejano, que la guarda. Este tema explica qué hace cada uno. Sirve para saber dónde va a funcionar el código que escribas: en tu navegador o en el otro ordenador.
-Qué se ejecuta en el navegador y qué en el servidor, y por qué JavaScript es el lenguaje del lado cliente. Es el tema que sitúa todo lo demás: quién pide, quién responde y dónde vive tu código.
-- El **cliente** (navegador) pide; el **servidor** procesa y responde.
-- HTML da la estructura, CSS la presentación y JavaScript el comportamiento.
-- El navegador se compone de piezas: interfaz, motores, intérprete de JavaScript, comunicaciones y persistencia.
-- JavaScript se inserta con `<script>`, mejor desde un fichero `.js` externo.
-- JavaScript de cliente no puede escribir ficheros en el servidor.
+Una web se reparte entre tu navegador, que la muestra, y otro ordenador, que la guarda.
+- El navegador se llama **cliente** porque pide. El otro ordenador se llama **servidor** porque sirve lo que le piden.
+- Una página tiene tres capas: **HTML** pone el contenido, **CSS** lo decora y **JavaScript** hace que se mueva y responda.
+- El navegador está hecho de varias piezas: una descarga la página, otra la dibuja y otra ejecuta el JavaScript.
+- El código se mete en la página con la etiqueta `<script>`. Lo mejor es tenerlo en un archivo aparte (`.js`), para usarlo en varias páginas.
+- JavaScript funciona en tu ordenador, no en el servidor. Por eso no puede guardar archivos allí.
 ## 1.1
 > Piensa en un restaurante: tú pides (cliente) y la cocina prepara y te lo trae (servidor). En la web, tu navegador pide una página y el servidor, un ordenador siempre encendido, se la envía. Sirve para entender por qué una web necesita a los dos.
 Una web se reparte entre dos máquinas: el servidor guarda y sirve los recursos, y el cliente los pide y los muestra desde el navegador.
@@ -59,12 +59,13 @@ Para programar en cliente basta un editor y un navegador; ni siquiera hace falta
 
 # 2
 > Es la gramática de JavaScript: cómo guardar datos, hacer cuentas, tomar decisiones y repetir cosas. Sin esto no se puede escribir ningún programa, igual que no se puede escribir una frase sin palabras ni reglas.
-Las piezas básicas del lenguaje: datos, variables, operadores, sentencias y estructuras de control. Si dominas este tema puedes leer cualquier código JavaScript sencillo.
-- JavaScript no obliga a declarar el tipo: una variable puede cambiar de tipo.
-- Diferencia clave: `==` compara valor; `===` compara valor **y tipo**.
-- Decidir: `if`, `else`, `switch`. Repetir: `for`, `while`, `do...while`.
-- `do...while` se ejecuta al menos una vez.
-- `parseInt()` se queda con la parte entera; `parseFloat()` conserva los decimales.
+Las reglas básicas para escribir JavaScript.
+- Una variable es una caja con nombre. En JavaScript la misma caja puede guardar un número y después un texto.
+- Para comparar hay dos signos: `==` mira solo si el valor es igual (`5 == "5"` es verdadero). `===` mira también si es el mismo tipo de dato (`5 === "5"` es falso).
+- Para decidir se usa `if` («si pasa esto, haz esto; si no, lo otro»). Para elegir entre muchas opciones, `switch`.
+- Para repetir se usa `for` si sabes cuántas veces, y `while` si depende de algo.
+- `do...while` hace la tarea y pregunta después, así que siempre se ejecuta al menos una vez.
+- `parseInt()` saca de un texto el número sin decimales; `parseFloat()`, con ellos.
 ## 2.1
 > Antes de empezar un proyecto se elige en qué lenguaje se va a programar. Aquí es JavaScript, porque es el que entienden todos los navegadores. También cuenta de dónde viene su nombre, que suele caer en los test.
 Elegir el lenguaje marca la tecnología del proyecto. Aquí es JavaScript, con una sintaxis emparentada con la del lenguaje C.
@@ -134,12 +135,13 @@ Cualquier editor sirve, pero los específicos ahorran errores y tiempo.
 
 # 3
 > Un objeto es algo que reúne información y acciones. Un coche tiene color (información) y arranca (acción). JavaScript ya trae objetos hechos para manejar textos, fechas o la ventana del navegador, y así no los tienes que programar tú.
-JavaScript trae objetos ya hechos para trabajar con textos, números, fechas y con el propio navegador. Aprende qué hace cada uno y cómo se usan ventanas, marcos, clases y cookies.
-- Objetos del lenguaje: `String`, `Math`, `Number`, `Date`.
-- Objetos del navegador: `window` (el principal), `document`, `navigator`, `screen`, `location`, `history`.
-- Con el punto accedes a propiedades (`texto.length`) y métodos (`texto.charAt(0)`).
-- `class`, `constructor`, `extends` y `super` crean clases y herencia.
-- Las cookies guardan pequeños datos en el equipo del usuario.
+JavaScript trae objetos ya hechos, que son herramientas listas para usar.
+- Para datos: `String` maneja textos, `Math` hace cuentas, `Number` trata números y `Date`, fechas.
+- Para el navegador: `window` es la ventana, `document` es la página y `screen` es la pantalla. `window` contiene a los demás.
+- El punto sirve para pedirle algo a un objeto: `texto.length` dice cuántas letras tiene un texto.
+- Una clase (`class`) es un molde para crear objetos parecidos. `constructor` es lo que se ejecuta al crear cada uno.
+- `extends` hace un molde a partir de otro, y `super` llama al molde original.
+- Una cookie es una notita que la web guarda en tu navegador para reconocerte después.
 ## 3.1
 > Son herramientas que ya vienen dentro de JavaScript, como una caja de herramientas de serie. Una sabe de fechas (`Date`), otra de matemáticas (`Math`) y otra de textos (`String`). Sirven, por ejemplo, para saber qué día es o redondear un número.
 Un objeto agrupa propiedades (datos) y métodos (acciones). Los nativos vienen con el lenguaje, sin depender del navegador.
@@ -206,12 +208,12 @@ HTTP no recuerda nada entre peticiones. Las cookies son pequeños textos guardad
 
 # 4
 > Tres formas de no repetir trabajo: listas para guardar muchos datos juntos (arrays), trozos de código que se reutilizan (funciones) y moldes propios para representar cosas reales (objetos).
-Guardar muchos datos en un array, reutilizar código con funciones y modelar cosas reales con objetos propios. Es la base para escribir programas ordenados.
-- Los índices del array empiezan en **0**: el quinto elemento es `notas[4]`.
-- `push()` y `pop()` trabajan al final; `unshift()` y `shift()`, al principio.
-- Una función recibe parámetros y devuelve un resultado con `return`.
-- Los tipos primitivos se copian; los objetos y arrays comparten referencia.
-- `this` es el objeto actual y `new` crea una instancia.
+Cómo guardar muchos datos juntos y no repetir código.
+- Un array es una lista con casillas numeradas. Se empieza a contar en **0**, así que la quinta casilla es `notas[4]`.
+- `push()` añade al final de la lista y `pop()` quita el último. `unshift()` añade al principio y `shift()` quita el primero.
+- Una función es una tarea con nombre: recibe datos (parámetros) y devuelve un resultado con `return`.
+- Si pasas un número a una función, esta recibe una copia: el tuyo no cambia. Si pasas una lista o un objeto, puede cambiarte el original.
+- `new` crea un objeto a partir de un molde, y `this` significa «este objeto en el que estoy».
 ## 4.1
 > Un array es una lista. En vez de crear una caja para cada nota, tienes una sola con casillas numeradas. Ojo: la primera casilla es la 0. El apartado incluye además pequeñas utilidades que JavaScript ya trae, como convertir un texto en número.
 El tema arranca con los **arrays** (varios valores bajo un mismo nombre) y sigue con las funciones que el lenguaje ya trae hechas.
@@ -239,12 +241,12 @@ Cuando los objetos de JavaScript no bastan, defines los tuyos con sus propiedade
 
 # 5
 > Explica cómo se entera la página de que has hecho algo (un clic, una tecla) y cómo recoge lo que escribes. Es lo que hay detrás de cualquier botón, registro o buscador.
-Cómo reacciona la página a lo que hace el usuario y cómo se recogen y comprueban los datos de un formulario antes de enviarlos.
-- Un **evento** es lo que ocurre (`click`); el **manejador** es lo que lo atiende (`onclick`).
-- Hay eventos de ratón, teclado, HTML y DOM.
-- El registro recomendado es `addEventListener()`.
-- Validar en cliente es rápido; validar en servidor es lo seguro. Se hacen las dos.
-- Las expresiones regulares comprueban si un texto cumple un patrón.
+Cómo se entera la página de lo que haces y cómo revisa lo que escribes.
+- Un **evento** es algo que ocurre, como un clic (`click`). El **manejador** es el código que responde a ese clic (`onclick`).
+- Hay eventos de ratón, de teclado y de la propia página, como «ya he terminado de cargar».
+- `addEventListener()` es la forma recomendada de decir «cuando pase esto, haz esto». Permite poner varias respuestas al mismo clic.
+- Los datos se revisan dos veces: en el navegador para avisarte rápido, y en el servidor porque lo primero se puede saltar.
+- Una expresión regular es un patrón para comprobar la forma de un texto, por ejemplo que un teléfono tenga 9 números.
 ## 5.1
 > Un evento es algo que pasa en la página: un clic, pulsar una tecla, que termine de cargar. Tu código puede estar atento y reaccionar, como un timbre: alguien llama y tú abres la puerta.
 El usuario actúa, se produce un evento y se ejecuta la función que le hayas asociado.
@@ -293,12 +295,12 @@ Una expresión regular describe un **patrón** de texto. Sirve para comprobar co
 
 # 6
 > El navegador convierte la página en una especie de árbol genealógico: cada elemento tiene padre e hijos. A eso se le llama DOM. Sirve para que tu código encuentre una parte de la página y la cambie sin recargarla.
-El DOM convierte la página en un árbol de nodos que JavaScript puede leer y modificar. Es la herramienta para que la página cambie sin recargarse.
-- Cada etiqueta, atributo, texto y comentario es un **nodo**; la raíz es `document`.
-- Acceso directo: `getElementById()`, `getElementsByName()`, `getElementsByTagName()`.
-- Crear, añadir y borrar: `createElement()`, `appendChild()`, `removeChild()`.
-- El árbol tiene que estar cargado antes de usarlo.
-- Cuatro modelos de eventos: en línea, tradicional, W3C y Microsoft.
+El navegador guarda la página como un árbol de piezas que tu código puede cambiar.
+- A ese árbol se le llama **DOM**. Cada pieza (una etiqueta, un texto, un comentario) es un **nodo**, y la primera de todas es `document`.
+- Para encontrar una pieza por su nombre único se usa `getElementById()`. Las otras formas, por nombre o por etiqueta, devuelven varias.
+- `createElement()` crea una pieza, `appendChild()` la coloca en la página y `removeChild()` la quita.
+- La página tiene que haber cargado antes; si no, tu código busca algo que todavía no existe.
+- Hay cuatro formas de conectar un clic con su código: en la etiqueta, la tradicional, la del W3C (la recomendada) y la antigua de Microsoft.
 ## 6.1
 > Es el mapa de la página en forma de árbol: la página contiene un cuerpo, el cuerpo contiene párrafos y cada párrafo, su texto. Gracias a ese mapa, JavaScript sabe dónde está cada cosa y puede cambiarla.
 El **DOM** (Document Object Model) representa la página como un árbol de objetos relacionados.
@@ -338,12 +340,13 @@ Cuatro maneras de registrar eventos. Fíjate en cómo se añade y se quita cada 
 
 # 7
 > AJAX es la técnica que permite a una web pedir información nueva sin recargarse. Cuando escribes en un buscador y salen sugerencias al momento, es eso. Sirve para que las webs vayan fluidas, casi como una app.
-AJAX pide datos al servidor en segundo plano y actualiza solo una parte de la página, sin recargarla y sin bloquear al usuario.
-- La pieza central es el objeto `XMLHttpRequest`.
-- Proceso: crear el objeto, `open()`, `send()` y tratar la respuesta.
-- `readyState` va de 0 a 4 (4 es completado) y `status` 200 significa correcto.
-- Formatos: texto, HTML, XML y sobre todo **JSON**.
-- jQuery simplifica todo con `$.ajax()`, `.load()`, `$.get()` y `$.post()`.
+AJAX pide datos nuevos y cambia un trozo de la página sin recargarla entera.
+- `XMLHttpRequest` es el mensajero: va al servidor a por los datos mientras tú sigues usando la página.
+- Se usa en orden: lo creas, le dices adónde ir (`open()`), lo envías (`send()`) y lees lo que trae.
+- `readyState` es un número del 0 al 4 que dice por dónde va el pedido. El 4 significa «ya ha llegado todo».
+- `status` dice si salió bien. **200** es «correcto»; el famoso 404 es «no encontrado».
+- Los datos suelen venir en **JSON**, una forma sencilla de escribirlos, como `{"nombre": "Ana"}`.
+- jQuery es código ya hecho que permite todo esto en una línea, por ejemplo con `$.get()`.
 ## 7.1
 > No es un programa ni un lenguaje: es una forma de combinar cosas que ya existían para actualizar solo un trozo de la página. Por ejemplo, llegan correos nuevos a tu bandeja sin que recargues.
 **AJAX** (JavaScript asíncrono y XML) no es un lenguaje, sino varias tecnologías trabajando juntas.
