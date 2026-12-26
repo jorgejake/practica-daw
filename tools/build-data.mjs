@@ -39,7 +39,17 @@ const errors = [];
 const fail = (m) => errors.push(m);
 const fixes = opt('content/ajustes-temas.json', {});
 
-/** Resúmenes de content/resumen-*.md: «# 1» o «## 1.1», una línea de esencia, «- » claves y «! » avisos. */
+/** Siglas y palabras técnicas de content/glosario.txt, con la expresión que las encuentra en un resumen. */
+const GLOSARIO = readFileSync(join(ROOT, 'content/glosario.txt'), 'utf8').split(/\r?\n/).filter((l) => l.trim() && l[0] !== '#').map((l) => {
+  const [names, long, text] = l.split('|').map((x) => x.trim());
+  if (!names || !text) fail(`content/glosario.txt: línea incompleta «${l.slice(0, 40)}»`);
+  const all = names.split(', ');
+  const alt = all.sort((a, b) => b.length - a.length).map((n) => { const e = n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); return /^\p{Ll}/u.test(n) && n !== 'jQuery' ? `[${n[0]}${n[0].toUpperCase()}]${e.slice(1)}` : e; });
+  return { n: names, long, text, re: new RegExp(`(?<![\\p{L}\\p{N}.])(?:${alt.join('|')})(?![\\p{L}\\p{N}#]|\\.\\p{L})`, 'u') };
+});
+const SIN_GLOSA = new Set(['NET', 'IVA', 'DNI']);
+
+/** Resúmenes de content/resumen-*.md: «# 1» o «## 1.1», «> » explicación fácil, una línea de esencia, «- » claves y «! » avisos. */
 function readSummaries(subj, book) {
   const file = `content/resumen-${subj.id}.md`;
   const all = new Map();
@@ -49,8 +59,9 @@ function readSummaries(subj, book) {
     const head = line.match(/^##? (\S+)$/);
     if (head) {
       if (all.has(head[1])) fail(`${file}: ${head[1]} repetido`);
-      all.set(head[1], cur = { e: '', k: [], o: [] });
+      all.set(head[1], cur = { f: '', e: '', k: [], o: [] });
     } else if (!cur) fail(`${file}: texto antes del primer título`);
+    else if (line.startsWith('> ')) cur.f = line.slice(2);
     else if (line.startsWith('- ')) cur.k.push(line.slice(2));
     else if (line.startsWith('! ')) cur.o.push(line.slice(2));
     else if (cur.e) fail(`${file}: dos párrafos de esencia cerca de «${line.slice(0, 40)}»`);
@@ -58,8 +69,13 @@ function readSummaries(subj, book) {
     if ((line.match(/`/g) || []).length % 2 || (line.replace(/`[^`]*`/g, '').match(/\*\*/g) || []).length % 2) fail(`${file}: marca sin cerrar en «${line.slice(0, 50)}»`);
   }
   const ids = new Set(book.topics.flatMap((t) => [t.id, ...t.apdos.map((a) => a.id)]));
-  for (const id of ids) { const r = all.get(id); if (!r || !r.e || r.k.length < 3) fail(`${file}: falta el resumen de ${id}`); }
+  for (const id of ids) { const r = all.get(id); if (!r || !r.f || !r.e || r.k.length < 3) fail(`${file}: falta el resumen de ${id}`); }
   for (const id of all.keys()) if (!ids.has(id)) fail(`${file}: ${id} no existe en el libro`);
+  for (const [id, r] of all) {
+    const text = [r.f, r.e, ...r.k, ...r.o].join(' \n ').replace(/`[^`]*`/g, ' ');
+    r.g = GLOSARIO.map((g, i) => [i, text.search(g.re)]).filter(([, at]) => at >= 0).sort((a, b) => a[1] - b[1]).map(([i]) => i);
+    for (const [s] of text.matchAll(/(?<![\p{L}\p{N}])[A-Z][A-Z0-9]+(?![\p{L}\p{N}])/gu)) if (!GLOSARIO.some((g) => g.re.test(s)) && !SIN_GLOSA.has(s)) fail(`${file}: ${id} usa «${s}» y no está en content/glosario.txt`);
+  }
   return all;
 }
 
@@ -131,6 +147,7 @@ for (const subj of SUBJECTS) {
     id: subj.id, name: subj.name, short: subj.short, module: subj.module, unit: 'Tema', nOpts: 4,
     sim: { n: 30, min: 45, pts: 1 / 3, label: '30 preguntas de todos los temas, 45 minutos', sub: 'Mezcla de Daypo y de Claude' },
     topics: book.topics.map((t) => ({ id: t.id, title: t.title, page: t.page, res: res.get(t.id), apdos: t.apdos.map((a) => ({ ...a, res: res.get(a.id) })) })),
+    gloss: GLOSARIO.map(({ n, long, text }) => [n, long, text]),
     questions,
     exams,
   };

@@ -1,0 +1,161 @@
+# Siglas y palabras técnicas. Formato: nombre, otras formas | qué significan las letras (o nada) | explicación
+# Las formas en minúscula valen también al principio de frase. El generador falla si un resumen usa una sigla que no está aquí.
+HTML, HTML5, XHTML | HyperText Markup Language: lenguaje de marcas de hipertexto | Lo que se usa para escribir una página: dice qué es un título, un párrafo o una foto. HTML5 es la versión actual; XHTML, una variante más estricta.
+CSS, CSS3 | Cascading Style Sheets: hojas de estilo en cascada | Lo que da aspecto a la página: colores, tamaños y posiciones.
+JavaScript | | Lenguaje de programación que funciona en el navegador y hace que la página reaccione.
+JScript | | La versión de JavaScript que hizo Microsoft.
+LiveScript | | Uno de los nombres que tuvo JavaScript antes de llamarse así.
+Java | | Lenguaje de programación muy usado en servidores. No tiene que ver con JavaScript, aunque se parezca el nombre.
+PHP | PHP: Hypertext Preprocessor | Lenguaje que funciona en el servidor y prepara páginas. Es de los más usados en la web.
+Python | | Lenguaje de programación fácil de leer que también sirve para hacer webs.
+Perl | | Lenguaje antiguo, muy usado en las primeras webs dinámicas.
+ASP | Active Server Pages: páginas activas de servidor | Forma de Microsoft de hacer páginas que se preparan en el servidor.
+ASP.NET | | Versión moderna de ASP, que usa las herramientas .NET de Microsoft.
+.NET | | Conjunto de herramientas de Microsoft para crear programas. Se lee «dot net».
+C# | | Lenguaje de programación de Microsoft. Se lee «ce sharp».
+JSP | JavaServer Pages: páginas de servidor Java | Páginas web que llevan código Java y se preparan en el servidor.
+JavaServer Faces | | Herramienta de Java con piezas de pantalla ya hechas.
+servlet, servlets | | Programa pequeño en Java que vive en el servidor: recibe una petición y devuelve una página.
+applet, applets | | Programita Java que se abría dentro del navegador. Ya no se usa.
+Flash, ActionScript | | Programa para hacer animaciones y juegos en webs; ActionScript era su lenguaje. Ya no funciona en los navegadores.
+W3C | World Wide Web Consortium | La organización que pone las normas de cómo se hacen las webs.
+WHATWG | Web Hypertext Application Technology Working Group | Grupo de creadores de navegadores que impulsó HTML5.
+OASIS | Organization for the Advancement of Structured Information Standards | Organización que pone las normas de los servicios web.
+ISO | International Organization for Standardization | Organización que crea normas para todo el mundo. Suya es OSI.
+URL | Uniform Resource Locator: localizador uniforme de recursos | La dirección de una página, lo que ves arriba en el navegador.
+URI | Uniform Resource Identifier: identificador uniforme de recursos | Nombre que identifica algo en internet. Una URL es un tipo de URI.
+HTTP | HyperText Transfer Protocol: protocolo de transferencia de hipertexto | Las reglas con las que el navegador pide páginas y el servidor contesta.
+HTTPS | HTTP Secure: HTTP seguro | Las reglas para pedir y recibir páginas (HTTP), pero con todo cifrado. Es el candado del navegador.
+GET | | Forma de pedir algo a una web. Los datos se ven en la dirección.
+POST | | Forma de enviar datos a una web. Van dentro del envío, no a la vista.
+PUT | | Orden para sustituir algo que ya está en el servidor.
+DELETE | | Orden para borrar algo.
+protocolo, protocolos | | Reglas que siguen dos ordenadores para entenderse.
+IP | Internet Protocol: protocolo de internet | El número que identifica a cada ordenador en una red, como un número de teléfono.
+TCP, TCP/IP | Transmission Control Protocol: protocolo de control de transmisión | Forma de enviar datos que comprueba que todo ha llegado. TCP/IP es el conjunto de reglas con el que funciona internet.
+UDP | User Datagram Protocol: protocolo de datagramas de usuario | Forma de enviar datos muy rápida, pero que no comprueba si han llegado.
+OSI | Open Systems Interconnection: interconexión de sistemas abiertos | Esquema que divide la comunicación por red en 7 pasos o capas.
+Ethernet | | La conexión de red por cable.
+puerto, puertos | | Número de «puerta» de un ordenador. Cada servicio usa la suya: las webs, la 80 o la 443.
+cortafuegos | | Programa que bloquea conexiones no permitidas.
+SSL, TLS, SSL/TLS | Secure Sockets Layer / Transport Layer Security | Los sistemas que cifran la conexión. TLS es el moderno; SSL, el antiguo.
+certificado digital, certificado, certificados | | Documento que demuestra que una web es quien dice ser, como un DNI.
+cifrar, cifrado, cifra, cifradas, cifrados | | Convertir la información en algo ilegible para quien no tenga la clave.
+DNS | Domain Name System: sistema de nombres de dominio | La agenda de internet: cambia un nombre, como google.es, por el número del ordenador.
+SOA | Start of Authority: inicio de autoridad | Apunte del DNS que dice quién manda en esa zona de nombres.
+NS | Name Server: servidor de nombres | Apunte del DNS que dice qué ordenador responde por ese dominio.
+PTR | Pointer: puntero | Apunte del DNS al revés: del número al nombre.
+CNAME | Canonical Name: nombre canónico | Apunte del DNS que da un segundo nombre (alias) a un ordenador.
+dominio, dominios | | El nombre de una web, como google.es.
+LDAP, OpenLDAP | Lightweight Directory Access Protocol: protocolo ligero de acceso a directorios | Forma de consultar la lista de usuarios y equipos de una organización. OpenLDAP es el programa que lo hace en Linux.
+Active Directory | | El directorio de usuarios y equipos de Windows.
+DIT | Directory Information Tree: árbol de información del directorio | El árbol completo donde se guardan los usuarios y equipos.
+DN | Distinguished Name: nombre distinguido | La ruta completa de una persona o equipo dentro del directorio, como una dirección postal entera.
+RDN | Relative Distinguished Name: nombre distinguido relativo | Un solo trozo de la ruta completa (DN), como el número de la casa en una dirección.
+FTP | File Transfer Protocol: protocolo de transferencia de archivos | Forma de subir y bajar archivos entre ordenadores.
+FTPS | FTP Secure: FTP seguro | FTP con la conexión cifrada.
+FTPES | FTP Explicit SSL: FTP con SSL explícito | FTP que empieza normal y pasa a cifrado cuando el cliente lo pide.
+FileZilla | | Programa gratuito para subir y bajar archivos por FTP.
+hosting | | Alquilar espacio en un ordenador siempre encendido para tener ahí tu web.
+SMTP | Simple Mail Transfer Protocol: protocolo simple de transferencia de correo | Las reglas para enviar correos.
+Apache | | Programa que entrega páginas web a quien las pide.
+Tomcat | | Programa que hace funcionar webs hechas en Java.
+IIS | Internet Information Services | El servidor web de Microsoft, para Windows.
+WAMP | Windows, Apache, MySQL, PHP | Paquete que instala de golpe todo lo necesario para hacer webs en Windows.
+LAMP | Linux, Apache, MySQL, PHP | Paquete que instala de golpe todo lo necesario para hacer webs en Linux.
+XAMPP | X (cualquier sistema), Apache, MariaDB, PHP, Perl | Paquete para probar webs en tu propio ordenador. Funciona en Windows, Linux y Mac.
+EasyPHP | | Paquete para probar webs en PHP en tu ordenador.
+MySQL, SQL Server, Oracle | | Programas que guardan y gestionan bases de datos.
+WAR | Web Application Archive: archivo de aplicación web | Un solo archivo con toda la aplicación Java dentro, como un ZIP.
+Ant | | Programa que repite solo los pasos para preparar y publicar una aplicación.
+AJAX | Asynchronous JavaScript And XML: JavaScript y XML asíncronos | Técnica para actualizar un trozo de la página sin recargarla entera.
+asíncrona, asíncrono, asíncronas | | Que no se queda parado esperando la respuesta.
+JSON | JavaScript Object Notation: notación de objetos de JavaScript | Forma sencilla de escribir datos para enviarlos, como {"nombre": "Ana"}.
+XML | eXtensible Markup Language: lenguaje de marcas extensible | Forma de escribir datos con etiquetas, para que los entiendan distintos programas.
+XSL | eXtensible Stylesheet Language | Lo que da formato a los datos escritos en XML.
+RDF | Resource Description Framework | Forma de describir información para que la entiendan las máquinas.
+FormData | | Objeto de JavaScript para enviar los datos de un formulario.
+CDN | Content Delivery Network: red de distribución de contenidos | Red de ordenadores repartidos por el mundo que entrega archivos desde el más cercano.
+DOM | Document Object Model: modelo de objetos del documento | La página convertida en un árbol de piezas que el código puede cambiar.
+nodo, nodos | | Cada pieza del árbol de una página. En redes, cada ordenador conectado.
+array, arrays | | Una lista de datos con casillas numeradas desde el 0.
+API | Application Programming Interface: interfaz de programación de aplicaciones | Lista de cosas que un programa te deja pedirle desde tu código.
+callback | | Tarea que se deja apuntada para cuando termine otra.
+jQuery | | Código ya hecho que permite manejar una página con menos líneas de JavaScript.
+ReactJS, PolymerJS | | Código ya hecho para construir pantallas en JavaScript.
+Bootstrap | | Colección de botones, menús y columnas ya diseñados.
+framework, frameworks | | Base de código ya preparada sobre la que construyes lo tuyo.
+librería, librerías | | Código que ha hecho otra persona y que puedes usar en tu programa.
+IDE | Integrated Development Environment: entorno de desarrollo integrado | Programa completo para programar: escribir, probar y buscar errores.
+NetBeans, Eclipse, WebStorm, Visual Studio | | Programas completos para programar (IDE).
+WYSIWYG | What You See Is What You Get: lo que ves es lo que obtienes | Editor en el que ves el resultado mientras escribes.
+FrontPage, Dreamweaver | | Programas para hacer páginas dibujándolas en vez de escribiendo código.
+KB | Kilobyte | Medida de lo que ocupa un archivo. 4 KB es muy poco: un par de páginas de texto.
+SID | Session ID: identificador de sesión | El número con el que el servidor sabe quién eres mientras navegas.
+CGI | Common Gateway Interface: interfaz de entrada común | El primer sistema para que un servidor ejecutara programas y respondiera con páginas.
+CMS, OpenCMS | Content Management System: sistema de gestión de contenidos | Programa para llevar una web sin programar, como WordPress. OpenCMS es uno de ellos.
+SQL | Structured Query Language: lenguaje de consulta estructurada | El idioma para pedir, guardar y borrar datos en una base de datos.
+inyección SQL | | Ataque que consiste en colar órdenes en un formulario para leer o borrar datos.
+DBMS | DataBase Management System: sistema gestor de bases de datos | Programa que guarda y organiza los datos, como MySQL.
+ORM | Object-Relational Mapping: mapeo objeto-relacional | Herramienta que convierte las filas de una tabla en objetos de tu programa.
+DDL | Data Definition Language: lenguaje de definición de datos | Órdenes de SQL para crear o cambiar tablas.
+DML | Data Manipulation Language: lenguaje de manipulación de datos | Órdenes de SQL para consultar, añadir, cambiar o borrar datos.
+DCL | Data Control Language: lenguaje de control de datos | Órdenes de SQL para dar o quitar permisos.
+ACID, ACAD | Atomicity, Consistency, Isolation, Durability | Las cuatro garantías de una transacción: todo o nada, datos correctos, sin mezclarse con otras y guardado para siempre.
+MVC | Modelo-Vista-Controlador | Forma de ordenar un programa en tres partes: los datos, lo que se ve y lo que coordina.
+P2P | Peer to Peer: de igual a igual | Red en la que todos los ordenadores dan y reciben, sin uno central.
+ACL | Access Control List: lista de control de acceso | Lista que dice quién puede entrar y qué puede hacer.
+OpenID, OAuth | | Los sistemas que hay detrás del botón «Entrar con Google».
+token, tokens | | Pase temporal que demuestra que ya te has identificado.
+SOAP | Simple Object Access Protocol: protocolo simple de acceso a objetos | Forma estricta de pedir cosas a otro programa, con mensajes en XML.
+REST | Representational State Transfer: transferencia de estado representacional | Forma sencilla de pedir cosas a otro programa con las órdenes de HTTP.
+WSDL | Web Services Description Language: lenguaje de descripción de servicios web | El manual de un servicio web: qué puedes pedirle y qué te devuelve.
+UDDI | Universal Description, Discovery and Integration | Directorio donde se apuntan y se buscan servicios web.
+GPS | Global Positioning System: sistema de posicionamiento global | Lo que usa el móvil para saber dónde estás.
+JavaDoc, DocBlock, Doxygen, phpDocumentor | | Herramientas que crean el manual a partir de las notas del código. DocBlock es la nota en sí.
+Git | | Programa que guarda cada versión de tu código y permite volver atrás.
+RCS | Revision Control System: sistema de control de revisiones | Programa antiguo para guardar versiones en un solo ordenador.
+CVS | Concurrent Versions System: sistema de versiones concurrentes | Programa antiguo para guardar versiones en un servidor central.
+SVN | Subversion | Programa parecido a CVS y más moderno, también con servidor central.
+repositorio | | El sitio donde se guarda todo el proyecto con sus versiones, o una colección de servicios.
+IPO | Interacción persona-ordenador | El estudio de cómo se entienden las personas y las máquinas.
+RGB | Red, Green, Blue: rojo, verde, azul | Forma de crear cualquier color mezclando esas tres luces.
+SASS | Syntactically Awesome Style Sheets | Forma más cómoda de escribir CSS, que luego se convierte en CSS normal.
+mixin, mixins | | Grupo de estilos con nombre que puedes repetir donde quieras.
+píxel, píxeles | | Cada uno de los puntitos que forman una imagen o la pantalla.
+GIF | Graphics Interchange Format | Tipo de imagen con pocos colores que puede moverse.
+JPG, JPEG | Joint Photographic Experts Group | Tipo de imagen para fotos: pesa poco, pero pierde algo de calidad.
+PNG | Portable Network Graphics | Tipo de imagen sin pérdida de calidad que permite fondo transparente.
+SVG | Scalable Vector Graphics: gráficos vectoriales escalables | Imagen hecha de líneas: se amplía sin verse borrosa.
+SWF | Small Web Format | El tipo de archivo de las animaciones Flash.
+MNG | Multiple-image Network Graphics | Como un PNG, pero con movimiento. Casi no se usa.
+PSD, PDD | Photoshop Document | Los archivos propios de Photoshop, con todas sus capas.
+GIMP | GNU Image Manipulation Program | Programa gratuito para retocar imágenes, parecido a Photoshop.
+PDF | Portable Document Format: formato de documento portátil | Documento que se ve igual en cualquier aparato.
+ppp | Puntos por pulgada | Cuántos puntitos caben en una pulgada: a más puntos, más detalle.
+códec | Codificador-decodificador | Método para comprimir un sonido o un vídeo y poder reproducirlo después.
+MP3 | | Tipo de archivo de sonido que ocupa poco, con algo de pérdida de calidad.
+WAV | Waveform Audio File Format | Sonido sin comprimir: suena perfecto, pero ocupa mucho.
+OGG | | Tipo de archivo de sonido o vídeo libre, sin pagar derechos.
+WMA | Windows Media Audio | Tipo de archivo de sonido de Microsoft.
+FLV, F4V | Flash Video | Los tipos de vídeo que usaba Flash.
+BY | Attribution: atribución | Permiso Creative Commons: tienes que decir quién es el autor.
+NC | NonCommercial: no comercial | Permiso Creative Commons: no puedes ganar dinero con ello.
+ND | NoDerivatives: sin obras derivadas | Permiso Creative Commons: no puedes modificarlo.
+SA | ShareAlike: compartir igual | Permiso Creative Commons: si lo modificas, compártelo con el mismo permiso.
+copyright | | Derechos reservados: necesitas permiso del autor para usarlo.
+copyleft | | Permiso para usar, cambiar y compartir una obra, siempre que la compartas con las mismas condiciones.
+WAI | Web Accessibility Initiative: iniciativa de accesibilidad web | La parte del W3C que trabaja para que las webs las pueda usar todo el mundo.
+WCAG | Web Content Accessibility Guidelines: pautas de accesibilidad para el contenido web | La lista de reglas para que una web sea accesible.
+AA, AAA | | Notas de accesibilidad: A es lo mínimo, AA está bien y AAA es lo máximo.
+WAVE, WebAIM | Web Accessibility Evaluation Tool | Herramienta que señala fallos de accesibilidad en una página. La hace la organización WebAIM.
+DevTools | Developer Tools: herramientas de desarrollo | Panel del navegador para ver cómo está hecha una página y buscar fallos.
+SEO | Search Engine Optimization: optimización para buscadores | Lo que haces para salir arriba en Google sin pagar.
+SEM | Search Engine Marketing: marketing en buscadores | Pagar anuncios para salir en Google.
+SMART | Specific, Measurable, Achievable, Relevant, Time-bound | Forma de poner objetivos: concretos, medibles, posibles, útiles y con fecha.
+UI | User Interface: interfaz de usuario | Lo que ves y tocas: botones, menús y colores.
+UX | User Experience: experiencia de usuario | Cómo te sientes al usar algo: si es fácil, rápido o desesperante.
+kbps | Kilobits por segundo | Velocidad de una conexión. 56 kbps es lentísimo para hoy.
+xDSL | Digital Subscriber Line: línea de abonado digital | Internet por el cable del teléfono, como el ADSL.
+front-end | | La parte de la web que ves.
+back-end | | La parte de la web que trabaja por detrás, en el servidor.

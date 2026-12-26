@@ -206,6 +206,13 @@ a.tint { text-decoration: underline; text-underline-offset: 0.18em; text-decorat
 .resumen li::marker { color: var(--subj-text); }
 .resumen code { padding: 0.0625rem 0.25rem; border-radius: 0.25rem; background: var(--wash); font: 0.875em/1.4 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
 .resumen .ojo { margin-top: 0.875rem; padding: 0.625rem 0.75rem; border-radius: 0.625rem; background: var(--wash); font-size: 0.9375rem; line-height: 1.45; }
+.glosa { margin: 0.25rem 0 0; }
+.glosa > div { padding: 0.625rem 0; }
+.glosa > div + div { border-top: 1px solid var(--line); }
+.glosa > div:last-child { padding-bottom: 0; }
+.glosa dt { font-weight: 700; color: var(--subj-text); }
+.glosa dd { margin: 0.125rem 0 0; overflow-wrap: anywhere; }
+.glosa i { font-style: normal; color: var(--ink-2); }
 .resumen .ojo code { background: var(--card); }
 .subject .rows > li:first-child > .row { box-shadow: inset 0 1px 0 var(--line); }
 

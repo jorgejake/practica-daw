@@ -216,11 +216,21 @@ const tab = (d) => `<span class="tab">${esc(d.module)}</span>`;
 /** Texto de los resúmenes: `código` y **negrita**, nada más. */
 const rich = (s) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
-/** Resumen de un tema o apartado: la esencia, las claves y, si el libro está desfasado, el aviso. */
-const summary = (r, title) => (r ? `<section class="card resumen">
+/** Resumen de un tema o apartado: explicación fácil, siglas, claves para el examen y, si el libro está desfasado, el aviso. */
+const glossName = (n) => { const a = n.split(', '); return a.length > 1 && /^\p{Ll}/u.test(n) ? a[0] : n; };
+const glossary = (list) => `<dl class="glosa">${list.map(([n, long, text]) => `<div><dt>${esc(glossName(n))}</dt><dd>${long ? `<i>${esc(long)}.</i> ` : ''}${esc(text)}</dd></div>`).join('')}</dl>`;
+
+const summary = (d, r, title) => (r ? `<section class="card resumen">
+      <h2>Qué es y para qué sirve</h2>
+      <p>${rich(r.f)}</p>
+    </section>
+    ${r.g.length ? `<section class="card resumen">
+      <h2>Siglas y palabras raras</h2>
+      ${glossary(r.g.map((i) => d.gloss[i]))}
+    </section>` : ''}
+    <section class="card resumen">
       <h2>${title}</h2>
       <p>${rich(r.e)}</p>
-      <h3>Qué tienes que saber</h3>
       <ul>${r.k.map((k) => `<li>${rich(k)}</li>`).join('')}</ul>
       ${r.o.map((o) => `<p class="ojo"><strong>Ojo:</strong> ${rich(o)}</p>`).join('')}
     </section>` : '');
@@ -370,7 +380,19 @@ function viewTopics(d) {
           ${meter(m.pct, `t:${d.id}:${t.id}`)}${CHEV}
         </a></li>`;
       }).join('')}
-    </ul>`;
+    </ul>
+    <ul class="card rows"><li><a class="row row-tall" href="#/${d.id}/glosario">
+      <span class="row-main"><span class="row-title">Siglas y palabras raras</span><span class="row-sub">Qué significa cada una, por orden alfabético</span></span>${CHEV}
+    </a></li></ul>`;
+}
+
+function viewGlossary(d) {
+  const used = new Set(d.topics.flatMap((t) => [t.res, ...t.apdos.map((a) => a.res)]).flatMap((r) => r.g));
+  const list = d.gloss.filter((_, i) => used.has(i)).sort((a, b) => a[0].replace(/^\./, '').localeCompare(b[0].replace(/^\./, ''), 'es'));
+  return `${nav({ back: `#/${d.id}/temas`, backLabel: 'Temas', action: tab(d) })}
+    <h1>Siglas y palabras</h1>
+    <p class="sub">${esc(d.name)}</p>
+    <section class="card resumen">${glossary(list)}</section>`;
 }
 
 function viewTopic(d, id) {
@@ -389,7 +411,7 @@ function viewTopic(d, id) {
       </div>
       <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="topic" data-id="${t.id}" ${m.n ? '' : 'disabled'}>Practicar ${id === 'x' ? 'estas preguntas' : `este ${d.unit.toLowerCase()}`}</button>
     </section>
-    ${summary(t.res, 'Lo esencial del tema')}
+    ${summary(d, t.res, 'Lo que tienes que saber')}
     ${t.apdos.length ? `<h3 class="group">Apartados</h3>
     <ul class="card rows">
       ${t.apdos.map((a) => {
@@ -426,7 +448,7 @@ function viewApdo(d, id) {
   return `${nav({ back: `#/${d.id}/tema/${t.id}`, backLabel: topicLabel(d, t), action: tab(d) })}
     <h1>${a.id}</h1>
     <p class="sub">${esc(a.title)}</p>
-    ${summary(a.res, 'Lo esencial')}
+    ${summary(d, a.res, 'Lo que tienes que saber')}
     <section class="card hero">
       <div class="subject-head">
         <h2>${m.done} de ${m.n} dominadas</h2>
@@ -927,6 +949,7 @@ function route() {
   const d = DATA[a];
   if (d && b === 'temas') return { depth: 1, subject: a, html: () => viewTopics(d) };
   if (d && b === 'tema') return { depth: 2, subject: a, html: () => viewTopic(d, c) };
+  if (d && b === 'glosario') return { depth: 2, subject: a, html: () => viewGlossary(d) };
   if (d && b === 'apartado') return { depth: 3, subject: a, html: () => viewApdo(d, c) };
   if (d && b === 'examenes') return { depth: 1, subject: a, html: () => viewExams(d) };
   if (d && b === 'examen') return { depth: 2, subject: a, html: () => viewExamIntro(d, c) };

@@ -23,7 +23,7 @@ node tools/classify.mjs                         # → content/temas-*.json
 node tools/build-data.mjs                       # → data/*.json y la versión de sw.js
 ```
 
-Los resúmenes de temas y apartados están en `content/resumen-*.md` (`# 1` tema, `## 1.1` apartado, una línea de esencia, `- ` claves, `! ` avisos cuando el libro está desfasado). El generador falla si falta alguno.
+Los resúmenes de temas y apartados están en `content/resumen-*.md` (`# 1` tema, `## 1.1` apartado, `> ` explicación para quien no sabe nada, una línea de esencia, `- ` claves, `! ` avisos cuando el libro está desfasado). El generador falla si falta alguno. Las siglas se explican en `content/glosario.txt` y salen solas en cada resumen que las usa; si un resumen usa una sigla sin explicar, el generador falla.
 
 Las preguntas de Claude están en `content/claude-*.json` (la buena va primero; el generador las baraja). Para corregir el apartado de una pregunta de Daypo, se añade en `content/ajustes-temas.json` (`id → apartado`, o `null` para dejarla fuera del libro).
 
