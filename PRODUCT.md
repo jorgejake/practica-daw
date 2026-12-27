@@ -25,6 +25,8 @@ node tools/build-data.mjs                       # → data/*.json y la versión 
 
 Los resúmenes de temas y apartados están en `content/resumen-*.md` (`# 1` tema, `## 1.1` apartado, `> ` explicación para quien no sabe nada, una línea de esencia, `- ` claves, `! ` avisos cuando el libro está desfasado). El generador falla si falta alguno. Las siglas se explican en `content/glosario.txt` y salen solas en cada resumen que las usa; si un resumen usa una sigla sin explicar, el generador falla.
 
+El porqué de cada respuesta está en `content/porque-*.txt`, una línea por pregunta (o por grupo de preguntas repetidas): `id[, id] | por qué es esa y por qué no las otras !! aviso opcional`, con `` `código` ``, `**negrita**` y `*cursiva*`. El aviso se usa si la respuesta del test es dudosa o está desfasada. Nunca nombrar las opciones por letra o posición, porque se barajan. El generador falla si falta alguna.
+
 Las preguntas de Claude están en `content/claude-*.json` (la buena va primero; el generador las baraja). Para corregir el apartado de una pregunta de Daypo, se añade en `content/ajustes-temas.json` (`id → apartado`, o `null` para dejarla fuera del libro).
 
 El perfil en la nube está desactivado (`js/config.js` vacío): necesitaría su propia tabla.

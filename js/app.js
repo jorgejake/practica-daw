@@ -213,8 +213,14 @@ function nav({ back, backLabel, action = '' } = {}) {
 /** Pestaña de separador con el código del módulo, en el color de la asignatura. */
 const tab = (d) => `<span class="tab">${esc(d.module)}</span>`;
 
-/** Texto de los resúmenes: `código` y **negrita**, nada más. */
-const rich = (s) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+/** Texto de resúmenes y porqués: `código`, **negrita** y *cursiva*. El código se aparta antes para no tocar sus asteriscos. */
+const rich = (s) => {
+  const codes = [];
+  return esc(s.replace(/`([^`]+)`/g, (_, c) => `\u0001${codes.push(c) - 1}\u0001`))
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(?=\S)([^*]*[^\s*])\*/g, '<em>$1</em>')
+    .replace(/\u0001(\d+)\u0001/g, (_, i) => `<code>${esc(codes[i])}</code>`);
+};
 
 /** Resumen de un tema o apartado: explicación fácil, siglas, claves para el examen y, si el libro está desfasado, el aviso. */
 const glossName = (n) => { const a = n.split(', '); return a.length > 1 && /^\p{Ll}/u.test(n) ? a[0] : n; };
@@ -251,14 +257,20 @@ function refLine(d, q) {
   return `<p class="fb-ref">${icon('book')}<span>Libro ${esc(d.module)} · ${esc(q.a)} ${esc(a.title)} · ${q.p ? 'pág.' : 'desde la pág.'} ${q.p || a.page}${guess}</span></p>`;
 }
 
-/** Explicación de una pregunta: la misma al acertar y al fallar. */
-function explanation(d, q) {
+/** Por qué es esa la respuesta: lo primero que se lee, igual al acertar que al fallar. */
+const why = (q) => `${q.e ? `<p class="fb-clave">${esc(q.e)}</p>` : ''}
+    <h3 class="fb-h">Por qué</h3>
+    <p class="fb-why">${rich(q.w)}</p>
+    ${q.wo ? `<p class="ojo"><strong>Ojo:</strong> ${rich(q.wo)}</p>` : ''}`;
+
+/** Lo que acompaña al porqué: siglas, notas del test, página del libro y de dónde sale la respuesta. */
+function extra(d, q) {
   const notes = [];
   if (q.k === 'c') notes.push('Escrita por Claude a partir del libro. Si dudas, compruébala en la página citada.');
   if (q.k === 'r') notes.push('Respuesta según el test de Daypo. Si no te cuadra con el libro, apártala.');
   if (q.dis) notes.push(`Los tests no coinciden: ${q.dis.map(esc).join(' · ')}. Aquí cuenta la más repetida.`);
-  return `${q.e ? `<p class="fb-clave">${esc(q.e)}</p>` : ''}
-    ${q.n ? `<p class="fb-more">${esc(q.n)}</p>` : ''}
+  return `${q.g ? `<h3 class="fb-h">Siglas y palabras raras</h3>${glossary(q.g.map((i) => d.gloss[i]))}` : ''}
+    ${q.n ? `<h3 class="fb-h">Nota de quien hizo el test</h3><p class="fb-more">${esc(q.n)}</p>` : ''}
     ${q.cita ? `<blockquote class="fb-cita">${esc(q.cita)}</blockquote>` : ''}
     ${q.x ? `<p class="fb-more">${esc(q.x)}</p>` : ''}
     ${refLine(d, q)}
@@ -500,6 +512,8 @@ function setPerm() {
   session.open = false;
 }
 
+const moreLabel = (q) => (q.g ? 'Ver siglas y de dónde sale' : 'Ver de dónde sale');
+
 function viewSession() {
   if (!session) { location.replace('#/'); return ''; }
   if (session.done) return viewSummary();
@@ -529,12 +543,13 @@ function viewSession() {
     ${answered ? `<aside class="sheet ${ok ? 'is-ok' : 'is-miss'}${session.just ? ' enter' : ''}" id="sheet">
       <h2 class="sheet-head">${ok ? 'Correcta' : `La respuesta es la ${LETTERS[session.perm.indexOf(q.c)]}`}${item.mastered ? `<span class="mastered">${icon('check')}Dominada</span>` : ''}</h2>
       <div class="sheet-body${session.open ? ' is-open' : ''}" id="sheet-body">
-        ${explanation(d, q)}
+        ${why(q)}
+        <div id="sheet-extra"${session.open ? '' : ' hidden'}>${extra(d, q)}</div>
         <p class="fb-note">${flagged
           ? 'Apartada: no volverá a salir. <button class="link" data-act="unflag">Deshacer</button>'
           : '<button class="link" data-act="flag">¿Te parece dudosa? Apartarla</button>'}</p>
       </div>
-      <button class="link sheet-more" id="sheet-more" data-act="more" hidden>${session.open ? 'Ocultar la explicación' : 'Ver la explicación completa'}</button>
+      <button class="link sheet-more" id="sheet-more" data-act="more" aria-expanded="${session.open}" aria-controls="sheet-extra">${session.open ? 'Ver menos' : moreLabel(q)}</button>
       <button class="btn btn-primary" data-act="next">${session.i + 1 < total ? 'Siguiente' : 'Terminar'}</button>
     </aside>` : ''}`;
 }
@@ -776,7 +791,8 @@ function viewExamResult(d, x) {
       ${options(row.q, row.perm, row.a === null ? null : row.perm.indexOf(row.a), 'reveal')}
       <section class="fb ${row.ok ? 'is-ok' : 'is-miss'}">
         <h4 class="sheet-head">${row.ok ? 'Correcta' : `${row.a === null ? 'En blanco. ' : ''}La respuesta es la ${LETTERS[row.perm.indexOf(row.q.c)]}`}</h4>
-        ${explanation(d, row.q)}
+        ${why(row.q)}
+        <details class="fb-extra"><summary>${moreLabel(row.q)}</summary>${extra(d, row.q)}</details>
       </section>
     </article>`).join('')}
     <div class="stack">
@@ -1021,13 +1037,6 @@ function paint(r, enter) {
   else delete $view.dataset.subject;
   // El panel de explicación es fijo: la página deja debajo el hueco justo para poder leerlo todo.
   const sheet = document.getElementById('sheet');
-  const body = document.getElementById('sheet-body');
-  if (body) {
-    // Por defecto el panel enseña solo la clave; el resto se despliega si no cabe.
-    const clipped = !session.open && body.scrollHeight > body.clientHeight + 6;
-    body.classList.toggle('is-clipped', clipped);
-    document.getElementById('sheet-more').hidden = !(clipped || session.open);
-  }
   document.documentElement.style.setProperty('--sheet-h', sheet ? `${sheet.offsetHeight}px` : '0px');
   if (enter) window.scrollTo(0, 0);
   settle();
@@ -1052,11 +1061,14 @@ const actions = {
     session.open = !session.open;
     const body = document.getElementById('sheet-body');
     const btn = document.getElementById('sheet-more');
-    if (!body || !btn) { render(); return; }
+    const more = document.getElementById('sheet-extra');
+    if (!body || !btn || !more) { render(); return; }
+    more.hidden = !session.open;
     body.classList.toggle('is-open', session.open);
-    body.classList.toggle('is-clipped', !session.open);
-    if (!session.open) body.scrollTop = 0;
-    btn.textContent = session.open ? 'Ocultar la explicación' : 'Ver la explicación completa';
+    // Al abrir se baja hasta lo nuevo; al cerrar se vuelve al porqué.
+    body.scrollTop = session.open ? more.offsetTop - body.offsetTop : 0;
+    btn.textContent = session.open ? 'Ver menos' : moreLabel(DATA[session.scope.s].byId.get(session.items[session.i].id));
+    btn.setAttribute('aria-expanded', session.open);
     setTimeout(() => {
       const sheet = document.getElementById('sheet');
       document.documentElement.style.setProperty('--sheet-h', `${sheet ? sheet.offsetHeight : 0}px`);

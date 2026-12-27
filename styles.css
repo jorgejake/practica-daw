@@ -204,8 +204,8 @@ a.tint { text-decoration: underline; text-underline-offset: 0.18em; text-decorat
 .resumen ul { margin: 0.5rem 0 0; padding-left: 1.125rem; list-style: disc; }
 .resumen li + li { margin-top: 0.5rem; }
 .resumen li::marker { color: var(--subj-text); }
-.resumen code { padding: 0.0625rem 0.25rem; border-radius: 0.25rem; background: var(--wash); font: 0.875em/1.4 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
-.resumen .ojo { margin-top: 0.875rem; padding: 0.625rem 0.75rem; border-radius: 0.625rem; background: var(--wash); font-size: 0.9375rem; line-height: 1.45; }
+.resumen code, .fb-why code, .ojo code { padding: 0.0625rem 0.25rem; border-radius: 0.25rem; background: var(--wash); font: 0.875em/1.4 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+.ojo { margin-top: 0.875rem; padding: 0.625rem 0.75rem; border-radius: 0.625rem; background: var(--wash); font-size: 0.9375rem; line-height: 1.45; }
 .glosa { margin: 0.25rem 0 0; }
 .glosa > div { padding: 0.625rem 0; }
 .glosa > div + div { border-top: 1px solid var(--line); }
@@ -213,7 +213,7 @@ a.tint { text-decoration: underline; text-underline-offset: 0.18em; text-decorat
 .glosa dt { font-weight: 700; color: var(--subj-text); }
 .glosa dd { margin: 0.125rem 0 0; overflow-wrap: anywhere; }
 .glosa i { font-style: normal; color: var(--ink-2); }
-.resumen .ojo code { background: var(--card); }
+.ojo code { background: var(--card); }
 .subject .rows > li:first-child > .row { box-shadow: inset 0 1px 0 var(--line); }
 
 .banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.875rem 1rem; }
@@ -298,8 +298,8 @@ button.banner { width: 100%; text-align: left; }
 .sheet { position: fixed; inset: auto 0 0 0; z-index: 5; display: grid; gap: 0.75rem; max-width: 34rem; margin: 0 auto; padding: 1.125rem var(--pad) calc(var(--safe-b) + 0.875rem); background: var(--card); border: 1px solid var(--line); border-bottom: 0; border-radius: 1.125rem 1.125rem 0 0; }
 .sheet::after { content: ""; position: absolute; left: -1px; right: -1px; top: calc(100% - 1px); height: 5rem; background: var(--card); pointer-events: none; } /* el rebote no deja hueco */
 @keyframes sheet { from { transform: translateY(100%); } }
-.sheet-body { max-height: 4.4rem; overflow: hidden; transition: max-height 0.42s var(--ease-drawer); }
-.sheet-body.is-open { max-height: min(44dvh, 22rem); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding-right: 0.25rem; }
+.sheet-body { position: relative; max-height: min(40dvh, 21rem); overflow-y: auto; overscroll-behavior: contain; padding-right: 0.25rem; transition: max-height 0.42s var(--ease-drawer); }
+.sheet-body.is-open { max-height: min(54dvh, 28rem); }
 .sheet-more { justify-self: start; min-height: 1.75rem; font-size: 0.9375rem; }
 .sheet-head { font-size: 1.1875rem; font-weight: 700; letter-spacing: -0.02em; }
 .is-ok .sheet-head { color: var(--ok); }
@@ -308,6 +308,12 @@ button.banner { width: 100%; text-align: left; }
 .fb { margin-top: 0.75rem; padding: 1rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-card); }
 .fb .sheet-head { margin-bottom: 0.375rem; font-size: 1.0625rem; }
 .fb-clave { font-size: 1.0625rem; font-weight: 600; line-height: 1.36; text-wrap: pretty; -webkit-user-select: text; user-select: text; }
+.fb-h { margin: 1rem 0 0.25rem; font-size: 0.9375rem; font-weight: 700; color: var(--ink); }
+.sheet-body > .fb-h:first-child, .fb > .sheet-head + .fb-h { margin-top: 0; }
+.fb-clave + .fb-h { margin-top: 0.75rem; }
+.fb-why { font-size: 1.0625rem; line-height: 1.5; text-wrap: pretty; overflow-wrap: anywhere; -webkit-user-select: text; user-select: text; }
+.fb-extra { margin-top: 0.875rem; }
+.fb-extra summary { min-height: 1.75rem; font-size: 0.9375rem; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 .fb-more { margin-top: 0.5rem; font-size: 1rem; line-height: 1.45; text-wrap: pretty; -webkit-user-select: text; user-select: text; }
 .fb-cita { margin-top: 0.625rem; padding: 0.625rem 0.75rem; background: var(--wash); border-radius: 0.625rem; font-size: 0.9375rem; line-height: 1.45; -webkit-user-select: text; user-select: text; }
 .fb-cita::before { content: "En los apuntes"; display: block; margin-bottom: 0.125rem; font-size: 0.75rem; font-weight: 600; color: var(--ink-2); }

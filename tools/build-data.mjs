@@ -79,6 +79,28 @@ function readSummaries(subj, book) {
   return all;
 }
 
+/** Porqués de content/porque-*.txt: «id[, id] | explicación !! aviso opcional». */
+function readWhys(subj) {
+  const file = `content/porque-${subj.id}.txt`;
+  const all = new Map();
+  for (const line of readFileSync(join(ROOT, file), 'utf8').split(/\r?\n/)) {
+    if (!line.trim() || line[0] === '#') continue;
+    const at = line.indexOf(' | ');
+    const [w, o, ...rest] = line.slice(at + 3).split(' !! ').map((x) => x.trim());
+    if (at < 0 || !w || rest.length) fail(`${file}: línea mal escrita «${line.slice(0, 50)}»`);
+    for (const x of [w, o || '']) {
+      const plain = x.replace(/`[^`]+`/g, '');
+      const left = plain.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(?=\S)([^*]*[^\s*])\*/g, '$1');
+      if (/[`*]/.test(left)) fail(`${file}: marca sin cerrar en «${line.slice(0, 50)}»`);
+    }
+    for (const id of line.slice(0, at).split(', ')) {
+      if (all.has(id)) fail(`${file}: ${id} repetido`);
+      all.set(id, { w, o });
+    }
+  }
+  return all;
+}
+
 for (const subj of SUBJECTS) {
   const book = read(`content/libro-${subj.id}.json`);
   const daypo = read(`content/daypo-${subj.id}.json`);
@@ -131,6 +153,20 @@ for (const subj of SUBJECTS) {
   }
 
   for (const q of questions) if (!(q.c >= 0 && q.c < q.o.length)) fail(`${q.id}: respuesta fuera de rango`);
+
+  // El porqué de cada respuesta, y las siglas que salen en la pregunta o en la explicación.
+  const whys = readWhys(subj);
+  for (const q of questions) {
+    const y = whys.get(q.id);
+    if (!y) { fail(`content/porque-${subj.id}.txt: falta ${q.id}`); continue; }
+    whys.delete(q.id);
+    q.w = y.w;
+    if (y.o) q.wo = y.o;
+    const text = [q.s, ...q.o, y.w, y.o || ''].join(' \n ');
+    const g = GLOSARIO.map((x, i) => [i, text.search(x.re)]).filter(([, at]) => at >= 0).sort((a, b) => a[1] - b[1]).map(([i]) => i);
+    if (g.length) q.g = g;
+  }
+  for (const id of whys.keys()) fail(`content/porque-${subj.id}.txt: ${id} no existe`);
 
   const exams = daypo.exams.map((e) => {
     e = { ...e, q: e.q.filter((id) => !junk.has(id)) };
