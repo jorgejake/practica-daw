@@ -1,0 +1,233 @@
+# Por qué NO es cada opción equivocada. Se enseña al fallar. Formato explicado en content/error-cliente.txt
+ser-3183665a ~0 Mostrar lo que llega es trabajo del **navegador**, no del servidor.
+ser-02809dd7 ~1 Hablar con una base de datos es de las **dinámicas**: la estática siempre enseña lo mismo. ~2 No ibas desencaminado: el libro también la da como característica. El test busca la que habla de dinero e interacción.
+ser-c3d61f89 ~0 CSS es para dar estilo, y JSfree no existe. ~1 HTML no es de programación, y JaST no existe. ~2 ASP y JSP sí son de servidor, pero HTML solo describe la página. Con uno que falle, falla la lista.
+ser-600e2207 ~0 No existe: es un nombre inventado. ~1 Android Studio es para hacer aplicaciones de móvil. ~3 Eclipse es para **escribir** código. Para ejecutar PHP necesita añadidos.
+ser-0de2524a ~1 JSP sí deja escribir órdenes dentro de la página. Te pedían el que **no**. ~2 Perl es un lenguaje de scripting clásico. Te pedían el que **no**. ~3 PHP es de scripting. Te pedían el que **no**.
+ser-2b15b111 ~0 El `&` se usa para pasar un dato por referencia, no para empezar una variable. ~1 El `!` significa «no»: da la vuelta a verdadero y falso. ~3 La `#` empieza un comentario.
+ser-da8feebe ~0 `alert` es de JavaScript: saca un aviso en el navegador. ~1 `writing` no existe en PHP. ~2 Está mal escrito: es `echo`, con c.
+ser-c974f4ae ~1 *Add* es añadir, pero no existe en PHP. ~2 *Exclude* es excluir, justo lo contrario, y no existe. ~3 `src` es un atributo de HTML, para imágenes y scripts.
+ser-87255f4c ~1 No existe: parece una mezcla de GET y POST. ~2 `SELECT` es de SQL, para pedir datos a una base de datos. ~3 `method` es el **atributo** donde se escribe GET o POST, no uno de ellos.
+ser-88f07368 ~0 `if` elige si se hace algo o no, pero solo una vez. ~1 `switch` elige entre varios caminos. No repite. ~3 Un array es una lista de datos. No repite nada.
+ser-41114916 ~1 Todo en un solo texto lo da `file_get_contents()`. `file()` lo parte en líneas. ~3 El puntero lo da `fopen()`. `file()` ya te entrega el contenido.
+ser-b7330952 ~0 *Create* es crear, pero para empezar una sesión se usa *start*. (`session_create_id` existe, pero solo fabrica un identificador.) ~1 No existe. ~3 No existe.
+ser-0e652c91 ~0 Falta el guion bajo: `$_COOKIE`. Los datos que da PHP empiezan por `$_`. ~2 El `&` no empieza variables. Es `$`. ~3 Es una letra S, no un `$`. Se parecen y es la trampa.
+ser-9b89628a ~1 No se comprueban leyes españolas, sino que haga lo que se pidió. ~3 Escribir con buen estilo es otra cosa: una aplicación puede seguir los estándares y no hacer lo que se pidió.
+ser-278ddab5 ~0 Las conexiones las atiende el **programa** servidor, no una persona. ~2 Eso también lo hace el servidor, automáticamente.
+ser-b40cbaf1 ~1 No pueden ser todas: las otras dos definiciones son falsas. ~2 Depurar es buscar fallos, y un controlador no hace eso. ~3 Confunde con *driver*, que es el programa que maneja una impresora o una tarjeta gráfica.
+ser-8880daa9 ~1 La primera mitad es buena, pero Bootstrap solo cuida el **aspecto**: no comunica con el servidor. ~3 Se parece más a React. Bootstrap no es solo JavaScript: sobre todo es CSS.
+ser-0eff6a2b ~0 .NET es una plataforma de Microsoft y Perl un lenguaje. ~1 Son dos lenguajes de servidor, no maneras de conectarse.
+ser-05fa5234 ~1 Esta definición es correcta, y te pedían una que **no**. Como lo son las tres, la buena es «todas». ~2 Esta definición es correcta, igual que las otras dos. ~3 Esta definición es correcta, igual que las otras dos.
+ser-d139f6fa ~1 Es cierto (por ejemplo, un mapa de Google en tu web), pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+ser-131f6f2e ~0 Sí es una etapa: necesitas la dirección para usarlo. Te pedían la que **no**. ~2 Sí es una etapa: encontrar el servicio que buscas. Te pedían la que **no**. ~3 Sí es una etapa: primero localizas el directorio. Te pedían la que **no**.
+ser-e13b7603 ~0 JavaScript mueve cosas en el navegador. Aquí «dinámica» es que el **servidor** fabrica la página para ti. ~1 Es justo quien la fabrica. ~3 Son lo contrario: la estática es igual para todos y la dinámica cambia.
+ser-3c954fca ~0 Eso es la capa de **datos**, el almacén. ~3 Eso es la capa de **presentación**, lo que ves.
+ser-c55c51fe ~0 Contar filas es `COUNT`. ~1 Agrupar es `GROUP BY`.
+ser-9e229a99 ~0 `UPDATE` cambia datos que **ya están**. ~1 `DELETE` borra filas. ~2 `DROP` borra la tabla **entera**.
+ser-7214c735 ~1 Los permisos son del **DCL** (la C es de control). ~2 Las consultas son del **DML** (la M es de manipular).
+ser-c4e6cddd ~1 En `$query` está la **pregunta** escrita en SQL, no la respuesta. ~3 `$fila` guarda **una** sola fila cada vez, dentro del bucle.
+ser-7628ff12 ~0 OASIS trabaja para internet, no para servidores de tu propio equipo. ~3 PHP lo lleva su propia comunidad.
+ser-3feb8d48 ~1 SOAP sí es un protocolo: la P lo dice. Te pedían el que **no**. ~2 SMTP sí es un protocolo, el del correo. Te pedían el que **no**. ~3 El libro lo cuenta entre los protocolos. Te pedían el que **no**, y Laravel es claramente otra cosa.
+ser-8ccf702f ~0 Eso es **UDDI**, el listín de servicios web. ~3 Eso es **SMTP**, el del correo.
+ser-0a344088 ~0 Esta fase es correcta: hay que preparar dónde se guardan los datos. Las otras también. ~1 Esta fase es correcta, y las otras también. ~2 Esta fase es correcta: ponerla en internet. Las otras también.
+ser-1f49a6c6 ~0 ASP.NET sí permite hacerlas. Te pedían la que **no**. ~1 JSP sí permite hacerlas, con Java. Te pedían la que **no**. ~3 PHP sí permite hacerlas. Te pedían la que **no**.
+ser-27b3f940 ~0 Se parece mucho, pero falta lo principal: el diseño *responsive*, que se adapta al móvil. ~3 No es solo JavaScript: sobre todo es CSS ya preparado.
+ser-5586847e ~0 PHP se escribe en inglés: es `function`. ~2 `func` es de otros lenguajes, como Go o Swift. En PHP va la palabra entera.
+ser-516406a1 ~0 Sí hay que probarlas: son los sitios donde el usuario pulsa o escribe. Te pedían lo que **no**. ~1 Sí hay que probarlo: menús y enlaces. Te pedían lo que **no**.
+ser-382aa5b0 ~0 El pseudocódigo es para que lo entiendan personas, no programas. ~1 Un PDF es un documento para leer o imprimir. ~3 Un texto suelto no tiene etiquetas que digan qué es cada dato.
+ser-b8e29c9d ~0 Tu respuesta tiene lógica: van todas juntas. El test se queda con la otra frase; mira el aviso de abajo. ~2 «Nunca» la hace falsa, y una transacción no es una función, sino un grupo de órdenes.
+ser-3f824455 ~0 Suena a Adobe Premiere, que es para montar **vídeo**. ~1 Está inventado: el de verdad es Notepad++. ~3 Está inventado: el de verdad es Sublime Text.
+ser-7f5078b8 ~0 Funciona, pero las otras también: es la misma lista con las posiciones escritas. ~1 Funciona, pero las otras también. ~2 Funciona, pero las otras también: `min` acepta una lista.
+ser-6e2e1ec2 ~0 Si solo preguntas y nadie contesta, no hay conversación: falta la respuesta. ~3 No puede haber respuesta sin que antes alguien pregunte.
+ser-7193c23a << ser-02809dd7
+ser-7193c23a ~1 No ibas desencaminado: el libro también la da como característica. El test busca la que habla de dinero e interacción. ~2 Hablar con una base de datos es de las **dinámicas**.
+ser-214703c0 << ser-0de2524a
+ser-b667a1d7 << ser-c55c51fe
+ser-dbaf3727 ~0 Falta la D: Durabilidad, que lo guardado no se pierda. Son cuatro letras. ~3 La D es de **Durabilidad** (que lo guardado no se pierda), no de Disponibilidad.
+ser-e807df72 ~0 Falta la otra mitad: decir también **qué** recurso quieres. ~1 Falta la otra mitad: decir también **dónde** está.
+ser-873d1d96 ~0 A la `i` le falta el `$`, hay un `]` donde no toca y `do` va delante, no detrás. ~2 Falta la condición entre paréntesis: no sabría cuándo parar. ~3 `$a+` está incompleto, y el orden de `do` y `while` está cambiado.
+ser-d647a5be ~0 JavaScript, PHP y C++ son **lenguajes**, no librerías. ~3 Los tres son lenguajes, no librerías.
+ser-898b87e4 ~1 Esos son los usuarios **normales**, los que rellenan formularios. ~3 Se queda corto: los *posts* son solo una parte de lo que gestiona.
+ser-4561a5af ~0 Cambia las dos cosas, también el aspecto. ~2 Cambia las dos cosas, también el comportamiento. ~3 Interactiva es que responde a **ti**, al usuario, no a lo que decida el servidor.
+ser-896f09de ~1 Blanca quiere decir que ves el código por dentro. No depende de que sea un servicio web. ~3 Probar la pantalla sin mirar el código es de caja **negra**.
+ser-884b5ea6 ~1 No existe: el verbo es *connect*, conectar. ~2 No existe con esos datos en MySQL. ~3 Está al revés: primero `mysqli` y luego `connect`.
+ser-14099cbf ~0 `src` es un atributo de HTML. ~1 Se parece a `extends`, que es para clases. ~2 No existe en PHP.
+ser-579aba24 ~2 *Form* es formulario, pero PHP guarda los datos según el **método**: `$_GET` o `$_POST`. ~3 Es lógico, porque GET viaja en la URL, pero la variable se llama como el método.
+ser-0196016e ~1 La de validación mira si es lo que quería el cliente. ~2 La unitaria prueba **una** pieza sola. Aquí te dicen «en grupo». ~3 Depurar es buscar y arreglar un fallo.
+ser-9439ce8d ~0 `alert` es de JavaScript. ~1 `writing` no existe en PHP. ~2 No existe: *pop-up* es el nombre de las ventanitas emergentes.
+ser-516ad1d3 ~1 La versión de PHP se cambia instalando otra en el servidor. ~2 Está en el **servidor**: no toca el navegador de nadie. ~3 Los usuarios se cambian con SQL, no con este archivo.
+ser-cf97b3f8 ~2 No limita consultas: marca cada fila para distinguirla de las demás, como el DNI. ~3 La palabra «llave» despista: no abre nada secreto, sirve para **identificar**.
+ser-2e01f599 ~0 `case` es cada una de las salidas de un `switch`. ~2 `switch` elige entre varios caminos, no repite. ~3 `if` decide si se hace algo, una sola vez.
+ser-80cb70e1 ~0 No revisa páginas: reparte nombres y números de internet. ~1 Es mundial, no de España, y no se ocupa de patrones.
+ser-50c64475 ~1 Es el disco duro. Si abres el archivo desde ahí, PHP no se ejecuta: tiene que pasar por el servidor. ~2 «element» no es ninguna dirección. ~3 «document» no es ninguna dirección.
+ser-de01eb37 ~1 La S es de *Structured*, estructurado, no «ordenado». ~3 Falta una palabra: la S de *Structured*.
+ser-c0fe840c ~1 Eclipse es para escribir código. Necesita añadidos. ~2 Visual Studio Code es un editor: para ejecutar PHP hace falta un servidor. ~3 Notepad es el bloc de notas: solo escribe.
+ser-95d41ddd ~0 Los dos guiones son comentarios de SQL. ~1 Sin ningún símbolo, PHP intentaría ejecutarlo y daría error. ~3 Funcionaría porque empieza por `//`, pero sobran los asteriscos: mezcla los dos tipos.
+ser-5ced0e00 ~0 Falta la de **negocio**, la que decide. «Integración» no es una de las tres. ~1 Falta la de **presentación**, lo que se ve. ~2 «Seguridad» no es una capa de este modelo, y falta la presentación.
+ser-15846eb0 ~1 `=+1` **guarda** un 1, no lo suma. Lo correcto sería `+= 1`. ~3 El `$` va pegado al nombre: `++$contador`.
+ser-6451d5b1 ~0 Sobran signos: es uno solo a cada lado. ~1 Son `<` y `>`, no paréntesis. ~2 Lleva interrogación (`?`), no exclamación ni porcentaje.
+ser-ff870cf5 ~0 Es demasiado vaga: el tipo no es lo que escribes, sino cómo lo entiende el lenguaje. ~2 El IDE es solo el programa para escribir. Quien entiende el dato es PHP.
+ser-563bf438 ~0 Modificar es `UPDATE`. ~2 Eliminar es `DELETE`. ~3 Crear una tabla es `CREATE TABLE`.
+ser-aa120056 ~0 La variable está mal escrita (`$indetificador`) y sobra un punto. ~1 Es muy parecida, pero al valor le faltan las comillas simples, y si es un texto SQL falla. ~2 Faltan las comillas del principio, y pone `IF` en vez de `ID`.
+ser-582d341e ~0 No es una de las tres capas: son las máquinas y la red. ~1 La de persistencia guarda los datos. El usuario nunca la ve. ~2 La de negocio decide por detrás. El usuario tampoco la ve.
+ser-be0f9b3a ~0 Mostrar lo que llega es trabajo del **navegador**. ~3 Las estáticas no necesitan ningún programa en el servidor.
+ser-768502db ~1 No pueden ser ambas: la de las «comandas» describe otra cosa. ~2 Eso describe una herramienta de **consultas**, para pedir información.
+ser-c775d232 ~0 `INSERT` mete datos nuevos. ~3 `DELETE` borra filas.
+ser-c77ea632 ~0 `DELETE` borra las filas. ~2 `UPDATE` las cambia. ~3 `INSERT` añade nuevas.
+ser-5967bea3 ~0 `GROUP BY` **agrupa**, no ordena. Los dos llevan BY y se confunden. ~1 `DISTINCT` quita los repetidos. ~3 `MAX` da el valor más alto, uno solo.
+ser-4d830838 ~0 `ORDER BY` **ordena**. Los dos llevan BY y se confunden: *group* es grupo. ~2 `DISTINCT` quita los repetidos. ~3 `DELETE` borra filas.
+ser-cf8b8073 << ser-c3d61f89
+ser-eaf2e925 << ser-600e2207
+ser-eaf2e925 ~0 No existe: es un nombre inventado.
+ser-00281d1b << ser-2b15b111
+ser-4b76e41b ~0 Cómo está escrito el código no cambia el tipo del dato. ~2 El editor solo te ayuda a escribir. Quien entiende el dato es el compilador o el intérprete.
+ser-eddce118 ~0 `alert` es de JavaScript: saca un aviso en el navegador. ~1 `writing` no existe en PHP. ~2 Está mal escrito: es `echo`, con c.
+ser-8162c1e6 ~0 Los signos están al revés. ~1 Lleva interrogación (`?`), no exclamación. ~2 Parece HTML, pero esa etiqueta no existe.
+ser-155d0fb6 ~1 No existe. ~2 `SELECT` es de SQL, para pedir datos a una base de datos. ~3 `method` es el **atributo** donde se escribe GET o POST, no uno de ellos.
+ser-59899a82 << ser-88f07368
+ser-303768e0 << ser-41114916
+ser-303768e0 ~3 El puntero lo da `fopen()`. `file()` ya te entrega el contenido.
+ser-94a7cca2 ~1 No existe. *Init* es iniciar, y aquí se usa *set*, poner. ~2 No existe en PHP. ~3 No existe en PHP.
+ser-97b88a8a << ser-9b89628a
+ser-97b88a8a ~3 Escribir con buen estilo es otra cosa: una aplicación puede seguir los estándares y no hacer lo que se pidió.
+ser-112d2ffc << ser-278ddab5
+ser-c6e5a8e1 ~2 Depurar es buscar fallos, y un controlador no hace eso. ~3 Un *driver* es el programa que maneja una impresora o una tarjeta gráfica.
+ser-4a2ba876 ~0 Eso es la capa de **negocio**, la que decide. ~3 Eso es la capa de **presentación**, lo que ves.
+ser-02dbfa39 ~0 Solo acierta negocio. «Actuación» no existe, y falta la presentación. ~1 Casi: la tercera es la de **datos**, no «actualización». ~3 Persistencia y datos son lo mismo, y faltan presentación y negocio.
+ser-86b387ea << ser-e13b7603
+ser-86b387ea ~0 JavaScript mueve cosas en el navegador. Aquí «dinámica» es que el **servidor** fabrica la página para ti.
+ser-f977c8c9 ~1 No existe: el verbo es *connect*, conectar. ~2 No sirve para MySQL. ~3 Está al revés: primero `mysqli` y luego `connect`.
+ser-2cc7541e << ser-9e229a99
+ser-6cd8b8dc << ser-7214c735
+ser-64769acd << ser-c4e6cddd
+ser-dc51b302 << ser-7628ff12
+ser-ae2d5811 ~1 SOAP sí es un protocolo: la P lo dice. Te pedían el que **no**. ~2 SMTP sí es un protocolo, el del correo. Te pedían el que **no**. ~3 El libro lo cuenta entre los protocolos. Te pedían el que **no**, y Laravel es claramente otra cosa.
+ser-6f2749e9 << ser-516406a1
+ser-358628f6 ~0 Los tres son **lenguajes**, no librerías. ~2 jQuery sí es librería, pero JavaScript, PHP y C++ son lenguajes.
+ser-829055ac << ser-0a344088
+ser-829055ac ~1 Esta fase es correcta, y las otras también. ~2 Esta fase es correcta: ponerla en internet. Las otras también.
+ser-3b9b2a96 << ser-8880daa9
+ser-3b9b2a96 ~1 La primera mitad es buena, pero Bootstrap solo cuida el **aspecto**: no comunica con el servidor. ~3 Se parece más a React. Bootstrap no es solo JavaScript: sobre todo es CSS.
+ser-f5aba166 << ser-131f6f2e
+ser-7117e088 << ser-c3d61f89
+ser-7117e088 ~1 HTML no es de programación, y JaST no existe.
+ser-0222d821 << ser-303768e0
+ser-63c8eb02 << ser-86b387ea
+ser-53b619bc << ser-ae2d5811
+ser-de8974f4 ~1 Entra seguro la primera vez: empieza en 10, que es mayor que 0. ~2 Tras la primera vuelta queda en -1, así que no vuelve a entrar. ~3 No se puede entrar un número negativo de veces.
+ser-81af0006 << ser-303768e0
+ser-81af0006 ~2 El puntero lo da `fopen()`. `file()` ya te entrega el contenido.
+ser-1a31a0de << ser-873d1d96
+ser-1d88fbd9 ~0 El 2 es solo el valor tras la primera vuelta. Sigue, porque es menor que 20. ~1 El 20 es el **límite** del bucle, no lo que sale. ~3 El 0 es el valor de partida, y va creciendo.
+ser-1e1dddb8 ~0 Está al revés, y además falta la i: es `mysqli_connect`. ~1 Está al revés: primero `mysqli` y luego `connect`. ~3 Esa **elige** la base de datos, cuando ya estás conectado. Va en el segundo hueco.
+ser-f4be212c ~0 El 20 no sale: la condición es **menor** que 20, y 20 no es menor que 20. ~2 El código está bien escrito, no falla. ~3 Empieza en 0, no en 1: escribe antes de sumar.
+ser-a395eac2 ~0 `$xml` sería un documento. Aquí se están sacando filas de la base de datos. ~1 `createElement` crea una etiqueta XML. Aquí toca leer filas. ~2 Eso crea un documento XML. Aquí toca leer filas.
+ser-7a10b78d ~0 El nodo ya se ha creado arriba. Aquí se usa. ~2 `formatOutput` es para que el XML quede bonito al final. ~3 `appendChild` es la acción que ya está escrita: falta decirle **qué** colgar.
+ser-ff2e8ddf ~0 Crea etiquetas **dentro** de un documento, y el documento aún no existe. ~1 `$xml` es la variable donde se guarda, no lo que se crea con `new`. ~3 Cuelga nodos en un documento que aún no existe.
+ser-869bb6b0 ~0 `do` abre el bucle, y ya se ha usado en el primer hueco. ~1 `while` repetiría. Aquí solo se mira una vez por vuelta. ~2 `for` necesita tres partes separadas por punto y coma.
+ser-45fc7704 ~1 `while` necesitaría su condición al lado, y aquí se abre la llave directamente. ~2 `if` necesitaría una condición al lado. ~3 `for` necesitaría sus tres partes al lado.
+ser-792cfac8 ~0 No llega a valer 1 en ningún momento: pasa de 10 a 0 y luego a -1. ~1 El código está bien escrito, no falla. ~2 Vale 0 un instante, pero no se escribe: el `echo` va antes.
+ser-f79dc2a9 ~0 `$email` es un dato que se escribe después, no sirve para ir leyendo filas. ~2 `$hoy` es la fecha, no sirve para ir leyendo filas. ~3 Esa comparación va más abajo, dentro del `if`.
+ser-685be636 ~1 Sería falso con **tres** iguales. Con dos, un vacío y `false` cuentan como lo mismo. ~2 Se escribe el texto del `echo`, que está en español. ~3 La idea es buena, pero se escribe el texto del `echo`: «verdadero», no TRUE.
+ser-b14b9558 ~1 No llega a 0: 5 entre 5 es 1, y ahí ya entra. ~3 Con 5 no entra: 5 no es menor o igual que 1. Falta una vuelta.
+ser-9fa96181 ~2 En `$res` está la **respuesta** que da la base de datos. ~3 `$db` es la conexión abierta.
+ser-098dccc4 ~1 Va de 3 en 3, así que llega antes. ~2 El 20 es el **valor** en el que se para, no el número de vueltas.
+ser-40b03bea ~1 Se usa el `name` de cada campo (ciudad, fecha), no su tipo (text, date). ~2 Faltan los nombres: cada dato va como nombre=valor. ~3 Sin datos a la vista sería con POST, y este formulario usa GET.
+ser-cd65782a ~0 Los datos a la vista son de GET, y este formulario usa **POST**. ~1 Los datos a la vista son de GET, y este formulario usa **POST**. ~3 Los datos a la vista son de GET, y este formulario usa **POST**.
+ser-d04a1429 ~0 Es cierta, pero la otra también: `fetch_array` da los datos por nombre y por número. ~1 Es cierta, pero la otra también. ~3 Es una opción incompleta: quien hizo el test no recordaba el texto.
+ser-a40e2572 ~0 `$con` es la conexión con la base de datos, no el archivo. ~1 Con el nombre no basta: hace falta el archivo ya **abierto**, y eso está en `$salida`. ~3 `$res` guarda lo que contestó la base de datos.
+ser-c35a27c2 ~0 Está bien declarada: `$a` vale 3. ~2 El 6 saldría si entrara en el `if`, pero 3 no es menor que 3. ~3 No se multiplica nada: escribe `$a` tal cual.
+ser-8f2587be << ser-45fc7704
+ser-e084ca88 << ser-869bb6b0
+ser-8c4091c1 ~0 `do` abre el bucle y aquí se está cerrando. ~2 `for` no se usa para cerrar un `do`. ~3 `if` preguntaría una sola vez, sin volver arriba.
+ser-c7eec5df ~0 No resta de 10 en 10: calcula un resto, y sale 0 a la primera. ~2 El 5 sería **dividir**. El `%` da el resto, 0, y el bucle se para. ~3 El 5 sería **dividir**. El `%` da el resto, 0, y el bucle se para.
+ser-88368f84 ~1 Divide, no resta: de 25 pasa directamente a 5. ~2 No llega a 0: 5 entre 5 es 1, y ahí se para sin escribirlo. ~3 Divide, no resta: de 25 pasa directamente a 5.
+ser-dc0844bc ~0 El 25 es el valor de partida, y se escribe al final, después de calcular. ~1 El 5 es el resultado de **dividir**. El `%` da lo que sobra: 0. ~3 No sobra 1: 25 entre 5 es exacto.
+ser-72def7d7 ~1 `appendChild` es la acción que ya está escrita: falta decirle **qué** colgar. ~2 El nodo ya se ha creado arriba. Aquí se usa. ~3 `formatOutput` es para que el XML quede bonito al final.
+ser-31c65fea ~0 Sumar uno al contador va al final, cuando se acaba con ese usuario. ~2 El nodo ya se ha creado en la línea de arriba. Falta colgarlo. ~3 Guardar es lo último de todo.
+ser-f6ce0853 ~0 Sumar uno al contador va al final, cuando se acaba con ese usuario. ~1 `appendChild` recibe un nodo ya hecho, y aquí hay un nombre y un valor. ~3 Guardar es lo último de todo.
+ser-3765522d ~1 Ya se ha colgado todo lo de este usuario. ~2 Ya se han creado todas las etiquetas de este usuario. ~3 Se guarda una vez, al final, no con cada usuario.
+ser-7b38d0da ~0 Es un nodo, no un ajuste que se ponga a `true`. ~1 Es una acción y lleva paréntesis. Aquí se pone algo a `true`. ~2 Es una acción y lleva paréntesis. Aquí se pone algo a `true`.
+ser-305aec1e ~1 Cuelga un nodo, no guarda en un archivo. ~2 Crea una etiqueta, y aquí hay la ruta de un archivo. ~3 Es un ajuste que se pone a `true`, no recibe una ruta.
+ser-85d67c0b ~1 `handle()` solo recibe la petición y la reparte. No lleva el trabajo dentro. ~2 El cliente **llama** a la función, no la escribe. ~3 `SoapClient` es quien llama. La función la tiene el servidor.
+ser-3b0b6307 ~1 El nodo «creado» se fabrica, pero nadie lo cuelga: no sale. ~2 La etiqueta es esa, pero el texto que lleva es `$respuesta2`, «Voy a suspender». ~3 El nodo «creado» se fabrica, pero nadie lo cuelga: no sale.
+ser-8abf9eda << ser-95d41ddd
+ser-5860ac2b ~1 Cerrar es lo último, y aquí estás en la primera línea. ~2 Esas leen filas, y aún no te has conectado. ~3 El `*` va dentro de la consulta: «todas las columnas».
+ser-df53a3f9 ~0 `$host` es el nombre del servidor: va en la conexión. ~1 Cerrar es lo último. ~2 Esas leen filas **después** de hacer la consulta.
+ser-395f7365 ~0 Se queda corto: falta el `mysqli_`, y daría números en vez de nombres. ~1 Da los datos por **número** (`$fila[0]`), y el código los pide por nombre (`$fila['nombre']`). ~3 Sí hay una correcta: la que da los datos por nombre.
+ser-cb4e3baf ~0 `$host` se usa al principio, para conectar. ~2 Ya se han leído las filas. Falta cerrar. ~3 El `*` va dentro de la consulta.
+ser-69f23434 ~1 Es una opción incompleta: quien hizo el test no recordaba el texto.
+ser-c-32 ~1 La presentación solo enseña y recoge lo que escribes. ~2 La de datos solo guarda y entrega. ~3 Transporte es de las redes, no de este modelo.
+ser-c-33 ~0 La base de datos sigue haciendo falta: es una de las capas. ~1 Sigue haciendo falta un servidor. ~3 No se trata de cargar al cliente, sino de repartir el trabajo.
+ser-c-34 ~0 Sí es una: la que decide. Te pedían la que **no**. ~1 Sí es una: lo que se ve. Te pedían la que **no**. ~2 Sí es una: el almacén. Te pedían la que **no**.
+ser-c-35 ~0 No dependen de que esté desactivado. ~1 No guardan nada: son botones, cajas y listas. ~3 Al revés: se llevan bien con las plantillas.
+ser-c-36 ~0 UDDI es el listín de servicios web. ~2 WSDL es el documento que describe un servicio web. ~3 ORM une clases con **tablas**. También es de objetos, y por eso confunde.
+ser-c-37 ~0 FTP es para subir y bajar archivos. ~1 JSF es de Java, para hacer pantallas desde el servidor. ~2 CSS da el aspecto, no pide datos.
+ser-c-38 ~0 El trabajo cambia de sitio, así que sí cambia. ~1 Es al revés: el que coge más trabajo es el cliente. ~2 El trabajo no desaparece: lo que se quita uno se lo queda el otro.
+ser-c-39 ~1 El DBMS es el gestor de la base de datos, como MySQL. ~2 Una API REST comunica programas por internet. ~3 Ese lenguaje (DML) son las órdenes `SELECT`, `INSERT`…
+ser-c-40 ~0 Bootstrap es para el aspecto. ~1 jQuery es una librería de JavaScript para el navegador. ~3 XAMPP es un servidor para probar en tu equipo.
+ser-c-41 ~1 `mysql` es el gestor de la base de datos, no el nombre de tu equipo. ~2 Casi: el número de tu equipo acaba en 1, `127.0.0.1`. ~3 `root` es el **usuario** administrador.
+ser-c-42 ~0 Las letras y acentos se ajustan después, con otra función. ~1 El puerto es el **quinto** dato. ~3 La tabla se dice en cada consulta, no al conectar.
+ser-c-43 ~0 `ALTER` cambia la **estructura** de la tabla (sus columnas), no los datos. ~1 `SELECT` solo lee. ~2 `INSERT` añade filas nuevas.
+ser-c-44 ~0 DDL es para **crear** tablas y bases de datos. ~1 DCL es para los **permisos**. ~2 Eso es WSDL, de los servicios web. No es de SQL.
+ser-c-45 ~0 `ORDER BY` ordena. ~2 `LIMIT` corta el número de filas. ~3 `GROUP BY` junta filas en grupos, normalmente para contar o sumar.
+ser-c-46 ~1 `DISTINCT` quita repetidos. ~2 `COUNT` cuenta cuántos hay. ~3 `MAX` da el valor más alto.
+ser-c-47 ~0 No existe en SQL. ~2 `ASC` es **ascendente**: de menor a mayor. ~3 No existe en SQL.
+ser-c-48 ~1 El HTML describe la página, no protege los datos. ~2 Si dependiera del navegador, cualquiera podría saltárselos. ~3 Ese archivo configura el servidor web, no la base de datos.
+ser-c-49 ~0 Un anónimo no se ha identificado: no se le deja escribir. ~1 El libro no usa esos nombres, y un lector solo lee. ~3 Eso son personas de un negocio, no tipos de usuario.
+ser-c-50 ~0 `COMMIT` hace lo contrario: da los cambios por **buenos**. ~2 `BEGIN` es el comienzo. ~3 No existe. *Rollback* es «volver atrás».
+ser-c-51 ~0 No insiste: deshace. ~1 Es justo lo que evita: que el dinero desaparezca. ~3 No sigue: o todo o nada.
+ser-c-52 ~0 La de aceptación la hace el cliente al final, para ver si le vale. ~1 La de carga mide si aguanta mucha gente a la vez. ~2 La de integración prueba varias piezas **juntas**.
+ser-c-53 ~1 No es un sitio donde se guardan páginas, sino una forma de hablar entre programas. ~2 No es una base de datos, y FTP es para archivos. ~3 No se instala en el navegador.
+ser-c-54 ~1 El IETF se ocupa de los protocolos de internet, como HTTP. ~2 La ICANN reparte los nombres de dominio. ~3 Es fácil liarse: el W3C lleva los estándares de la **web** (HTML, CSS).
+ser-c-55 ~0 SOAP sirve para **mandar** los mensajes, no para anunciarse. ~1 SMTP es el del correo. ~2 FTP es el de los archivos.
+ser-c-56 ~0 Está al revés: el que no guarda estado es REST. ~2 Al revés: el XML de SOAP ocupa más. ~3 REST puede responder en varios formatos, sobre todo JSON.
+ser-c-57 ~0 SMTP es el del correo. ~1 UDDI es el listín de servicios. ~2 FTP es el de los archivos.
+ser-c-58 ~0 UDDI es el **listín** donde se anuncian. ~2 El DTD dice qué etiquetas puede llevar un XML, en general. ~3 SOAP es el mensaje, no su descripción.
+ser-c-59 ~0 Tampoco esos: va en un solo sentido, como una carta sin remite. ~1 No vuelve nada, ni un «recibido». ~2 El WSDL se consulta antes, no llega como respuesta.
+ser-c-60 ~0 Varios servicios pueden compartir puerto. ~1 Muchos archivos tienen la misma extensión. ~2 Un servicio puede no usar ni base de datos.
+ser-c-61 ~0 El XML es normal en estos servicios. ~1 Al revés: tiene que atender a muchos. ~3 Los comentarios no afectan a cómo funciona.
+ser-c-62 ~1 Tomcat es para Java. ~2 El navegador solo la enseña: necesita un servidor. ~3 Eso es lo que necesita PHP.
+ser-c-63 ~0 Nginx sirve páginas, pero no ejecuta Java. ~1 IIS es el de Microsoft, para ASP. ~2 easyPHP es para PHP, como dice su nombre.
+ser-c-64 ~0 No crean servicios: preparan un servidor para probar. ~2 No tienen que ver con el diseño. ~3 Es justo para lo contrario: probar en casa **antes** de publicar.
+ser-c-65 ~0 No es de JavaScript para interfaces, como React. ~1 No guarda datos. ~3 Eso describe a Bootstrap.
+ser-c-66 ~0 La biblioteca es un conjunto de funciones ya hechas. ~2 El protocolo son las normas para comunicarse. ~3 El compilador traduce el programa entero **antes** de usarlo, no en cada petición.
+ser-c-67 ~1 Las pruebas van al final: antes tiene que haber algo que probar. ~2 Publicar es de lo último. ~3 No es una fase de programación.
+ser-c-68 ~1 El servidor no guarda ahí la contraseña: sería un peligro. ~2 No tiene sentido mandar tus datos a otra persona. ~3 Eso pasaría si los datos fueran **incorrectos**.
+ser-c-69 ~0 Es un archivo fijo, igual para todos. ~1 «HTML fijo» es justo lo contrario de dinámico. ~2 Dice lo mismo a todo el mundo.
+ser-c-70 ~0 Al revés: son más **baratas**, porque se hace una sola vez. ~1 Están hechas precisamente con HTML5. ~2 Al revés: valen para varios sistemas, y esa es su gracia.
+ser-c-71 ~0 No cifra: es un listín. ~1 No traduce nada. ~3 No guarda bases de datos, solo anuncia servicios.
+ser-c-72 ~0 FTP es de archivos y SMTP de correo. ~1 REST y GraphQL son maneras de organizar una API; el libro nombra otras dos. ~3 TCP y UDP trabajan más abajo, en la red.
+ser-c-73 ~0 Eso sería XAMPP. ~1 No guarda datos: es una puerta de entrada. ~2 Eso es HTML.
+ser-c-74 ~0 No son lo mismo: la aplicación la usa una persona y el servicio lo usa otro programa. ~1 Las dos usan protocolos, como HTTP. ~2 Está al revés: la aplicación contiene servicios.
+ser-c-01 ~1 Perl se ejecuta en el servidor. ~2 JSP es Java en el servidor. ~3 PHP se ejecuta en el servidor.
+ser-c-02 ~0 `php.ini` es la configuración de PHP, no el contenido de la web. ~2 Eso sería en una web **estática**. ~3 Lo que cambies ahí solo lo ves tú, y se pierde al recargar.
+ser-c-03 ~0 El CSS lo lee el navegador y no ejecuta órdenes. ~1 La interacción la pone JavaScript. ~2 Para eso están XML o JSON.
+ser-c-04 ~1 VBScript es de Microsoft, para páginas y Windows. ~2 Java tenía los *applets*, que competían con Flash. ~3 TypeScript es una versión de JavaScript con tipos.
+ser-c-05 ~0 El fragmento va al final, tras la `#`: un punto dentro de la página. ~2 La ruta es la carpeta y el archivo **dentro** del servidor. ~3 El esquema es el principio: `https`.
+ser-c-06 ~0 Así era antes, en HTTP/1.0. ~2 El cifrado solo lo pone HTTPS. ~3 Sigue siendo TCP.
+ser-c-07 ~0 `PUT` cambia el recurso **entero**, no un trozo. Es la confusión típica. ~2 `OPTIONS` pregunta qué se puede hacer. ~3 `POST` envía datos nuevos.
+ser-c-08 ~0 `TRACE` devuelve lo que has enviado, para comprobar. ~2 `GET` trae la información **y** el contenido. ~3 `CONNECT` abre un túnel, para conexiones seguras.
+ser-c-09 ~1 No es de estilos. ~2 Eso es Git. ~3 No es un formato: es la forma en que el servidor lanzaba programas.
+ser-c-10 ~0 Sí la reconoce, y muy bien. ~1 Sí la hay: el editor solo escribe, y el IDE trae el taller completo. ~3 Por sí solo no: para eso está el IDE.
+ser-c-11 ~0 Le llega directamente la página, sin que descargue nada. ~1 `.class` es de Java, y se queda en el servidor. ~3 El navegador no entiende PHP: le llega ya convertido en HTML.
+ser-c-12 ~1 Cerrar conexiones va al **final**. ~2 PHP no tiene eventos de página así. ~3 Eso pasa después de ejecutar, no al arrancar el motor.
+ser-c-13 ~0 Son de ASP y JSP. ~1 Son de JavaScript. ~3 Son de plantillas, como las de Laravel o Vue.
+ser-c-14 ~1 `gettype()` solo **pregunta** el tipo. *Get* es obtener y *set* es poner. ~2 `var_dump()` enseña el contenido y el tipo, sin cambiarlo. ~3 `intval()` te da un entero, pero la variable original se queda igual.
+ser-c-15 ~1 `const` llegó más tarde, y también está `define()`. ~2 Si cambiara, no sería constante. ~3 Las constantes van **sin** `$`.
+ser-c-16 ~0 En la 5.6 ya se podía con `const`, pero no con `define()`. ~1 En la 5.3 aún no se podía. ~2 En la 4 aún no se podía.
+ser-c-17 ~0 Entre peticiones se guardan las cookies y las sesiones, no las variables. ~1 Esa es la **local**. ~2 Esa es una **constante**.
+ser-c-18 ~0 `for` repite, y aquí hay que elegir. ~1 `while` repite, y aquí hay que elegir. ~3 Se puede, pero para muchos valores queda una cadena larguísima. `switch` está hecho para eso.
+ser-c-19 ~0 Es de los más usados. ~1 Ahí conviene `while`. ~2 Eso es `do … while`.
+ser-c-20 ~0 Un *float* es un solo número con decimales: es simple. ~2 Un *int* es un solo número entero: es simple. ~3 Un *char* es una sola letra: es simple.
+ser-c-21 ~0 El `*` es de C, para los punteros. ~1 `$$` existe, pero es otra cosa: una variable cuyo nombre está en otra. ~2 `ref` es de C#.
+ser-c-22 ~0 `null` es un valor vacío. Para decir «no devuelve nada» se pone `void`. ~1 `none` no se usa en PHP. ~3 `empty` es una función que pregunta si algo está vacío.
+ser-c-23 ~0 Sí existe y es el más usado. ~2 Funciona con y sin HTTPS. ~3 `GET` solo lee, no borra.
+ser-c-24 ~0 La cabecera lleva el título y los estilos. ~2 `php.ini` configura PHP, no cada formulario. ~3 `type="submit"` solo dice que es un botón de enviar.
+ser-c-25 ~0 Solo se ignora esa línea. ~1 Un comentario no cifra nada. ~2 *To do* es «por hacer» en inglés, no tiene que ver con documentar.
+ser-c-26 ~1 Los certificados son para HTTPS. ~2 Nunca se manda la contraseña en una cookie. ~3 Ese archivo es de configuración y no sale del servidor.
+ser-c-27 ~0 `session_start()` abre una **sesión**, no crea una cookie tuya. ~1 `$_SERVER` trae datos del servidor. ~3 `cookie()` no existe, y `$_SESSION` es de sesiones.
+ser-c-28 ~0 Eso es SQL. ~2 Eso se parece a OAuth. ~3 No es una cookie: la L es de *List*, lista.
+ser-c-29 ~0 Sí pueden, y por eso hay que pedir permiso. Te pedían lo que **no** pueden. ~2 Sí pueden: así te reconoce la web. Te pedían lo que **no**. ~3 Sí pueden. Te pedían lo que **no**.
+ser-c-30 ~0 No cambian dónde se guardan. ~1 No cifran cookies. ~2 No comprimen nada.
+ser-c-31 ~0 Puede compilar perfecto y dar un resultado equivocado. ~2 La velocidad es otra prueba distinta. ~3 Hay que saberlo **antes** de publicar.

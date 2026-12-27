@@ -1,0 +1,732 @@
+# Por qué NO es cada opción equivocada. Se enseña al fallar. Formato explicado en content/error-cliente.txt
+= Editor de audio | Sirve para cortar y mezclar sonidos.
+= Editor de imágenes | Sirve para retocar fotos una a una, no para ver cómo se unen las páginas.
+= Firebug | Firebug servía para ver y **cambiar el código** de una página abierta.
+= Fangs | Fangs enseña la página como la leería un **lector de pantalla**.
+= HTML Validator Tidy | Tidy revisa si el **HTML** está bien escrito.
+= Web Accessibility Toolbar | Es la barra de herramientas de accesibilidad de **Internet Explorer**.
+= Web Developer Toolbar | Es una barra con opciones generales para **desarrollar** en Firefox.
+= Web Developer | Es una barra con opciones generales para **desarrollar**, de Firefox.
+= Firefox Accessibility Extension | Es la extensión de Firefox para mirar la accesibilidad.
+= Perceptibilidad | Perceptible es que se pueda **percibir** con algún sentido: verlo, oírlo o tocarlo.
+= Operatividad | Operable es que se pueda **manejar**: por ejemplo, usarlo todo solo con el teclado.
+= Comprensibilidad | Comprensible es que se **entienda**: textos claros y páginas que se comportan como esperas.
+= Robustez | Robusto es que **siga funcionando** con distintos navegadores y ayudas, los de hoy y los de mañana.
+= Robustas | Robusto es que **siga funcionando** con distintos navegadores y ayudas, los de hoy y los de mañana.
+= Operables | Operable es que se pueda **manejar**: por ejemplo, usarlo todo solo con el teclado.
+= Perceptibles | Perceptible es que se pueda **percibir** con algún sentido: verlo, oírlo o tocarlo.
+= Comprensibles | Comprensible es que se **entienda**: textos claros y páginas que se comportan como esperas.
+= Sensibilidad | No es uno de los cuatro principios. Son perceptible, operable, comprensible y robusto.
+= Adobe Photoshop | Photoshop es para **retocar imágenes**.
+= Photoshop | Photoshop es para **retocar imágenes**.
+= Adobe Illustrator | Illustrator es para **dibujo vectorial**, como logotipos. Es de pago.
+= Adobe Premiere | Premiere es para **montar vídeo**.
+= Premiere Pro | Premiere es para **montar vídeo**.
+= Premiere | Premiere es para **montar vídeo**.
+= Lightroom | Lightroom es para **revelar y ordenar fotos**.
+= Adobe Audition | Audition es para **editar sonido**.
+= Audition | Audition es para **editar sonido**.
+= Adobe After Effects | After Effects es para **efectos especiales** en vídeo.
+= After Effects | After Effects es para **efectos especiales** en vídeo.
+= Animate | Animate es para hacer **animaciones** (antes se llamaba Flash).
+= GIF | GIF solo tiene 256 colores. Va bien para animaciones sencillas y dibujos simples.
+= JPEG | JPEG es para **fotos**: ocupa poco, pero pierde algo de calidad y no admite fondo transparente.
+= JPG | JPG es para **fotos**: ocupa poco, pero pierde algo de calidad y no admite fondo transparente.
+= PNG | PNG no pierde calidad y admite fondo transparente, pero en una foto ocupa mucho.
+= TIFF | TIFF es para **imprenta**: mucha calidad, pero pesa muchísimo y los navegadores no lo enseñan.
+= BMP | BMP guarda la imagen casi sin comprimir: ocupa demasiado para una web.
+= RAW | RAW es lo que sale directo de la cámara, sin revelar. Pesa muchísimo y el navegador no lo abre.
+= MP3 | MP3 es de **audio** y comprime **quitando** parte del sonido que casi no se oye.
+= MP4 | MP4 es de **vídeo**.
+= WAV | WAV guarda el sonido **sin comprimir**: suena perfecto, pero ocupa muchísimo.
+= AAC | AAC comprime **quitando** parte del sonido, como el MP3 pero algo mejor.
+= FLAC | FLAC comprime el sonido **sin perder** nada.
+= AVI | AVI es un formato antiguo de Microsoft. Ocupa mucho y los navegadores no lo reproducen bien.
+= MOV | MOV es el formato de vídeo de **Apple**, no el estándar para la web.
+= WMV | WMV es el formato de vídeo de **Microsoft**, y no va en todas partes.
+= FLV | FLV es el vídeo de **Flash**, que ya no existe.
+= MKV | MKV es un contenedor muy usado para películas, pero no es el estándar en los navegadores.
+= Internet Explorer | Es un navegador: sirve para ver páginas.
+= Flash | Flash necesitaba un añadido (*plugin*), y ya no existe.
+= Silverlight | Silverlight era la copia de Flash de Microsoft, y también necesitaba un añadido.
+= Angular | Angular es un marco de trabajo completo, para aplicaciones grandes. Aquí buscan una biblioteca sencilla.
+= React | React es para construir pantallas por piezas. Aquí buscan la que simplifica el manejo del HTML.
+= Vue.js | Vue es para construir pantallas por piezas. Aquí buscan la que ve la asignatura.
+= .show() | *Show* es mostrar: solo la hace aparecer.
+= .hide() | *Hide* es ocultar: la quita de golpe, sin más.
+= .toggle() | *Toggle* es alternar: si se ve la oculta, y si no, la muestra.
+= .fadeOut() | *Fade out* es desvanecerse: va perdiendo color hasta desaparecer.
+= .fadeIn() | *Fade in* es aparecer poco a poco. Solo en ese sentido.
+= .fadeToggle() | Alterna, pero cambiando la **transparencia**, no plegando.
+= .slideUp() | *Slide up* es deslizar hacia arriba: pliega el elemento.
+= .animate() | `.animate()` cambia propiedades poco a poco, como el ancho o la posición.
+= .delay() | *Delay* es retraso: hace esperar un rato antes de seguir.
+= .stop() | *Stop* es parar: corta la animación que está en marcha.
+= .text() | `.text()` cambia solo el **texto**: si metes etiquetas, se ven escritas.
+= .html() | `.html()` cambia el contenido de dentro, no lo anima.
+= .css() | `.css()` cambia el estilo **de golpe**, sin animación.
+= Pruebas de volumen | Meten **muchísimos datos** para ver si aguanta.
+= Pruebas de simulación | No es uno de los tipos del libro.
+= Pruebas de recursos | Miran cuánta memoria y procesador gasta el programa.
+= Pruebas de uso de recursos | Miran cuánta memoria y procesador gasta el programa.
+= Uso de recursos | Mide cuánta memoria y procesador gasta el programa.
+= Pruebas de recuperación | Provocan un fallo a propósito para ver si el programa sabe **levantarse**.
+= Pruebas de seguridad | Comprueban que nadie entre donde no debe y que los datos estén protegidos.
+= Prueba de seguridad | Comprueban que nadie entre donde no debe y que los datos estén protegidos.
+= Seguridad | Comprueba que nadie entre donde no debe y que los datos estén protegidos.
+= Pruebas funcionales | Comprueban que hace **lo que se pidió** en los requisitos.
+= Prueba funcional | Comprueba que hace **lo que se pidió** en los requisitos.
+= Pruebas del sistema | Prueban el programa **entero**, ya montado. Es un nombre más general.
+= Pruebas de sistema | Prueban el programa **entero**, ya montado. Es un nombre más general.
+= Prueba de sistema | Prueba el programa **entero**, ya montado. Es un nombre más general.
+= Prueba del sistema | Prueba el programa **entero**, ya montado. Es un nombre más general.
+= Pruebas de integración | Comprueban que varias piezas funcionan bien **juntas**.
+= Prueba de integración | Comprueba que varias piezas funcionan bien **juntas**.
+= Pruebas unitarias | Prueban **una** pieza suelta, sin las demás.
+= Prueba unitaria | Prueba **una** pieza suelta, sin las demás.
+= Pruebas de aceptación | Las hace el **cliente** al final, para decir si le vale.
+= Prueba de aceptación | La hace el **cliente** al final, para decir si le vale.
+= Pruebas de rendimiento | Miden los **tiempos**: si responde rápido.
+= Prueba de rendimiento | Mide los **tiempos**: si responde rápido.
+= Pruebas de regresión | Se repiten tras un cambio, por si algo que iba bien se ha **estropeado**.
+= Prueba de regresión | Se repite tras un cambio, por si algo que iba bien se ha **estropeado**.
+= Pruebas de configuración | Comprueban que va con distintos equipos y ajustes.
+= Configuración | Comprueba que va con distintos equipos y ajustes.
+= Pruebas de caja blanca | En la blanca se mira el **código por dentro**, como en una caja transparente.
+= Prueba de caja blanca | En la blanca se mira el **código por dentro**, como en una caja transparente.
+= Pruebas de caja negra | En la negra **no** se ve el código: solo lo que entra y lo que sale.
+= Prueba de caja negra | En la negra **no** se ve el código: solo lo que entra y lo que sale.
+= Prueba alfa | La alfa se hace **con el desarrollador delante**, en un sitio controlado.
+= Pruebas alfa | La alfa se hace **con el desarrollador delante**, en un sitio controlado.
+= Prueba beta | La beta la hacen usuarios **por su cuenta**, sin el desarrollador delante.
+= Pruebas beta | La beta la hacen usuarios **por su cuenta**, sin el desarrollador delante.
+= Beta | La beta la hacen usuarios **por su cuenta**, en condiciones reales.
+= Prueba manual | Manual es que la hace una persona a mano. No dice dónde ni con quién.
+= Pruebas manuales | Manual es que la hace una persona a mano, paso a paso.
+= Pruebas automáticas | Automática es que la hace un programa, sin nadie delante.
+= Manual de instalación | Es un documento con los pasos para instalar, no una prueba.
+= Opciones de publicación del software | Es el nombre general de la pantalla, donde están todos los apartados.
+= Manifiesto | Manifiesto controla el **acceso**: menú de inicio, dirección web o icono en el escritorio.
+= Descripción | Descripción lleva los datos básicos: nombre, idioma y carpeta.
+= Asociaciones de archivo | Asociaciones de archivo es el **icono** y la extensión, para que se abra con doble clic.
+= Implementación | Implementación habla de la **página web** de despliegue y de arrancar solo desde un CD.
+= keyPressed | *Pressed* es pulsada: salta al **bajar** la tecla, sin esperar a soltarla.
+= keyReleased | *Released* es soltada: salta solo al **levantar** el dedo.
+= keyTyped | *Typed* es tecleada: en el libro es pulsar **y** soltar.
+= keyListener | `KeyListener` es el que **escucha** el teclado, no uno de los eventos.
+= keyEntered | No existe ese evento.
+= keyDown | Es de .NET. En Java se llama `keyPressed`, y es solo al bajar la tecla.
+= RadioButton | Con los botones redondos solo puedes elegir **uno**: al marcar otro se quita el anterior.
+= TextBox | Es una caja para **escribir** texto.
+= Button | Es un botón: se pulsa, no guarda una elección.
+= ComboBox | Es una lista desplegable: se elige **una** cosa.
+= ListBox | Es una lista a la vista. Puede admitir varias, pero la descripción del libro es de otro elemento.
+= CheckBox | Las casillas cuadradas dejan marcar **varias** a la vez.
+= Se dispone de un resumen con todos los aspectos más importantes que se han desarrollado en la documentación previa | Un resumen de lo más importante es la **guía rápida**.
+= Se determinan una serie de detalles necesarios a la hora de realizar la instalación como pueden ser, entre otros, los diferentes aspectos que debe tener el software según el S.O que se utilice | Habla de instalar: eso es el **manual de instalación**.
+= Se determinan una serie de detalles necesarios a la hora de realizar la instalación como pueden ser: diferentes aspectos que deben tener el software según el S.O que utilice, etc. | Habla de instalar: eso es el **manual de instalación**.
+= Se determinan una serie de detalles necesarios a la hora de realizar la instalación como pueden ser, entre otros, los diferentes aspectos que debe tener el software según el sistema operativo que se utilice | Habla de instalar: eso es el **manual de instalación**.
+= Viene detallado el proceso de configuración de aquellos componentes que forman parte del sistema | Habla de configurar: eso es el **manual de configuración**.
+= Hace énfasis en la extensión y la cantidad de información disponible | Eso es la **guía de usuario**.
+= Es preciso indicar al usuario los diferentes pasos que se deben seguir para poder desarrollar un trabajo | Los pasos para hacer una tarea son el **manual de usuario**.
+= Los usuarios nuevos deben poder interactuar de forma efectiva con el sistema | Habla de los **nuevos**: eso es la facilidad de aprendizaje.
+= Cuando los usuarios ya han aprendido el funcionamiento básico del diseño | Habla de los que **ya saben** y van rápido: eso es la eficiencia.
+= Cuánto tarda un usuario en volver a utilizar la herramienta tras un largo periodo de tiempo sin haber utilizado el diseño | Habla de volver tras un tiempo: eso es ser **recordado**.
+= Cómo de agradable y sencillo le resulta al usuario realizar las tareas | Habla de si resulta **agradable**: eso es la satisfacción.
+= Cuantos errores comete un usuario a la hora de realizar una tarea o cómo de rápido se solucionan estos errores que han cometido | Habla de **errores**: eso es la eficacia.
+= Formato vectorial | Vectorial es una forma de guardar **dibujos**, no de presentar datos.
+= Formato tubular | Está cambiada una letra: es ta**b**ular, de tabla. «Tubular» viene de tubo.
+= Diseñar el layout | El *layout* es la distribución. Antes hay que saber **qué** datos vas a poner.
+= Modificación de la cabecera | La cabecera se retoca al final. Primero hay que elegir los datos.
+= Organización de los datos en el informe | Para organizarlos, antes tienes que haberlos elegido.
+= Hace que las páginas web sean más Intuitivas según su apariencia | Que sea intuitiva es de la **comprensibilidad**.
+= Hacer que la página web sean más intuitiva, según su apariencia | Que sea intuitiva es de la **comprensibilidad**.
+= Aumenta la compatibilidad con los agentes de usuario actuales con lo que se incorpore después | Seguir funcionando con lo de hoy y lo de mañana es la **robustez**.
+= Se basa en poder acceder a la funcionalidades, como por ejemplo más rapidez mediante combinación de letras de teclado | Usar el teclado para manejarla es la **operatividad**.
+= Presenta diferentes opciones para contenidos no textual para adaptarse a las diferentes necesidades de las personas | Dar otra versión de imágenes y sonidos es la **perceptibilidad**.
+= Aumento de los costes de asistencia y ayuda al usuario | Gastar **más** no es un beneficio. Si es fácil de usar, hay menos llamadas de ayuda.
+= Mantenimiento del nivel de satisfacción y comodidad del usuario | Casi: no se trata de mantenerla, sino de **aumentarla**.
+dis-07fc77be ~0 Los prototipos siguen haciendo falta: son las pruebas del diseño. ~2 Se revisa igual, aunque con menos sorpresas. ~3 Busca lo contrario: decidir una vez y no estar cambiando.
+dis-a76f15db ~2 Sirve para ver vídeos.
+dis-b2c966b9 ~0 Java es para hacer programas, no páginas. ~1 CSS pone el **aspecto**: colores y tamaños. ~3 SQL es para pedir datos a una base de datos.
+dis-c61b944b ~0 «Únicamente» la estropea: también dice colores, letras y botones. ~1 El servidor no tiene que ver con el aspecto. ~2 Las normas de código van en otro documento.
+dis-981d8a03 ~0 Puede llevar imágenes, pero es la página entera ya montada. ~2 No se programa con ella: se rellena. ~3 No es un programa, es un punto de partida.
+dis-2638c232 ~0 El `type` siempre es `text/css`. Lo de alternativa va en `rel`. ~1 Esa es la **normal**: le falta la palabra *alternate*. ~3 El `type` siempre es `text/css`. Lo de alternativa va en `rel`.
+dis-ac1e1c56 ~0 `font-style` es para la **cursiva**. ~1 No existe: es *font*, fuente. ~2 No existe. *Type* es tipo y suena bien, pero en CSS se dice *family*.
+dis-7e08d616 ~0 Pone un **borde** alrededor, no cambia la letra. ~2 Es de bordes, no de letra. ~3 Pone un **borde** alrededor, no cambia la letra.
+dis-5052dc5e ~0 `color` cambia el de las **letras**. ~2 También funciona de verdad. El test quiere el nombre completo; mira el aviso de abajo. ~3 `bg-color` no existe en CSS.
+dis-dc22e45f ~0 AAC comprime **quitando** parte del sonido, y te pedían sin pérdida. ~2 WAV no pierde nada, pero tampoco **comprime**: ocupa muchísimo. ~3 MP3 comprime **quitando** parte del sonido, y te pedían sin pérdida.
+dis-9d252ff0 ~1 GIMP trabaja sobre la propia imagen, y necesita un añadido para abrir RAW. ~2 Paint es muy básico: cambia la imagen original y no abre RAW. ~3 Puede hacerlo con ayuda de Camera Raw, pero el pensado para eso es Lightroom.
+dis-6830f4ad ~0 Detener hace lo contrario: lo calla. ~2 Con Evento el sonido va por su cuenta desde que algo lo dispara. ~3 Inicio lo hace sonar una vez, si no sonaba ya.
+dis-27fc4cf5 ~2 Es de vídeo también, pero para **efectos especiales**, no para montar.
+dis-adcfe5ac ~1 HTML5 es el actual. ~2 CSS3 es el actual. ~3 JavaScript está más vivo que nunca.
+dis-4ca20663 ~1 `.mouseover()` salta al **pasar** por encima, sin pulsar. ~2 `.hover()` salta al entrar y al salir el ratón, sin pulsar. ~3 `.keypress()` es de **teclado**.
+dis-cc0b58de ~3 Firebug era de **Firefox**, y servía para ver el código. ~1 Web Developer es de **Firefox**. ~2 Tidy es de **Firefox** y revisa el HTML.
+dis-2305f3c9 ~1 Tu respuesta tiene sentido, pero el test da otra; mira el aviso de abajo. ~3 Tu respuesta tiene sentido, pero el test da otra; mira el aviso de abajo.
+dis-f6df358e ~0 El nivel B no existe: solo hay A, AA y AAA. ~2 AA pide más cosas. Esta es tan básica que ya entra en el primer nivel. ~3 AAA es el más exigente. Esta es tan básica que ya entra en el primer nivel.
+dis-7a8d355c ~0 Nadie entra buscando la publicidad. ~1 Llevarían al visitante **fuera** de tu web. ~3 Son adorno, no información.
+dis-214d605a ~0 Molesta y tapa lo importante. ~2 Las columnas colocan el texto, pero no indican a dónde ir. ~3 Llaman la atención, pero no guían.
+dis-9ec5efe0 ~1 En ocio pasa lo contrario: imágenes y vídeos son lo que atrae. ~2 Echa a la gente. ~3 Es más propio de webs informativas o educativas.
+dis-8decdb68 ~0 Bien usados no hacen que nadie se vaya. ~1 Si no tardan en cargar, ayudan. ~2 Al revés: animan a seguir dentro de la web.
+dis-785ccf79 ~0 Puede ser precioso y que no encuentres nada. ~1 Distraen, no ayudan a buscar. ~2 Es de la conexión del usuario, no de tu web.
+dis-5ea303a8 ~0 Es una web de preguntas y respuestas de programación. ~1 Es para guardar archivos. ~3 Es para guardar código y sus versiones.
+dis-5ba60471 ~0 El texto se escribe aparte. El prototipo enseña cómo se **coloca** todo. ~1 Un prototipo aún no es la web real: no mide velocidad. ~2 Eso se prueba con la web ya hecha.
+dis-3d75d3d8 ~1 Al revés: ahorra tiempo. ~2 Eso sería un inconveniente. ~3 Al revés: muchas webs salen parecidas.
+dis-c2749cb8 ~0 El CSS no protege nada. ~2 Es cierto que el navegador la guarda, pero la ventaja **principal** es cambiarlo todo en un solo sitio. ~3 Al revés: sirve para que todas compartan el mismo.
+dis-ecc988f9 ~0 La `#` es para un **id**. Las clases llevan un punto. ~1 Falta el punto, y `bg-color` no existe. ~3 Falta el punto: buscaría una etiqueta llamada `<highlight>`.
+dis-5c4382e1 ~1 En `style` se escribe CSS, no el nombre de una clase. ~2 `name` es para los campos de un formulario. ~3 `id` es para un solo elemento, y se busca con `#`.
+dis-dbc6a150 ~1 *Border* es la línea del borde. ~2 No existe. ~3 *Padding* es el hueco de **dentro**. El margen es el de fuera.
+dis-8be27734 ~1 El aspecto no tiene que ver con la seguridad. ~2 No cambia la velocidad. ~3 Puede ahorrar algo, pero no es el motivo principal.
+dis-6bd36a9e ~0 Dreamweaver es para escribir páginas enteras. ~1 Tu respuesta tiene sentido, pero el test da otra; mira el aviso de abajo. ~2 Flash usaba su propio sistema, no CSS3.
+dis-71826a10 ~0 Ahí hay que dibujar **todos** los fotogramas, uno a uno. ~1 No es el nombre de una técnica: dice qué se mueve, no cómo. ~2 No es el nombre de una técnica: dice qué se mueve, no cómo.
+dis-f03280fb ~0 Está en Archivo, no en Herramientas. ~1 Exportar es **sacar**. Importar es meter. ~3 Está en Archivo, no en Editar.
+dis-77620d66 ~0 No enseña a programar. ~1 Habla del aspecto, no de tipos de archivo. ~2 No explica programas.
+dis-ace21367 ~1 HTTPS cifra la conexión. ~2 Las *cookies* guardan datos pequeños. ~3 JavaScript y **Java** solo se parecen en el nombre.
+dis-fd613b94 ~0 Es un editor: colorea el código, pero no lo revisa en marcha. ~1 Solo escribe texto. ~2 Es para documentos, no para código.
+dis-388ba3c5 ~0 `position` dice **dónde** se coloca. ~2 `margin` es el hueco de fuera. ~3 `float` la pone a un lado del texto.
+dis-7733b68c ~0 Son unas pocas letras: no se nota. Y además sería malo. ~1 Normalmente ni se ve. ~3 Funciona en todos los navegadores.
+dis-4c362146 ~0 El atractivo no dice si alguien puede usarla. ~2 Una imagen nítida no la hace accesible. ~3 Es deseable, pero no es el punto que da el libro.
+dis-0cb1e350 ~0 Accesible no significa más bonita. ~1 No tiene que ver con el tráfico. ~3 El beneficio del que hablan es para las **personas**.
+dis-36055188 ~0 La velocidad depende de otras cosas. ~1 Puede ayudar, pero te preguntan por accesibilidad: quién puede **usarla**. ~2 Al revés: lo ordenan.
+dis-d9bd447e ~1 Lo hacen solo algunas, como los bancos o las tiendas. ~2 Lo hacen solo algunas. ~3 Lo hacen muy pocas.
+dis-4de49676 ~1 El servidor no nota si usas estándares. ~2 Las visitas dependen de muchas otras cosas. ~3 El atractivo lo pones tú con el diseño.
+dis-c6292c66 ~1 Distraen. ~2 Más texto es más difícil de recorrer. ~3 Con menos enlaces puede costar más llegar.
+dis-67bf1095 ~0 Una letra bonita no trae visitas por sí sola. ~1 Cambia **cómo** se ve el texto, no lo que dice. ~3 Influye muy poco.
+dis-3e5d7863 ~0 HTML pone la estructura. ~2 PHP trabaja en el servidor, no reacciona a tus clics. ~3 CSS pone el aspecto.
+dis-dcaee0b7 ~0 IMAP es para **leer correo**. ~2 FTP es para subir archivos. ~3 SMTP es para **enviar correo**.
+dis-0cb7f893 ~0 `color` a secas es el de las **letras**. ~1 `border-style` es el **tipo** de línea: continua, de puntos… ~2 `border` es la forma abreviada, con grosor, tipo y color juntos.
+dis-ab547708 ~0 También pinta el borde. El test quiere el orden habitual; mira el aviso de abajo. ~1 También pinta el borde, pero dando un rodeo de tres líneas. ~3 Falta `solid`: sin el tipo de línea, el borde **no se ve**.
+dis-05df5883 ~0 `border-color` solo admite un color, no el grosor. ~1 `border-width` solo admite el grosor, no el color. ~3 La `#` es para un **id**. Las clases llevan un punto.
+dis-9e358be7 ~0 Al revés: hasta puedes venderla. ~1 Eso es el **copyright** normal. ~3 Es gratis.
+dis-8d64787b ~1 La resolución solo cambia el tamaño. ~2 Al revés: muchas cosas dejarían de ir. ~3 Es para páginas antiguas.
+dis-b6d7e578 ~0 `.append()` **añade** al final, no cambia lo que hay. ~1 `.val()` es para el valor de un campo de formulario.
+dis-e89e9f72 ~0 Con él se revisa el código, y el libro la incluye. Te pedían la que **no**. ~2 El libro la incluye. Te pedían la que **no**. ~3 El libro la incluye. Te pedían la que **no**.
+dis-ea5da030 ~0 El adorno distrae y hace la página más lenta. ~1 Cuesta leerlo. ~2 Es justo lo que hace que la gente se vaya.
+dis-3869e84a ~1 La coherencia visual la da la **guía de estilo**. ~2 La velocidad depende de otras cosas. ~3 Puede ahorrar, pero lo importante es que siga funcionando con los años.
+dis-adb5ba8e ~0 Eso no sería un problema, y además suele costar más. ~1 Eso no sería un problema, y el servidor no lo nota. ~3 Eso no sería un problema.
+dis-675ad6da << dis-5052dc5e
+dis-675ad6da ~2 `bg-color` no existe en CSS. ~3 También funciona de verdad. El test quiere el nombre completo; mira el aviso de abajo.
+dis-1ad699b8 << dis-cc0b58de
+dis-24cb6a3f ~0 Los colores sí se incluyen siempre. Te pedían lo que **no**. ~1 Los espacios sí se incluyen. Te pedían lo que **no**. ~3 La letra sí se incluye. Te pedían lo que **no**.
+dis-8d397710 ~0 Las imágenes comunican mucho: no hay que evitarlas. ~2 Al azar no hay armonía. ~3 Cansa y nadie lo lee.
+dis-49f754c3 ~1 Tiene que ir bien en **todos**. ~2 Muchas animaciones la hacen lenta. ~3 La calidad sí importa.
+dis-3d0c70cb ~0 Al azar suelen chocar entre sí. ~1 Cansan la vista. ~3 No hace falta quedarse sin color.
+dis-f5831db9 ~0 Las imágenes ayudan a entender. ~1 Las tablas son para datos con filas y columnas, no para todo. ~3 Un bloque enorme de texto no se lee.
+dis-170e7093 ~0 `bg-color` no existe en CSS. ~2 `color` cambia el de las **letras**. ~3 También funciona de verdad. El test quiere el nombre completo; mira el aviso de abajo.
+dis-d6bf6dad ~0 `size` no existe a solas en CSS. ~1 `text-size` no existe: es *font*, fuente. ~3 `font` es la forma abreviada, y necesita al menos el tamaño **y** la letra.
+dis-118537d4 ~0 Falta el punto: buscaría una etiqueta llamada `<big-text>`. ~1 Los dos puntos son para estados, como `:hover`. ~2 La `#` es para un **id**.
+dis-f9d08f43 ~0 La externa pierde: el estilo escrito en la propia etiqueta está más cerca y manda. ~1 No se mezclan: gana uno. ~3 La regla es la misma en todos.
+dis-860366fd ~1 Edge es de Adobe, para crear animaciones. ~2 Hype es un programa de Mac para animar. ~3 Wallaby es de **Adobe**, y convierte los `.fla`, no los `.swf`.
+dis-1298dd97 ~0 Hype es para crear animaciones, no convierte. ~1 Swiffy es de **Google**, y convierte los `.swf`. ~2 Sencha es para crear animaciones.
+dis-5c573bd6 ~0 No es un tipo de interpolación. ~1 Esa mueve el **mismo** objeto de un sitio a otro. ~3 No es la que cambia un objeto por otro.
+dis-e201c1a1 ~0 `src` dice dónde está el archivo. ~1 `controls` enseña los botones. ~2 `loop` lo repite al acabar.
+dis-1a7c453b ~0 Internet Explorer sí lo admitía. Te pedían el que **no**. ~1 Edge lo llevaba integrado. Te pedían el que **no**. ~3 Chrome lo llevaba integrado. Te pedían el que **no**.
+dis-d5d95391 ~0 Tu respuesta tiene sentido, pero el test da otra; mira el aviso de abajo.
+dis-7460fbdb ~0 A es el más **bajo**. ~1 El nivel B no existe. ~3 AA es el de en medio.
+dis-9b6f3c3c ~0 AAA pide la versión **extendida**. La normal ya entra antes. ~1 El nivel B no existe. ~2 En A basta con una alternativa. La audiodescripción se exige en el siguiente.
+dis-7ea731e0 ~0 Es del nivel A. ~1 Es del nivel A. ~2 Es del nivel A.
+dis-50de2247 ~0 La ISO hace normas de todo tipo, no de la web. ~1 WAI es la propia iniciativa. Preguntan quién la **dirige**. ~2 El IEEE es de ingeniería: el wifi, por ejemplo.
+dis-9c77b737 ~1 No tiene que ver con cuántas fotos pones. ~2 El HTML no diseña. ~3 Las visitas dependen de otras cosas.
+dis-4c815340 ~0 Hay que probar igual. ~1 La velocidad depende de otras cosas. ~3 La estética es cosa del CSS.
+dis-deecf2f6 ~0 Si dicen cosas distintas solo puede ganar una. ~1 La regla es la misma en todos. ~3 El test se queda con la interna, que está en la propia página, más cerca.
+dis-20e03b37 ~0 HTML5 es justo lo que lo **sustituyó**. ~1 Java es otra tecnología. ~2 CSS3 pone el aspecto y no es un añadido.
+dis-88baac10 ~0 Leer los textos no dice si la gente sabe usarla. ~1 Que sea bonita no dice si es fácil de usar. ~2 El servidor no tiene que ver con las personas.
+dis-8d1a84fb ~0 Al revés: ahorra tiempo. ~1 Al revés: los hace iguales. ~3 Suele mejorarla.
+dis-e8aa1fad ~1 Con un solo color cuesta distinguir. ~2 Los neutros no son el problema: lo es que se confundan con el fondo. ~3 Cálido o frío da igual si no contrasta.
+dis-ae06849a ~0 La `#` es para un **id**. ~1 Los dos puntos son para estados, como `:hover`. ~3 Sin el punto buscaría una etiqueta con ese nombre.
+dis-88e6800f ~0 La alternativa solo se usa si el usuario la elige. ~1 Muchas veces funciona, pero no siempre. El test quiere la que gana siempre. ~2 Sí se puede.
+dis-88e0f61a ~0 Otra hoja más no la hace más rápida. ~1 Son más archivos, no menos. ~3 Puede ayudar (por ejemplo, letra grande), pero la razón general es dar a elegir.
+dis-8ddd6455 ~2 Es de pago. ~3 Es de pago, y es para dibujo vectorial. ~1 Es de pago, y es para dibujo vectorial.
+dis-8b7c0f76 ~1 Java necesitaba un añadido y ya no se usa en páginas.
+dis-1fb2f359 ~1 *Console* enseña mensajes y errores. ~2 *Elements* enseña el HTML y el CSS. ~3 *Network* es red: lo que se descarga.
+dis-63ffb224 ~0 No existe. ~1 No existe. ~3 `load` espera también a las imágenes, y lo que se usa con el documento es `ready`, listo.
+dis-dbdd15e0 ~0 Es de Internet Explorer, y mira la accesibilidad.
+dis-b09b141f ~1 Sí es parte. Te pedían el que **no**. ~2 Sí es parte. Te pedían el que **no**. ~3 Sí es parte. Te pedían el que **no**.
+dis-72d65de7 ~0 No hace falta que lleven imagen. ~1 De nada sirve si llevan a otro sitio. ~2 Las mayúsculas cuestan más de leer.
+dis-26c2b816 ~1 El tráfico depende de otras cosas. ~2 No cambia el número de enlaces. ~3 El servidor no lo nota.
+dis-809de3e8 ~0 Si todo mide igual, nada destaca. ~1 Si todo es igual, no sabes por dónde empezar. ~3 No va de cuántas letras usas.
+dis-f6b80205 ~0 El contenido lo pones tú, y lo dinámico necesita programación. ~1 Las plantillas llevan CSS. ~3 No está hecha para eso.
+dis-93da2d4e ~0 Eso sería un inconveniente. ~1 Al revés: es para quien no sabe programar. ~2 Al revés: ahorra tiempo.
+dis-bc63d7e7 ~0 Al revés: sirven para probar con usuarios antes. ~2 Un prototipo no es la web real. ~3 Al revés: cambiar un dibujo es barato.
+dis-022ad6da ~0 El color no cambia lo que ocupa. ~1 No es ese el motivo: es que se **lea**. ~3 No va de poner más color.
+dis-00839e0f ~0 No existe: se dice `color` a secas. ~1 No existe: se dice `color` a secas. ~3 No existe: se dice `color` a secas.
+dis-7f705091 ~0 Los colores sí se incluyen. Te pedían lo que **no**. ~2 Los espacios sí se incluyen. Te pedían lo que **no**. ~3 La letra sí se incluye. Te pedían lo que **no**.
+dis-25c6fbea ~1 Ahí solo haces el primero y el último, y el programa rellena el resto. ~2 Vectorial dice cómo está dibujado, no cómo se anima. ~3 No es la de ir uno a uno.
+dis-ae774590 ~0 Eso es `.html()` o `.text()`. ~1 Eso es `.addClass()`. ~2 Eso es `.toggle()`.
+dis-44b2c536 ~0 Eso es **Firebug**. ~1 Eso es **HTML Validator Tidy**. ~2 Eso es **Fangs**.
+dis-bbb4573e ~0 Operar es manejar, no decorar. ~1 No va de velocidad. ~2 No va de visitas.
+dis-87e08faf ~0 No va de cantidad. ~1 Al revés: que todas se parezcan. ~3 Nadie quiere peor calidad.
+dis-64ef6dcd ~0 Eso es la web terminada. ~1 No es una herramienta de vídeo. ~2 No es código, es una maqueta.
+dis-f7b792c0 ~0 Mueven cosas, no las ordenan. ~2 Muchas letras distintas dan desorden. ~3 El sonido no organiza nada.
+dis-88e67324 ~0 Eso es `src`. ~1 Eso es `loop`. ~3 Eso es `autoplay`.
+dis-8976e180 ~0 *Pause* suena bien, pero no existe en jQuery. ~2 No existe en jQuery.
+dis-3f8a4728 ~0 Es para hojas de estilo. ~2 Es para guardar datos. ~3 No existe esa extensión.
+dis-6fab27e3 ~0 El idioma del texto no depende del navegador. ~2 Los enlaces funcionan igual. ~3 No afecta a la velocidad.
+dis-57417362 ~1 El buscador no podía leer lo que había dentro de Flash. ~2 El buscador no ve los colores. ~3 Hace la página más lenta, y eso perjudica.
+dis-f2d0c6d3 ~0 Eso no sería un beneficio, y suele mejorarla. ~1 El CSS necesita un HTML al que vestir. ~3 No es lo principal: es separar lo que dice de cómo se ve.
+dis-4f0e33ad ~0 Esa etiqueta no existe. ~1 `<style>` es para escribir el CSS dentro, no para traerlo. ~2 Esa etiqueta no existe.
+dis-f79dc6a1 ~1 El enlace es `<a>`. ~2 La lista es `<ul>` u `<ol>`. ~3 La imagen es `<img>`.
+dis-b3e0d94f ~0 No cambia nada: ya era una hoja de estilo. ~2 Solo le pone un nombre. ~3 *Disabled* es desactivada, y `false` es no: la **activa**.
+dis-6f84e565 ~0 Es de pago, profesional. ~1 Es de pago y solo para Mac. ~3 Es de pago, de Adobe.
+dis-ee127842 ~1 La paleta dice los colores en general. ~2 Es toda la pantalla, no los enlaces. ~3 La tipografía es la letra en general.
+dis-8b0edb9d ~0 Lo enseña todo en negro. ~3 Es el Bloc de notas: lo enseña todo en negro. (No es Notepad**++**, que sí colorea.)
+dis-5e6e7223 ~0 «Solo» es lo contrario de accesible. ~1 «Solo» es lo contrario de accesible. ~2 Eso es rendimiento.
+dis-69e2c80f ~1 La gente no se va por falta de adornos. ~2 Poco texto no suele molestar. ~3 Puede cansar, pero lo que más echa es **esperar**.
+dis-5bd01527 ~1 La publicidad no ayuda a nadie a usarla. ~2 No tiene que ver con las capacidades de cada uno. ~3 Más bien se lo ponen difícil.
+dis-ba41b62b ~0 Son útiles para destacar, sin abusar. ~1 Demasiadas: con dos o tres basta. ~2 En pantalla cuestan de leer.
+dis-7b93b8fe ~1 `max-width` es el ancho **máximo**, un tope. ~2 No existe a solas en CSS. ~3 `height` es el **alto**.
+dis-caf331d4 ~0 `size` no existe a solas en CSS. ~1 `text-size` no existe: es *font*, fuente. ~2 `font` es la forma abreviada, y necesita más datos.
+dis-f86aa6ee ~0 Solo escribe: no sabe nada de tu guía. ~2 Un CMS maneja los **contenidos**. ~3 Solo enseña la página.
+dis-88736220 ~1 Enseña qué busca la gente en Google. ~2 Es para guardar datos y usuarios de aplicaciones. ~3 Cuenta **visitas**, no mide velocidad.
+dis-5417bc42 ~1 El buscador no ve colores. ~2 Tardan más en cargar, y eso perjudica. ~3 Solo desordenan.
+dis-37841368 ~0 No es uno de los cuatro. ~1 No es uno de los cuatro. ~3 No es uno de los cuatro.
+dis-f92304b4 ~0 Estorba. ~2 Coloca el texto, no ayuda a moverse. ~3 Distraen.
+dis-2914fe00 ~1 No es cuestión de cantidad, sino de que funcione. ~2 No es algo que se valide. ~3 No es cuestión de cantidad.
+dis-3bb456e2 ~0 Agrupa campos **dentro** del formulario. ~2 Es **un** campo, no el formulario entero. ~3 Es un botón.
+dis-eecf2fd8 ~0 Es el hueco entre las celdas de una tabla. ~1 *Margin* es el hueco de **fuera**. ~2 No existe.
+dis-1407d672 ~0 Es de vídeo. ~3 Es de audio.
+dis-d3b55fb5 ~0 La pregunta y las opciones no casan: es un fallo del test. Mira el aviso de abajo. ~1 La pregunta y las opciones no casan: es un fallo del test. Mira el aviso de abajo. ~3 La pregunta y las opciones no casan: es un fallo del test. Mira el aviso de abajo.
+dis-4cabfbfc ~0 Centrarla no ayuda a quien no la ve. ~1 El borde es solo aspecto. ~2 El color es solo aspecto.
+dis-5c0325e4 ~0 Cargan la página y distraen. ~1 Un muro de texto cansa. ~2 Son de lo que más molesta.
+dis-632829dc ~0 *Link* es enlace, pero esa etiqueta sirve para traer el **CSS**. ~1 No existe. ~3 `href` es el **atributo** donde va la dirección, no la etiqueta.
+dis-60d26f8b ~0 Ahí no hace falta ni nombrar al autor. ~2 Es lo contrario: todo prohibido salvo permiso. ~3 También deja, pero obliga a que tu versión tenga la **misma** licencia.
+dis-3c8e6792 ~0 GIF admite transparencia, pero todo o nada: los bordes quedan feos.
+dis-66ca108b ~0 En la práctica es el recomendable, pero la pregunta dice «como **mínimo**». Mira el aviso de abajo. ~1 El nivel B no existe. ~2 Es el más alto, no el mínimo.
+dis-92eaa8e7 ~1 Si fuera fácil, no se irían. ~2 No es un motivo para irse. ~3 No es un motivo para irse.
+dis-5b88033e ~0 Cada `<link>` admite **un** solo archivo. ~2 Sí se puede, y es muy normal. ~3 También se puede, pero es más lento. El test quiere la forma normal.
+dis-429d4497 ~0 «Solo» la estropea: también empleo, educación y sanidad. ~1 «Solo» la estropea: faltan educación y comercio. ~3 «Solo» la estropea: también empleo, sanidad y comercio.
+dis-861d8fd2 ~1 Un vídeo muy nítido puede no entenderse. ~2 El detalle no hace que se entienda mejor. ~3 Ayuda a algunos, pero la idea es que se entienda **a simple vista**.
+dis-a7295584 ~0 No va de dinero. ~2 No va de velocidad. ~3 No va de decorar.
+dis-befe57f9 ~0 Puede ayudar, pero no es el motivo. ~1 No se hace por las visitas. ~2 No se hace para gastar menos.
+dis-5ee7f946 ~0 Es para que una persona cuente sus cosas. ~1 Es para que la gente charle. ~2 Es para enseñar.
+dis-07949da1 ~0 *Add* es añadir: solo la pone. ~1 *Remove* es quitar: solo la quita. ~2 `.hasClass()` solo **pregunta** si la tiene.
+dis-83dc4f95 ~0 Dependen de una empresa: si las abandona, dejan de ir. ~1 Es el mejor ejemplo de lo contrario: Flash desapareció. ~2 Que sea bonita no la hace durar.
+dis-ad144db3 ~0 Simple no es sin imágenes. ~1 Sin nada visual no habría diseño. ~3 Es exagerar: basta con que sean pocos y con sentido.
+dis-a32246de ~0 WAV no pierde nada, pero tampoco **comprime**. ~1 MP3 sí **pierde** algo de sonido. ~3 AAC sí **pierde** algo de sonido.
+dis-8df37de2 ~1 Eso es **HTML Validator Tidy**. ~2 No toca la resolución. ~3 Eso es **Firebug**.
+dis-c082da74 ~0 No existe en HTML. ~1 Es la palabra completa, pero en HTML se abrevia: `src`. ~3 `href` es de los enlaces.
+dis-0162f877 ~0 El `type` siempre es `text/css`. Lo de alternativa va en `rel`. ~1 El `type` dice el tipo de archivo, `text/css`. ~3 Es casi igual, pero la palabra es *alternate*, y falta *stylesheet*.
+dis-fe45515c ~0 Al revés: es el que menos deja hacer. ~1 Suelen ser gratis. ~2 El autor siempre tiene derecho a que lo nombren.
+dis-5f5498b3 ~1 WordPad es para escribir textos. ~3 Paint es para dibujos muy sencillos.
+dis-8e299d4e ~0 No cambia la velocidad. ~2 Más bien al revés: menos colores y siempre los mismos. ~3 No sería un beneficio.
+dis-90fa11ef ~0 Es para escribir documentos. ~1 Es para subir archivos por FTP.
+dis-19628e8a ~1 No son 10. Son: perceptible, operable, comprensible y robusto. ~2 No son 7. Son: perceptible, operable, comprensible y robusto. ~3 14 eran las pautas de la versión **antigua**, la 1.0.
+dis-65605a70 ~0 Si solo hay audio, se pone una transcripción. ~2 Si solo hay imagen, no hay nada que subtitular. ~3 Es para quien no **ve**: una voz cuenta lo que pasa.
+dis-1ac677a1 ~1 No existe. ~2 Es la distancia entre **letras**. ~3 No existe.
+dis-a9184908 ~0 Otra hoja más no la hace más rápida. ~1 Eso se hace con *media queries*, sin otra hoja. ~3 En línea es dentro de la etiqueta: lo contrario de una hoja.
+dis-477cd624 ~0 CSS da el aspecto, y no es de **marcas**. ~1 JavaScript es de programación. ~3 PHP es de programación, en el servidor.
+dis-d7c2c242 ~0 El cuerpo es donde va el contenido. ~1 El pie va abajo: contacto, aviso legal… ~3 La cabecera va arriba, con el logotipo.
+dis-20790265 ~1 En la 3 el aspecto aún se ponía dentro del HTML. ~2 Muy pronto todavía. ~3 Cuando llegó HTML5, el CSS llevaba años.
+dis-cbaeffdc ~0 Con HTML solo, cada página iría a su aire. ~2 Guarda datos, no el aspecto. ~3 Solo escribe.
+dis-43b5fc29 ~0 Tu respuesta tiene sentido: casi todo el mundo la recomienda en pantalla. El test da otra; mira el aviso de abajo. ~1 *Display* es para títulos grandes. ~2 *Script* imita la letra a mano, y cansa.
+dis-116b1ff1 ~0 La saturación es si es **vivo** o apagado. ~1 El tono es **qué** color es: rojo, azul… ~3 El contraste es la diferencia entre **dos** colores.
+dis-a7f7a038 ~0 Es el grosor. Sí existe, y te pedían la que **no**. ~1 Es la cursiva. Sí existe, y te pedían la que **no**. ~3 Es el tipo de letra. Sí existe, y te pedían la que **no**.
+dis-c614c446 ~0 En la 2 las páginas eran casi solo texto. ~1 HTML5 llegó mucho después. ~3 En la 4 lo nuevo fue el CSS.
+dis-e3e8894c ~0 Son dos tipos de selector, y falta qué cambias. ~2 «Párrafo» es una etiqueta, no una parte de la regla. ~3 ID y clase son tipos de selector, y falta el valor.
+dis-896bf4b9 ~0 `:focus` es cuando está seleccionado, por ejemplo con el tabulador. ~1 `:active` es justo mientras lo pulsas. ~2 `:hover` es al pasar el ratón.
+dis-0f0b6c3d ~0 Sí es una ventaja. Te pedían la que **no**. ~1 Sí es una ventaja. Te pedían la que **no**. ~3 Sí es una ventaja. Te pedían la que **no**.
+dis-632ac8f2 ~0 `font-style` es la cursiva. ~2 No existe. ~3 `font-size` es el tamaño.
+dis-7a0191b8 ~0 No lo sustituyen: al final producen CSS. ~1 El navegador no los entiende: hay que convertirlos antes. ~2 Eso depende de cada uno. Lo que aportan son variables y funciones.
+dis-187c5273 ~0 No existe ese tipo. ~2 El identificador empieza por `#`. ~3 El de etiqueta va sin nada delante: `p`.
+dis-ff4bff9d ~0 Solo a las que tienen un `<span>` dentro del párrafo. ~1 Falta la cuarta, que también tiene un `<span>`. ~3 Falta la tercera, que también tiene un `<span>`.
+dis-cf1c0896 ~0 Reproducirlo solo es `autoplay`. *Preload* es cargarlo antes. ~2 Los botones son `controls`.
+dis-f63133cf ~0 RealPlayer usa sus propios formatos (`.ra`). ~2 Eso es **WMA**, el de Microsoft. ~3 Eso es **WAV**.
+dis-d62f6bcb ~0 MP4 es de vídeo. ~1 Flash no usaba OGG. ~2 Flash no usaba OGG.
+dis-4028c375 ~1 Es lo contrario: la vectorial está hecha con fórmulas y no se pixela. ~2 Flash trabajaba sobre todo con vectores. ~3 Se parece a `.ai`, de Illustrator, que es **vectorial**.
+dis-e28b6aef ~0 PNG no pierde nada, pero en una foto ocupa mucho más.
+dis-13ad5a1f ~0 El id es opcional. ~1 La clase es opcional. ~3 `reload` no existe aquí. Se parece a `preload`, que ya está.
+dis-141aa7d5 ~0 Sí cuenta: cuantos más puntos, más ocupa. Te pedían lo que **no**. ~2 Sí cuentan: más grande, más ocupa. Te pedían lo que **no**. ~3 Sí cuenta: más colores, más ocupa. Te pedían lo que **no**.
+dis-a32385b9 ~0 El `*` es **todo** lo que hay en la página. ~2 La `#` buscaría elementos con ese **id**. ~3 El punto buscaría **clases**, y está mal escrito.
+dis-b6c441f8 ~0 Es para guardar datos. ~2 Es para hojas de estilo. ~3 No existe esa extensión.
+dis-2b2fafbc ~0 Solo **muestra**, no alterna. ~1 Solo **oculta**, no alterna. ~2 Solo **oculta**, no alterna.
+dis-b5a63ff0 ~0 Notepad es el Bloc de notas, y Sublime Text un editor de texto. ~1 Visual Studio sí es avanzado, pero Notepad no. ~3 Son editores de texto que colorean el código, más sencillos.
+dis-7e679897 ~0 *Loop* es bucle: no toca el tamaño. ~1 No toca la velocidad. ~3 El volumen es otra cosa.
+dis-d549d0a1 ~0 Sí es un evento: pulsar. Te pedían el que **no**. ~1 Sí es un evento: terminar de cargar. Te pedían el que **no**. ~2 Sí es un evento: bajar una tecla. Te pedían el que **no**.
+dis-feae277f ~0 Hace normas para toda la web, no solo de usabilidad. ~3 No es una técnica: es una organización.
+dis-7899a5bb ~0 No son herramientas, son **normas**. ~1 Eso es el **W3C**, quien las escribe.
+dis-d9d8467f ~0 Está mezclado: la A sola es la menor. ~1 Está de mayor a menor. ~2 No hay cuatro Aes, y falta el AA y el AAA.
+dis-edee68c1 ~1 Tu respuesta tiene sentido, pero el test da otra; mira el aviso de abajo. ~2 Sí es de comprensibilidad. Te pedían la que **no**. ~3 Sí es de comprensibilidad. Te pedían la que **no**.
+dis-fbb7af34 ~0 No se programa con ella. ~2 No mide el código, deja verlo y cambiarlo. ~3 El W3C no la hizo, ni es una norma.
+dis-65da1b0b ~0 Al revés: el contraste es lo que ayuda a leer. ~1 Dos colores brillantes juntos pueden no leerse. ~3 Se pueden usar, pero bien combinados.
+dis-2c64b056 ~1 Sí forma parte. Te pedían la que **no**. ~2 Sí forma parte. Te pedían la que **no**. ~3 Sí forma parte. Te pedían la que **no**.
+dis-2df29d60 ~0 Llaman la atención, pero no la hacen fácil. ~1 En pantalla cuesta más leerla. ~2 Cuestan de leer.
+dis-dd488613 ~0 Dispersa es repartida sin orden. ~1 Hace que no se lea bien. ~2 Es lo contrario de ayudar.
+dis-94703c3c ~1 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también. ~3 Es cierta, pero las otras también.
+dis-6f15b3a0 ~1 Ayudan, no son un problema. ~2 Ayudan, no son un problema. ~3 Ayudan a leer, no son un problema.
+dis-99c6ca60 ~1 Estructural es otro nombre de la caja **blanca**. ~3 No existe: se dice negra.
+dis-3fbc3820 ~1 Es un documento aparte, no un cartelito. ~2 Es un servicio de **personas** que ayudan por teléfono o correo. ~3 No existe con ese nombre.
+dis-a9b6f648 ~0 Es verdadera, y te pedían la **falsa**. ~1 Es verdadera, y te pedían la **falsa**. ~3 Es verdadera, y te pedían la **falsa**.
+dis-a6600ed8 ~0 Es verdadera, y te pedían la **falsa**. ~1 Es verdadera, y te pedían la **falsa**. ~2 Es verdadera, y te pedían la **falsa**.
+dis-b5626a4c ~1 No existe ese tipo en el libro.
+dis-e9282b26 ~1 Homogeneidad es que las cosas parecidas se vean iguales. ~2 El foco es el punto que más llama la atención. ~3 Es que se note qué va con qué, juntándolo.
+dis-12be8773 ~0 El primero es *tabular*, de tabla, no esquemático. ~1 El árbol no es una de las dos del libro: es la matriz. ~3 Ninguna de las dos es del libro.
+dis-55ee2a41 ~1 Sí es un beneficio. Te pedían el que **no**. ~2 Sí es un beneficio. Te pedían el que **no**. ~3 Sí es un beneficio. Te pedían el que **no**.
+dis-ce3ddd0c ~0 No existe. Se escucha un *event*, un evento. ~1 No existe. Se escucha un *event*, un evento. ~2 Suena lógico, pero el paquete se llama por lo que se escucha: *event*.
+dis-b8d42d92 ~0 El test la da como del botón. Te pedían la que **no**. ~1 Es el texto del botón. Te pedían la que **no**. ~2 Dice si se puede pulsar. Te pedían la que **no**.
+dis-0b0335f4 ~1 *Key* es tecla: escucha el **teclado**. ~2 *Focus* escucha cuándo un elemento queda seleccionado. ~3 Salta también con el teclado, y te dicen «únicamente» con el ratón. Mira el aviso de abajo.
+dis-680c835b ~1 *Set* es poner, no obtener. Y sin nada entre paréntesis no sabría qué nombre. ~2 *Set* es poner: ese **cambia** el nombre. ~3 Sí hay una correcta: la que empieza por *get*, obtener.
+dis-531b40d1 ~1 Falta lo más importante: el cuerpo, con los datos. ~2 Sobran: el título va en la cabecera. Son tres. ~3 Sobra el título: va en la cabecera.
+dis-76fe67be ~1 *Get* es obtener: lee un dato. ~2 *Get* es obtener: lee un dato. ~3 Lleva `class`: es la clase **entera**.
+dis-bc84314d ~3 El *layout* es la distribución. Antes hay que saber **qué** vas a poner.
+dis-9722b23c ~1 Sentencias y decisiones son partes del **código**: eso es caja blanca. ~2 Las condiciones son del **código**: eso es caja blanca. ~3 Los caminos son del **código**: eso es caja blanca.
+dis-1e22b62f ~0 Vectorial es para dibujos. ~2 Está cambiada una letra: es ta**b**ular, de tabla.
+dis-de603c79 ~0 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+dis-e44e8288 ~1 El *handler* es el código que responde. El *listener* es el que está atento. ~2 La acción es el **evento**. El *listener* la espera. ~3 Un componente es un botón o una caja, algo que se ve.
+dis-c0ae896a ~1 Es de otra pauta, la de los errores, no de letras y colores. ~2 Es de las etiquetas del formulario, no de letras y colores. ~3 Todo en mayúsculas se lee **peor**, y parece que gritas.
+dis-50c737e5 ~0 El primero no es un paso, y el mecanismo es **a**síncrono. ~2 Es **a**síncrono, y falta implementar la interfaz.
+dis-fa67433c ~1 *Get* es obtener: solo la lee. ~2 Le falta un dato entre los paréntesis: qué edad poner. ~3 No tiene que ver con la edad: lleva el nombre de la clase.
+dis-e2667ba7 ~1 Eso es `NuGet.config`. ~2 Casi: no lleva la configuración, sino los **metadatos** (nombre, versión, autor). ~3 La licencia es solo uno de los datos que lleva.
+dis-ebd7d2b0 ~1 Crear el paquete es lo **último**, no lo primero. ~2 Casi: no sale un `.zip`, sino un `.nupkg`. ~3 Lo primero es crear el **proyecto**.
+dis-0ee88034 ~1 Unitaria es probar una pieza sola. A menudo es de caja blanca, pero no es el otro nombre. ~2 Automatizada es **quién** la hace, no qué se mira. ~3 De comportamiento es la caja **negra**.
+dis-0822f00f ~1 No tiene que ver con la edad: lleva el nombre de la clase. ~2 *Get* es obtener: solo la lee. ~3 Le falta un dato entre los paréntesis: qué edad poner.
+dis-952cb64e ~1 `.exe` es un programa de **Windows**. ~2 Se parece a `.dll`, de Windows, y está mal escrita. ~3 `.java` es el código que escribes, sin compilar.
+dis-e787a64b ~1 Si no sabes qué va a pasar, es difícil de usar. ~2 Complicada es lo contrario de fácil. ~3 Es que no se rompa. Es bueno, pero no la hace más **fácil**.
+dis-cd7b76b3 ~0 Al revés: pone orden. ~1 Puede limitarlo, pero no es para eso. ~2 Al revés: sirve para poder cambiar sin miedo.
+dis-e03afd88 ~1 Sí es una ventaja. Te pedían la **errónea**. ~2 Sí es una ventaja. Te pedían la **errónea**. ~3 Sí es una ventaja. Te pedían la **errónea**.
+dis-c892e139 ~0 Es de las cajas de texto: cuántas veces puedes deshacer. ~1 No es una de las propiedades del libro. ~3 Es de las **casillas**: si está marcada.
+dis-bbf4a005 ~1 *Pressed* es pulsada: salta al **bajar** la tecla. ~2 *Released* es soltada: salta solo al **levantar** el dedo. ~3 *Mouse* es ratón, no teclado.
+dis-e0b0ebd7 ~3 Al usuario no se le enseña el **código fuente**: esa coletilla la estropea.
+dis-8d141047 ~0 Está al revés: «automática» es la que hace el programa sola. ~3 Sí existen, y se usan muchísimo.
+dis-7129877b ~1 Justo lo contrario: se hace para usarlo muchas veces. ~2 Está hecho para juntarse con otros. ~3 Reutilizarlo es su razón de ser.
+dis-229ba235 ~1 No cambia formatos: **escribe** manuales de ayuda. ~2 SandCastle es otra herramienta distinta. ~3 Los formatos están mal: un vídeo o un CSS no son archivos de ayuda.
+dis-1eea797a ~1 No busca errores, escribe comentarios. ~2 Al revés: la crea. ~3 Casi: genera **XML**, no HTML.
+dis-0f669b15 ~0 *Major* es el cambio grande y va primero. ~1 *Minor* va justo detrás de *major*. ~2 *Major* es el cambio grande y va primero.
+dis-e38bff8a ~0 Eso es documentación **técnica**, para programadores. ~2 Casi igual: el libro dice «algunas», no «todas». Mira el aviso de abajo.
+dis-49a86a64 ~0 Eso es la de **integración**. ~2 Eso es la **alfa**. Aquí decide el cliente. ~3 Eso es la **unitaria**.
+dis-d476f7dc ~0 Eso es de **usabilidad**. ~1 Eso es la de **integración**. ~2 No es quién la hace, sino que prueba una pieza sola.
+dis-2b96abcd ~0 Sí es uno de los puntos. Te pedían el que **no**. ~1 Sí es uno de los puntos. Te pedían el que **no**. ~3 Sí es uno de los puntos. Te pedían el que **no**.
+dis-a7a0e6ca ~0 Eso es el documento de requisitos. ~1 Eso le interesa al usuario, no al técnico. ~3 Eso es el **manual de usuario**.
+dis-ca6c9fa3 ~1 Eso es de **usabilidad**. ~2 Eso es la **unitaria**: cada pieza sola. ~3 Eso es la de **sistema**.
+dis-ea53154a ~1 No es una de las propiedades del libro. ~2 Es de las **casillas**: si está marcada.
+dis-818ae6d8 ~1 Colocar las cosas es solo una parte. Lo importante es **comunicarse** con el ordenador. ~2 Es lo que se ve en la pantalla, no las piezas del ordenador.
+dis-1ab403b0 ~1 Público es quién puede usarla, no cuántos valores tiene. ~2 Varios valores es la **indexada**. ~3 Privado es quién puede usarla, no cuántos valores tiene.
+dis-239b7158 ~1 Se usan, pero las otras también. ~2 Se usan, pero los otros también. ~3 Se usan, pero los otros también.
+dis-89d1b513 ~0 Es cierto (color, tamaño…), pero las otras también. ~1 Es cierto, pero las otras también. ~2 Es cierto (que lo pulsen), pero las otras también.
+dis-b21b21c4 ~0 No va de dentro o fuera, sino de **cuándo** ocurre. ~1 No es un término de eventos. ~2 Síncrono sería quedarse parado esperando el clic. El programa sigue con lo suyo.
+dis-d18dfdde ~0 Es cierto: ventanas e iconos. Pero las otras también. ~1 Es cierto: escribir órdenes. Pero las otras también. ~2 Es cierto: la pantalla táctil. Pero las otras también.
+dis-816fbc98 ~1 El peso no es uno de ellos, y es **homo**geneidad: que las cosas parecidas se vean iguales. ~2 Es **homo**geneidad, no hetero, y falta las relaciones. ~3 Casi: es **homo**geneidad, no hetero.
+dis-874e3205 ~2 Se enreda: las complejas también se hacen con fórmulas, no solo uniendo otras. ~3 También sirve para las simples.
+dis-8df8ad18 ~1 Los datos van en el **cuerpo**. ~3 Los totales van en el **pie**.
+dis-4d7f129a ~0 El test la da como de CheckBox. Te pedían la que **no**. ~1 Dice si está marcada. Sí es de CheckBox, y te pedían la que **no**. ~2 El test la da como de CheckBox. Te pedían la que **no**.
+dis-2a9d96ae ~0 Eso es **control y libertad del usuario**: poder deshacer. ~1 Eso es **relación con el mundo real**: hablar claro. ~3 Eso es **consistencia**: llamar siempre igual a lo mismo.
+dis-d987abf0 ~1 Es correcta, y te pedían la **incorrecta**. ~2 Es correcta, y te pedían la **incorrecta**. ~3 Es correcta, y te pedían la **incorrecta**.
+dis-3f0ff832 ~1 Eclipse es para **programar**, no para informes. ~2 Visual Studio es para **programar**, no para informes. ~3 Los dos son para **programar**.
+dis-aab8dd40 ~1 `.fla` es el archivo de trabajo de Flash. De MXML sale un `.swf`. ~2 La raíz es `Application`. `DataGrid` es una tabla que va dentro.
+dis-9538665f ~1 Eso es el **manejador** (*handler*), no el *sender*. ~2 Eso es la propagación, el burbujeo.
+dis-d81aff49 ~1 Falta la otra posibilidad: también **uno**. ~3 En la práctica es lo normal, pero el test pide «uno **o algunos**». Mira el aviso de abajo.
+dis-ea26a13d ~0 Es lo que significa de verdad código abierto. El test da otra; mira el aviso de abajo. ~1 Es la más completa, y en otro test es la buena. Mira el aviso de abajo. ~3 No limita los lenguajes.
+dis-9c87dfe4 ~0 Con él se **describen** elementos gráficos, pero él es el lenguaje. ~1 El IDE es Visual Studio, el programa donde lo escribes. ~2 Es demasiado vaga: la L de XAML es de *Language*, lenguaje.
+dis-522c0ce6 ~0 Dice si está marcada. Sí es de CheckBox, y te pedían la que **no**. ~1 El test la da como de CheckBox. Te pedían la que **no**. ~2 El test la da como de CheckBox. Te pedían la que **no**.
+# --- segunda mitad ---
+= Cabecera | La cabecera va arriba del todo: logotipo y título.
+= La cabecera | La cabecera va arriba del todo: logotipo y título.
+= Cuerpo de página | El cuerpo es la zona central, donde está el contenido.
+= Cuerpo de web | El cuerpo es la zona central, donde está el contenido.
+= Cuerpo | El cuerpo es la parte del medio, con el contenido.
+= Pie de página | El pie va abajo del todo: contacto, aviso legal…
+= Pie | El pie va al final, con resúmenes y totales.
+= Sistemas de navegación | Es el menú: lo que usas para ir de una página a otra.
+= Sistema de navegación | Es el menú: lo que usas para ir de una página a otra.
+= Sistemas de cabecera | No existe con ese nombre: es cabecera a secas, y ahí va el logotipo.
+= Sistema de cabecera | No existe con ese nombre: es cabecera a secas, y ahí va el logotipo.
+= alt | `alt` es el **texto alternativo**: lo que se lee si la imagen no se ve.
+= src | `src` es la **dirección**: dónde está el archivo.
+= usemap | `usemap` lleva el **nombre del mapa** de zonas pulsables de la imagen.
+= type | `type` dice el tipo de archivo, y no es un atributo de `<img>`.
+= IsEnabled | *Enabled* es activado: dice si se **puede** pulsar.
+= IsClicked | No existe: suena a «se ha pulsado», pero lo que cuenta es si está **marcada**.
+= IsReleased | No existe: *released* es soltado, y aquí importa si está **marcada**.
+= IsSelected | *Selected* es seleccionado y suena bien, pero en las casillas se dice *checked*, marcada.
+= mouseClicked | *Clicked* es pulsar y soltar el botón del ratón.
+= mousePressed | *Pressed* es bajar el botón del ratón.
+= mouseReleased | *Released* es soltar el botón del ratón.
+= Intuitiva | Sí es un principio: que se entienda sola. Te pedían lo que **no**.
+= Predecible | Sí es un principio: que haga lo que esperas. Te pedían lo que **no**.
+= Clara | Sí es un principio: que se entienda bien. Te pedían lo que **no**.
+= HeldDesk | Se parece a *Help Desk*, el servicio de **personas** que atienden dudas.
+= HelpTools | No es el nombre de nada: suena a «herramientas de ayuda».
+= Ficheros de ayuda | Son documentos aparte, no el cartelito que sale con el ratón.
+= HelpNDoc | Sí genera ayuda: sirve para escribir manuales.
+= SandCastle | SandCastle crea **páginas de ayuda** a partir de los comentarios del código.
+= DocFinger | No es ninguna herramienta conocida: está de relleno.
+= Pruebas de caja oscura | No existe con ese nombre: se dice **negra**.
+= Pruebas de caja oculta | No existe con ese nombre.
+= Pruebas estructurales | Estructural es otro nombre de la caja **blanca**: mira el código por dentro.
+= Pruebas de simulaciones | Es de las que aparecen en el libro.
+= Cobertura de condiciones | Las condiciones son del **código**: eso es caja blanca.
+= Cobertura de caminos | Los caminos son del **código**: eso es caja blanca.
+= Manual rápido | No es el nombre de ninguno de los documentos.
+= Guía de administración | Es para quien **administra** el sistema: usuarios, permisos, copias.
+= Guía de mantenimiento | Es para quien **arregla** y pone al día el programa.
+= Manual técnico | Es para **programadores**, y es largo y detallado.
+= Guía de usuario | La guía de usuario **explica las funciones** con más extensión.
+= Guía rápida | La guía rápida es el **resumen** de la documentación anterior.
+= Directa | Directa es la que se **cuenta**: hay 5 enlaces rotos.
+= Indirecta | Indirecta es la que se **calcula**: un porcentaje, por ejemplo.
+= SVG | SVG es un **dibujo** hecho con fórmulas, no una foto de píxeles.
+= $("*") | El `*` es **todo** lo que hay en la página.
+= Tiene como función desplazar los elementos | Desplazar es *sliding*.
+= Determinar la opacidad del elemento | Fijar la opacidad es `fadeTo()`: solo un punto concreto.
+= Desvanecimiento de los elementos | Desvanecer es *fading*.
+= Ocultará un elemento con opacidad gradual (hasta llegar a 0) | Ocultar poco a poco es `fadeOut()`: *out* es fuera.
+= Mostrará el elemento con una opacidad gradual (hasta llegar a 1) | Mostrar poco a poco es `fadeIn()`: *in* es dentro.
+= Al igual que el evento toggle(), este evento alternará entre aparecer y desvanecer el elemento según hagamos clic sobre él | Alternar es `fadeToggle()`.
+= WA, Web Accesibility | Le falta la última palabra, *Initiative*: iniciativa.
+= IWT, Iniciativa de web para todos | Esas siglas no existen: están inventadas.
+= Es una etiqueta perteneciente al lenguaje XML | No es una etiqueta: es un **lenguaje** entero.
+= Es una etiquta perteneciente al lenguaje xml | No es una etiqueta: es un **lenguaje** entero.
+= Es una parte del lenguaje web responsive | *Responsive* es adaptarse a la pantalla, y se hace con CSS.
+= Es un analizador sintáctico web | Un analizador **revisa** el código. XHTML es el lenguaje.
+= Es un lenguaje de programación para desarrollar web | No se programa con él: es un programa ya hecho para publicar contenidos.
+= Es un lenguaje de programación para desarrollar webs | No se programa con él: es un programa ya hecho para publicar contenidos.
+= Es una parte de la web donde colocamos nuestro CSS | El CSS va en su propio archivo, no en un CMS.
+= Es un servidor web para la transferencia de archivos | Eso suena a un servidor FTP, el de subir archivos.
+= Se basa en poder acceder a las funcionalidades como, por ejemplo, más rapidez mediante combinación de letras de teclado | Usar el teclado para manejarla es la **operatividad**.
+= Falso | Es verdad lo que dice la frase.
+dis-916c4f63 ~0 Sí es importante, y no es el texto que se ve. ~2 El texto que se ve es otra propiedad (`Content` o `Text`). `Name` es el nombre para el código. ~3 El motivo es bueno, pero justo por eso **sí** es importante.
+dis-de37c45f ~0 La usabilidad hace cómodo el programa, no cura. ~2 El código no cambia: es cosa del programador. ~3 Al revés: si es cómoda, la gente vuelve.
+dis-a1b72439 ~1 Suelen ser **pequeñas**. ~2 Se quedan hasta que contestas, no se cierran solas. ~3 Lo normal es lo contrario: hasta que no contestas, no puedes tocar la principal.
+dis-133b3ca5 ~0 Un dibujo detrás del texto hace que no se lea. ~1 Debe entenderlo cualquiera, no un grupo concreto. ~3 Todo en mayúsculas se lee peor, y parece que gritas.
+dis-a2d77483 ~2 Eso es la **cabecera**. ~3 Eso es el **pie**.
+dis-7674f2dd ~1 «Valores» no: lo que se hereda son **propiedades**. ~2 Faltan los eventos y los métodos. ~3 Faltan las propiedades, y no son métodos abstractos.
+dis-c00bd409 ~0 Es cierto, pero los otros también. ~1 Es cierto, pero los otros también. ~2 Es cierto, pero los otros también.
+dis-2dcb4f02 ~0 Los «elementos definitivos» no existen. ~1 No hay «elementos fijos», y SVG es de dibujo, no de audio. ~3 Los «moleculares» no existen: están de broma.
+dis-c8d9646e ~0 Eso no sería una ventaja, y suele dar **más** calidad: la pieza ya está probada. ~1 Casi: se reutiliza el **software**, no los aparatos. ~2 Al revés: es más fácil cambiar una pieza que todo.
+dis-573d91c3 ~1 Python es otro lenguaje. XUL se escribe parecido a XML. ~2 No es de IBM, es de **Mozilla**, los de Firefox.
+dis-17eb6022 ~0 Eso lo hace `printStackTrace()`: imprime todo el recorrido del fallo. ~1 Habla de archivos, no de errores. ~3 Habla de carpetas (`getParent()`), no de errores.
+dis-a31939a0 ~0 *Cancel* es cancelar, y se cancela con Esc, no borrando. ~1 Con Enter se **acepta**: esa es `IsDefault`. ~3 Es la de borrar hacia atrás, no la de cancelar.
+dis-e20d1e89 ~1 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+dis-6af7706d ~2 Tiene sentido: son también técnicas de caja negra. El test da otra; mira el aviso de abajo.
+dis-af53aeb4 ~0 Habla de tenerlo listo para el cliente: eso es la de **aceptación**. ~1 Con el desarrollador delante es la **alfa**. ~2 Mirar si cumple lo pedido son las **funcionales**.
+dis-66ca36fd ~0 El libro la nombra. Te pedían la que **no**. ~1 Sí es una prueba. Te pedían la que **no**. ~2 Sí es una prueba. Te pedían la que **no**.
+dis-422cf336 ~0 Simular mucha carga de trabajo es otra prueba, no la de seguridad. ~1 Ella misma lo dice: habla del **uso de recursos**. ~2 Mirar si cumple lo pedido son las **funcionales**.
+dis-0e06d093 ~0 También verifica el origen: quién lo hizo. ~1 También garantiza que es auténtico. ~2 Se firma el componente, no un documento.
+dis-3555b3ae ~0 No va solo de lo visual, sino de lo más importante. ~1 Al revés: recoge lo **más** imprescindible. ~2 Un desglose es **detallar**. Una guía rápida resume.
+dis-feef7adc ~0 Es cierto, pero las otras también. ~1 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también.
+dis-28f1088d ~0 Está justo al revés. ~1 Las liberadas (las definitivas) son las **pares**. ~2 Las beta (de prueba) son las **impares**.
+dis-878c8211 ~0 No hay pruebas «físicas» de programas. ~1 Sí hay una correcta: se puede. ~2 La beta la hacen los usuarios al final. No tiene que ver.
+dis-fc284f8c ~1 Es otro nombre real de la caja blanca, tu respuesta tiene sentido. El test quiere el oficial; mira el aviso de abajo.
+dis-65dbde7f ~0 Cada métrica es de un tipo. Contar errores es directa. ~2 El porcentaje se **calcula**. Aquí solo se cuentan los errores 404.
+dis-4754ebf6 ~0 Mirar si cumple lo pedido son las **funcionales**. ~1 Habla de tenerlo listo para el cliente: eso es la de **aceptación**. ~2 Muchos usuarios a la vez es probar la **carga** del sistema.
+dis-0bf93495 ~0 Sí genera ayuda. Te pedían la que **no**. ~1 Sí genera ayuda. Te pedían la que **no**. ~2 Sí genera documentación. Te pedían la que **no**.
+dis-adeb3e81 << dis-0bf93495
+dis-535ec2d9 ~0 Al revés: el gestionado va **cerrado**, para que no lo cambien. ~1 Eso lo hace la **firma** de componentes. ~2 «Únicamente» la estropea: sirve para entregar aplicaciones enteras.
+dis-ad6e032d ~0 No existe con ese nombre.
+dis-c82f4ed9 ~1 No existe así: sería «de uso de recursos», y mide memoria y procesador.
+dis-f042e327 ~1 Colocar las cosas es solo una parte. Lo importante es **comunicarse** con el ordenador. ~2 Es lo que se ve en la pantalla, no las piezas del ordenador.
+dis-47464a7d ~1 Público es quién puede usarla, no cuántos valores tiene. ~2 Varios valores es la **indexada**. ~3 Privado es quién puede usarla, no cuántos valores tiene.
+dis-841bd099 ~1 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+dis-945bf14d ~0 No va de dentro o fuera, sino de **cuándo** ocurre. ~1 No es un término de eventos. ~2 Síncrono sería quedarse parado esperando el clic. El programa sigue con lo suyo.
+dis-0c85e1ee ~0 Es cierto: ventanas e iconos. Pero las otras también. ~1 Es cierto: escribir órdenes. Pero las otras también. ~2 Es cierto: la pantalla táctil. Pero las otras también.
+dis-2a31c6c0 ~1 El peso no es uno de ellos, y es **homo**geneidad: que las cosas parecidas se vean iguales. ~2 Es **homo**geneidad, no hetero, y faltan las relaciones. ~3 Casi: es **homo**geneidad, no hetero.
+dis-fb7e5ec7 ~1 También sirve para las complejas. ~3 También sirve para las simples.
+dis-49307a3e ~1 Los datos van en el **cuerpo**. ~3 Los totales van en el **pie**.
+dis-7a4b24a3 ~0 Gastar **más** no es un beneficio. Si es fácil de usar, hay menos llamadas de ayuda. ~2 El código no cambia: es cosa del programador.
+dis-8e7af6c0 ~0 Es **control y libertad del usuario**: poder salir de un error. ~1 Es **control y libertad del usuario**: poder dar marcha atrás. ~2 Es **relación con el mundo real**: hablar claro.
+dis-53f495ca ~1 Falta la otra posibilidad: también **uno**. ~3 En la práctica es lo normal, pero el test pide «uno **o varios**». Mira el aviso de abajo.
+dis-ff4b8ed4 ~0 Es verdad, pero está incompleta: falta que es libre y gratuito. ~2 En otro test es la buena, pero aquí falta lo del código. Mira el aviso de abajo. ~3 No limita los lenguajes.
+dis-7f0df3b4 ~0 Sí es importante, y no es el texto que se ve. ~2 El texto que se ve es otra propiedad (`Content` o `Text`). ~3 El motivo es bueno, pero justo por eso **sí** es importante.
+dis-fa0f38b9 ~1 Suelen ser **pequeñas**. ~2 Se quedan hasta que contestas, no se cierran solas. ~3 Lo normal es lo contrario: hasta que no contestas, no puedes tocar la principal.
+dis-27000a5d ~0 Un dibujo detrás del texto hace que no se lea. ~1 Debe entenderlo cualquiera, no un grupo concreto. ~3 Todo en mayúsculas se lee peor, y parece que gritas.
+dis-ccaa98f6 ~1 «Valores» no: lo que se hereda son **propiedades**. ~2 Faltan las propiedades y los eventos. ~3 Faltan los eventos y los métodos.
+dis-76fa7287 ~0 No existen con ese nombre. ~1 No hay «elementos fijos», y SVG es de dibujo, no de audio. ~3 No existen: están de broma.
+dis-d26dcdd8 ~1 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+dis-0b3365d7 ~3 Tiene sentido: otra pregunta casi igual da esa. Mira el aviso de abajo.
+dis-0765fa3c << dis-0b3365d7
+dis-157ea00d ~0 Eso es la de **aceptación**. ~1 Con el desarrollador delante es la **alfa**. ~2 Las funcionales miran si cumple lo pedido, no quién lo prueba.
+dis-e841e155 ~0 Ver cómo se comporta con mucha carga es otra prueba. ~1 Son las de **uso de recursos**. ~2 Son las **funcionales**.
+dis-586cb7db ~0 No va solo de lo visual. ~1 Es corta, pero no le falta lo importante. ~2 Un desglose es **detallar**. Una guía rápida resume.
+dis-34460475 ~0 Sí se puede: basta con mirar qué entra y qué sale de las piezas juntas. ~1 Sí hay una correcta: se puede. ~2 La beta la hacen los usuarios al final. No tiene que ver.
+dis-f6036b81 ~0 Mirar si cumple lo pedido son las **funcionales**. ~1 Eso es la de **aceptación**. ~2 Meter mucha carga es otra prueba.
+dis-31c88630 ~0 No existe con ese nombre. ~1 En la alfa el desarrollador **sí** está delante. ~2 Manual es que la hace una persona a mano. No dice dónde.
+dis-682659ee ~0 Es cierto, pero las otras también. ~1 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también.
+dis-518afc86 ~0 La frase suena a guía rápida, es la trampa. Mira el aviso de abajo.
+dis-191cf463 << dis-518afc86
+dis-77aaf6ee ~0 Es verdad, pero falta la mitad: también el origen. ~1 Es verdad, pero falta la mitad: también que es auténtico. ~2 Se firma el componente, no un documento.
+dis-e1abcb34 ~2 Aquí te hablan de **cantidad**. El porcentaje sería indirecta.
+dis-a7a6f0a2 ~2 Cada métrica es de un tipo. El porcentaje se calcula: indirecta.
+dis-88544649 ~0 Está justo al revés. ~1 Las beta (de prueba) son las **impares**. ~3 Las liberadas (las definitivas) son las **pares**.
+dis-50b805ac ~0 Al revés: el gestionado va **cerrado**, para que no lo cambien. ~1 Eso lo hace la **firma** de componentes. ~2 Es para entregar la aplicación entera, no solo arreglos.
+dis-919307ee ~0 Eso son las **unitarias**: cada pieza sola. ~2 Eso son las de **aceptación**. ~3 Eso son las **funcionales**.
+dis-ece496db ~0 Busca los fallos **nuevos**, los que trae un cambio. ~2 Eso son las de **seguridad**. ~3 Eso son las de **rendimiento**.
+dis-268bc55d << dis-3f0ff832
+dis-2ba7ffcb << dis-d81aff49
+dis-538ec705 ~0 Llevarlo al límite es probar el **sistema**, no la alfa. ~1 Eso es la de **aceptación**. ~2 Eso es la **beta**: sin el desarrollador delante.
+dis-de97e720 ~1 No ibas mal: es la explicación de «directa», no otra respuesta. Mira el aviso de abajo. ~3 El porcentaje se **calcula**: sería indirecta.
+dis-f3ad486d ~1 Lleva `class`: es la clase **entera**. ~2 *Get* es obtener: lee un dato. ~3 *Get* es obtener: lee un dato.
+dis-7eb166ad << dis-fa67433c
+dis-5bc1b41e << dis-fa67433c
+dis-f4350670 ~1 *Set* es poner, no obtener. Y sin nada entre paréntesis no sabría qué nombre. ~2 *Set* es poner: ese **cambia** el nombre. ~3 Sí hay una correcta: la que empieza por *get*, obtener.
+dis-6249ae90 << dis-952cb64e
+dis-5747a5c9 ~0 Casi: genera **XML**, no HTML. ~2 Al revés: la crea. ~3 No busca errores, escribe comentarios.
+dis-4f6a9ffc ~0 Es buena práctica: así se adapta a cada pantalla. Te pedían la que **no**. ~1 Es buena práctica. Te pedían la que **no**. ~3 Es buena práctica: coloca los botones en fila. Te pedían la que **no**.
+dis-9bad31f3 ~0 Es lo que se ve en la pantalla, no las piezas del ordenador. ~2 Es lo de fuera, lo que ve el usuario, no lo de dentro. ~3 No se programa con ella: se usa.
+dis-1b521283 ~0 Es lo que se ve en la pantalla, no las piezas del ordenador. ~1 Es lo de fuera, lo que ve el usuario, no el código. ~3 No se programa con ella: se usa.
+dis-b4c344c3 ~1 La cabecera se retoca al final. Primero hay que elegir los datos.
+dis-ac5776a7 ~0 La cabecera lleva el título y datos de presentación. ~3 La portada solo presenta: no lleva datos.
+dis-a20a3299 ~0 Eso es el **evento**. El *listener* es quien lo está esperando. ~1 Un componente es un botón o una caja, algo que se ve. ~3 No se ve: es código que está a la escucha.
+dis-a1b19163 ~0 Gastar **más** no es un beneficio. ~2 Al revés: lo hace más sencillo. ~3 Gastar más no es un beneficio.
+dis-05dec639 ~0 Usa esos comentarios para montar la ayuda, pero no los escribe. ~1 Es para escribir manuales a mano.
+dis-98c5ba65 ~0 Es una biblioteca de código ya compilada. ~1 Es el **paquete** ya hecho. Los metadatos van en otro archivo. ~3 Guarda ajustes, no los datos del paquete.
+dis-b5a92c7b ~0 Es una rejilla con filas y columnas: se adapta sola. ~1 Pone las cosas en fila, una tras otra. ~2 Las pega a los bordes: arriba, abajo o a los lados.
+dis-51764b57 ~2 No es uno de los tipos: son directa e indirecta.
+dis-ebd637bb ~0 El pie va al final, con totales. ~3 Un anexo es material extra, y va al final.
+dis-e9d90f5c ~0 La funcional mira si hace lo pedido. ~2 Provoca un fallo para ver si sabe levantarse. ~3 Mide si responde rápido.
+dis-1938c628 ~0 Es lo que se ve **dentro**, por ejemplo el texto de un botón. ~1 Es el texto escrito. ~3 Es el aspecto: colores, letra…
+dis-c1955a59 ~0 Mete muchísimos datos, no busca que falle a propósito.
+dis-4157e58f ~0 Es poder deshacer y salir cuando te equivocas. ~1 Es evitar que te equivoques, por ejemplo preguntando antes de borrar. ~3 Es llamar siempre igual a lo mismo.
+dis-34834379 ~0 Es el programa ya hecho, listo para abrir. ~1 Es **un** proyecto suelto. La solución agrupa varios. ~3 Es una biblioteca ya compilada.
+dis-b71c5d30 ~0 Es para quien **administra** el sistema: usuarios, permisos, copias.
+dis-37e25c46 ~0 Eso son las de **uso de recursos**. ~1 Eso son las **unitarias**. ~3 Eso se busca antes, en las unitarias. Aquí decide el cliente.
+dis-d2a19aae ~0 Ha hecho el programa: aquí tiene que opinar quien lo pidió. ~1 Es un programa, no puede decir si le vale. ~3 Solo traduce el código.
+dis-62e80736 ~0 Todavía no hay nada terminado que enseñar al cliente. ~1 Falta mucho: antes van la integración y el sistema. ~3 Aún no hay programa que probar.
+dis-22a4e501 ~0 Eso son las **funcionales**. ~1 Eso se ve con las **unitarias**. ~3 Eso son las **unitarias**.
+dis-c137e572 ~0 Eso son las **unitarias**. ~1 Es solo una parte. Aquí se prueba el sistema entero. ~3 Mirar el código es **caja blanca**.
+dis-f2d89b8d ~0 Hasta que no se juntan las piezas no hay sistema que probar. ~1 Aún no hay programa. ~3 Al revés: la aceptación es lo último.
+dis-53b13d01 ~0 «Párrafo» es una etiqueta, no una parte de la regla. ~1 Son dos tipos de selector, y falta qué cambias. ~2 ID y clase son tipos de selector, y falta el valor.
+dis-3b74ea63 ~1 La tipografía son las **letras**, no las imágenes. ~2 Al revés: con una o dos basta. ~3 Sí lo es: deja respirar al texto.
+dis-9e8985da ~0 `<p>` es un párrafo de texto. ~1 No existe: se parece a `<table>`, la tabla. ~3 `<span>` es para un trocito **dentro** de un texto.
+dis-1e5c5e74 ~0 La tercera no tiene ningún `<a>`. ~1 Solo a las que tienen un `<a>` dentro del párrafo. ~2 La tercera no tiene ningún `<a>`.
+dis-4b990373 << dis-1e5c5e74
+dis-8e88e905 ~0 En la segunda, el `<a>` está pegado al `<p>`. El `*` pide que haya **algo en medio**. ~1 Solo donde hay un `<a>` con algo en medio. ~2 La tercera no tiene `<a>`, y en la segunda no hay nada en medio.
+dis-7dbe430a ~0 Es para escribir texto. ~1 Es CSS ya hecho para dar aspecto. ~2 Es para escribir código.
+dis-6936c742 ~0 Pesan muy poco. ~2 Sí lo es: uno mal elegido confunde. ~3 Al revés: ahorran texto.
+dis-769954eb ~0 Sí es importante: uno mal elegido confunde. ~2 Pesan muy poco. ~3 Al revés: ahorran texto.
+dis-596a58db ~1 El blanco y el negro salen de los otros, no son de base. ~2 El amarillo sale de mezclar rojo y verde. ~3 El blanco sale de los tres juntos. Falta el rojo.
+dis-811df70c ~0 Salta al **bajar** el botón del ratón. ~1 Es un solo clic. ~2 No existe: es *double*, doble, abreviado `dbl`.
+dis-9e8190a6 ~0 Es un solo clic. ~2 Salta al **bajar** el botón del ratón. ~3 No existe: es *double*, doble, abreviado `dbl`.
+dis-a891162f ~1 La clase es opcional. ~2 `reload` no existe aquí. Se parece a `preload`, que ya está. ~3 El id es opcional.
+dis-d3338e73 ~0 Es cierto, pero las otras también. ~1 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+dis-542ff19a ~0 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+dis-fcf92961 << dis-542ff19a
+dis-7a0e435e ~0 `<script>` trae programas, no cambia letras. ~1 Al revés: es lo que permite usarlo. ~3 Ahí no hay ningún bucle.
+dis-e0e477d2 ~0 No es una igualdad: `ready` es una orden y va fuera del paréntesis. ~1 *Finish* es terminar. Lo que se espera es *ready*, listo. ~2 El orden está mal: `ready` va justo detrás del documento.
+dis-3dc93684 ~0 Sí cuenta: más colores, más ocupa. Te pedían lo que **no**. ~1 Sí cuenta: cuantos más puntos, más ocupa. Te pedían lo que **no**. ~3 Sí cuentan: más grande, más ocupa. Te pedían lo que **no**.
+dis-369cbdd2 ~0 Sí cuenta: cuantos más puntos, más ocupa. Te pedían lo que **no**. ~1 Sí cuentan: más grande, más ocupa. Te pedían lo que **no**. ~2 Sí cuenta: más colores, más ocupa. Te pedían lo que **no**.
+dis-ec3be4b2 ~0 Sobran los vectores: son una forma de guardar dibujos. ~1 Falta la tipografía, las letras. ~2 Es solo una de las tres cosas.
+dis-c0a607aa ~1 Sí es de la imagen: el texto alternativo. Te pedían el que **no**. ~2 Sí es de la imagen: el nombre del mapa. Te pedían el que **no**. ~3 Sí es de la imagen: su dirección. Te pedían el que **no**.
+dis-07c2feb0 << dis-c0a607aa
+dis-f2e8348e ~1 El punto busca **clases**, y está mal escrito. ~2 La `#` busca elementos con ese **id**. ~3 El `*` es **todo** lo que hay en la página.
+dis-bffbc525 ~0 Flash trabajaba sobre todo con vectores. ~1 Es lo contrario: la vectorial está hecha con fórmulas y no se pixela. ~3 `.ai` es de Illustrator, que es **vectorial**.
+dis-7f88eccf ~0 La clase va con un punto: `.nombre`. ~1 El id va con `#`. ~2 Todo se elige con `*`.
+dis-a2e90ee6 ~0 `.layout()` no existe en jQuery. ~1 `.modify()` no existe en jQuery. ~2 *Style* es estilo y suena bien, pero en jQuery se llama `.css()`.
+dis-788bb81a ~0 `.layout()` no existe en jQuery. ~1 *Style* es estilo y suena bien, pero en jQuery se llama `.css()`. ~2 `.manipulate()` no existe en jQuery.
+dis-2433b773 ~0 Los niveles van con letras. Los números eran las prioridades de la versión antigua. ~1 Se usa la letra **A**, no la B. ~3 Falta el primero, A, y AAAA no existe.
+dis-f2e1721f ~1 No se programa con ella. ~2 No mide el código, deja verlo y cambiarlo. ~3 El W3C no la hizo, ni es una norma.
+dis-a44cce7c ~1 Hace normas para toda la web, no solo de usabilidad. ~2 No es una técnica: es una organización.
+dis-897cd634 ~0 Sí conviene. Te pedían lo que **no**. ~1 Sí conviene. Te pedían lo que **no**. ~2 Sí conviene. Te pedían lo que **no**.
+dis-574b35d2 ~0 Consistente y fiable es la **robustez**. ~1 Una buena semántica, que se entienda, es la **comprensibilidad**.
+dis-b2f82a1e ~3 Dar otra versión de imágenes y sonidos es la **perceptibilidad**.
+dis-b32387e8 ~0 Sí es de usabilidad. Te pedían el que **no**. ~1 Sí es de usabilidad. Te pedían el que **no**. ~2 Sí es de usabilidad. Te pedían el que **no**.
+dis-fa9d6983 ~0 Solo la perceptibilidad es una de las cuatro. ~1 Las tres son buenas, pero falta la perceptibilidad. ~3 El cifrado y la visualidad no son de accesibilidad.
+dis-9750f2bc ~0 Ese nivel es de **accesibilidad**. Amigable es que guste y sea cómoda. ~1 Es para los **usuarios**, no para quien la hace. ~3 Al revés: es lo que más importa.
+dis-afd2dde7 ~0 Sí es un tipo: el que entra sin cuenta. Te pedían el que **no**. ~1 Sí es un tipo: el que manda en la web. Te pedían el que **no**. ~3 Sí es un tipo: el que tiene cuenta. Te pedían el que **no**.
+dis-c5cee3bc ~3 Seguir funcionando con lo de hoy y lo de mañana es la **robustez**.
+dis-085b4f22 ~0 La percepción es lo que haces **tú** al mirar, no un elemento. ~1 Es el esquema de páginas, no algo que se ve en el diseño. ~3 Es una zona de la página, no un elemento visual.
+dis-a6995a5a ~1 Eso es un **comentario**: una nota que el navegador ignora. ~2 Da prioridad a una regla, no trae archivos. ~3 Sí se puede, y es lo más normal.
+dis-b7c3ad6f ~0 `color-font` no existe: es `color` a secas. ~1 `background` pinta el **fondo**, no las letras. ~3 `font` a secas necesita también el tipo de letra. Para el tamaño es `font-size`.
+dis-a0de29c2 ~0 Los iconos **sí** son elementos gráficos. ~2 Es el menú, para moverse por la web. ~3 Es la letra del texto.
+dis-2edbf38c ~0 Eso es `:focus`. ~1 Dice **cuándo** cambia, no qué color pones. ~2 Eso es `:active`, justo mientras pulsas.
+dis-6867b2c2 ~1 Mostrar lo oculto es `.show()`. ~2 Los del ratón son `click`, `hover`… El callback se llama cuando algo **acaba**.
+dis-086d1213 ~0 Se parece mucho: `usemap` lleva el **nombre** del mapa. El que solo dice «es un mapa», dentro de un enlace, es otro.
+dis-53525f46 << dis-086d1213
+dis-f18116be ~0 Sí las permite, es su punto fuerte. ~1 Es **sin** pérdida: se ve igual que el original. ~2 Es **sin** pérdida: se ve igual que el original.
+dis-30d9ab1e ~1 En la 2 las páginas eran casi solo texto. ~2 En la 1 solo había texto y enlaces.
+dis-7a4c5e4c ~1 MP4 es de vídeo, y aquí buscan los de **sonido**. ~2 No existe: se parece a WAV o a WMA.
+dis-7313420c ~0 En la 3 el aspecto aún se ponía dentro del HTML. ~1 Muy pronto todavía.
+dis-7d48bf94 ~1 JPEG va bien en fotos, pero ensucia los bordes de un dibujo hecho por ordenador.
+dis-f71d421d ~1 Es otro nombre del mapa de bits: al ampliar se ven los cuadraditos. ~2 Está hecho de puntos: al ampliar se ven los cuadraditos. ~3 Es otro nombre del mapa de bits: al ampliar se ven los cuadraditos.
+dis-897e55fd ~0 Tiene sentido, tampoco pierde. El test pregunta por otra clase de imagen; mira el aviso de abajo. ~3 Al quedarse en 256 colores, una foto se estropea.
+dis-32be4ea5 ~1 `text-decoration` es para subrayar o tachar. ~2 `text-size` no existe. ~3 `text-style` no existe.
+dis-1e88424c ~0 `text-decoration` es para subrayar o tachar. ~1 `text-size` no existe. ~2 `text-style` no existe.
+dis-0c6772d3 ~0 Falta una palabra: es `list-style-type`. ~1 Falta decir que es de la lista. ~2 Tiene las palabras cambiadas de orden.
+dis-d4ba2f53 ~0 Con los paréntesis vacíos **lee** el HTML, no lo pone. ~1 `.val()` es para el valor de un campo de formulario. ~3 `.text()` es para texto, sin etiquetas.
+dis-1f1ac5a6 ~0 Sí es una pauta. Te pedían lo que **no**. ~1 Sí es una pauta. Te pedían lo que **no**. ~3 Sí es una pauta. Te pedían lo que **no**.
+dis-2800061d ~1 El consorcio es el **W3C**, quien las escribe.
+dis-2c3fc9ba ~1 Al revés: su trabajo es unir un evento a unos elementos.
+dis-cc36fab6 ~0 Perceptible es que se pueda ver u oír. Los formularios se **manejan**.
+dis-76ac3dfe ~0 El tercero también: es un `<p>` pegado a su `<div>`. ~1 El segundo no: tiene un `<span>` en medio. ~2 Sí hay dos con el `<p>` pegado al `<div>`.
+dis-c5e39591 ~0 `:active` es justo mientras lo pulsas. ~2 Suena bien, pero no existe: es `:hover`. ~3 No existe en CSS.
+dis-22a313fb ~0 Tu respuesta es código correcto de verdad. El test da otra; mira el aviso de abajo. ~1 Un solo `=` **guarda** un 0, no compara. ~3 Los dos puntos son de **Python**.
+dis-ecdda819 ~0 No solo el primero: jQuery coge **todos**. ~2 El punto es de **clase**. El id va con `#`. ~3 El punto es de clase, y coge todos, no solo el primero.
+dis-e025d475 ~1 Manipular es cambiarla. Aquí se trata de poder **entrar**. ~2 Es solo una parte. Accesible es para **todos** y todo. ~3 No va del navegador, sino de la web.
+dis-a43e200f << dis-425ebe21
+dis-2b81617b ~0 El espacio coge **todos** los de dentro, también los nietos. ~1 La coma es «los dos»: artículos **y** párrafos. ~3 El `+` es el que va justo **después**, no dentro.
+dis-7374734d ~0 El selector va fuera de las llaves, y se usan dos puntos. ~1 El selector va fuera de las llaves. ~3 Se usan dos puntos, no el igual.
+dis-3d425a83 ~0 JSON es una forma de escribir datos, no un lenguaje con librerías. ~2 No es otro lenguaje: es JavaScript ya escrito para ahorrarte trabajo.
+dis-88818672 ~0 No va de cantidad. ~2 Eso es más bien usabilidad. Accesible es que **todos** puedan entrar. ~3 Es buena idea, pero es solo un detalle.
+dis-32d880c4 ~0 Es **inter**nacional, y de organizaciones. ~2 No decide qué se publica: hace normas técnicas. ~3 No son leyes, ni es un texto: es una organización.
+dis-91cf129a ~0 Eso es la distribución o *layout*. ~2 Son las zonas: cabecera, cuerpo y pie.
+dis-727157c5 ~0 Al revés: que se llegue a todo en pocos clics. ~1 Un menú enorme confunde.
+dis-e3d7c75b ~1 Hay muchas que ayudan, pero ninguna lo asegura al 100 %. ~2 Hay muchas que ayudan, pero ninguna lo asegura al 100 %. ~3 Hay muchas que ayudan, pero ninguna lo asegura al 100 %.
+dis-0a3d408c ~0 `background-color` pinta el **fondo**, y además está mal escrito. ~1 `background` pinta el **fondo**, no las letras. ~3 `font` es para el tipo y el tamaño, no el color.
+dis-85a2963a ~0 Cambiaría un párrafo dentro del título, no ese texto. ~1 El `*` lo cambiaría **todo**. ~2 Cambiaría todos los párrafos, y te piden **solo** ese texto.
+dis-d234b4ab ~0 Es el **tamaño**, y está mal escrito: sería `font-size`. ~2 No es una propiedad: sirve para traer una letra de fuera. ~3 Es **qué** letra usas.
+dis-dc0fd6a4 ~0 *Mask* es máscara. Es *Markup*, marcas. ~2 Es *Text*, texto, no *Type*. ~3 Es *Hyper*: el hipertexto es el texto con enlaces.
+dis-818624b0 ~0 La `#` busca un **id**, y es una clase. ~1 Cambiaría **todos** los títulos. ~2 La `#` busca un **id**, y es una clase.
+dis-c18b8124 ~0 Lo va cargando antes, no enseña botones. ~3 Lo pone en marcha solo, no enseña botones.
+dis-bce2255c ~0 Busca por un atributo, como `[type]`. ~1 Es el `*`: lo coge todo. ~3 Busca **una** clase, con un punto.
+dis-8244dde9 ~0 Sin `#` ni punto buscaría **etiquetas** con ese nombre. ~1 También funciona, pero en otro orden. Mira el aviso de abajo. ~2 Son dos id: falta la clase, que lleva punto.
+dis-c-01 ~0 Al revés: hay a quien le marean o no puede leer. ~2 Unas pocas ayudan; demasiadas estorban. ~3 El buscador no premia las animaciones.
+dis-c-02 ~1 El amarillo es `#FFFF00`: rojo y verde a tope. ~2 El azul es `#0000FF`: va en el último par. ~3 El rojo es `#FF0000`: va en el primer par.
+dis-c-03 ~0 El magenta es rojo y **azul**. ~1 El cian es verde y **azul**. ~3 Para el blanco hacen falta los **tres**.
+dis-c-04 ~0 Con solo dos valores no habría tonos intermedios. ~1 Eso es un porcentaje. ~3 Se cuenta de 16 en 16: después del 9 van las letras A a F.
+dis-c-05 ~1 Es la cursiva. Sí existe, y te pedían la que **no**. ~2 Es el tipo de letra. Sí existe, y te pedían la que **no**. ~3 Es el grosor. Sí existe, y te pedían la que **no**.
+dis-c-06 ~0 Eso son las **redes**. ~1 Eso es la potencia del ordenador. ~3 Son las piezas. Aquí importa la **persona** que lo usa.
+dis-c-07 ~0 Para tenerla en internet hace falta un *hosting*. ~1 Eso es el SEO. ~2 Para eso está el validador del W3C.
+dis-c-08 ~0 Es para escribir código. ~1 Es para retocar imágenes. ~2 Es CSS ya hecho para dar aspecto.
+dis-c-09 ~0 Etiquetas tiene de sobra: es de lo que está hecho. ~1 Texto sí tiene. ~2 Atributos sí tiene, como `src` o `href`.
+dis-c-10 ~0 De esas, solo Apple estaba. ~1 Microsoft iba por su cuenta con Internet Explorer. ~3 Ninguna de las tres estaba.
+dis-c-11 ~0 En la 3 el aspecto aún se ponía dentro del HTML. ~1 Muy pronto todavía. ~2 Cuando llegó HTML5, el CSS llevaba años.
+dis-c-12 ~0 Eso es un mapa de los de calles. ~2 Eso va en la **guía de estilo**. ~3 Eso son las estadísticas.
+dis-c-13 ~0 No se publica: es una maqueta. ~1 El mapa hace falta igual, y va antes. ~3 Sirve para **hacer** esas pruebas, no las quita.
+dis-c-14 ~0 Las capas (`div`) son lo que se usó **después**. ~2 Los *frames* existieron, pero no se dejaron por rápidos. ~3 No se hacía la página entera con imágenes.
+dis-c-15 ~0 Sin tocarla sería igual que otras mil webs. ~2 Da igual lo que cueste. ~3 Se queda corto: hay que ajustarlo todo a lo que se pidió.
+dis-c-16 ~1 Los `<` y `>` son de **HTML**. ~2 En CSS se usan llaves y dos puntos. ~3 El selector no va entre corchetes, y faltan las llaves.
+dis-c-17 ~0 No avisa de nada: por eso cuesta encontrar el fallo. ~2 Solo se salta esa línea. ~3 No toca el resto de la web.
+dis-c-18 ~0 La clase lleva un **punto**. ~1 El universal es el `*`. ~3 El de etiqueta va sin nada delante.
+dis-c-19 ~0 Eso es `:link`. ~1 Eso es `:active`. ~3 Eso es `:visited`.
+dis-c-20 ~1 `@import` va dentro de `<style>` o del CSS, no usa `<link>`. ~2 En línea va dentro de la etiqueta, con `style="…"`. ~3 El interno va escrito en la página, dentro de `<style>`.
+dis-c-21 ~0 No existe. ~1 *Override* es anular y suena bien, pero no existe en CSS. ~3 *Priority* es prioridad y suena bien, pero no existe en CSS.
+dis-c-22 ~0 WAVE mira la **accesibilidad**. ~1 Es de Google, y mide velocidad y otras cosas. ~2 Sirve para mirar el código, no da un informe oficial.
+dis-c-23 ~0 Se leen en ese orden, pero cascada habla de **quién gana**. ~1 Eso es la ventaja del CSS externo. ~3 Eso es la **herencia**.
+dis-c-24 ~0 También es un *framework* CSS, pero menos conocido. ~1 Hoy se usa muchísimo, pero el libro da otro. ~2 También es un *framework* CSS, pero menos usado.
+dis-c-25 ~0 Eso es el resultado final, no una pieza. ~1 Es un trozo de código con nombre, no un selector. ~3 Eso es una **variable**.
+dis-c-26 ~0 Sale CSS, no JavaScript. ~1 El navegador no lo entiende: por eso hay que convertirlo. ~2 Se convierte antes de subirlo.
+dis-c-27 ~0 Se parece a las variables de CSS normal, y sobra el `=`. ~2 Con `@` es en **LESS**. ~3 `var` es de JavaScript.
+dis-c-28 ~1 No se convierte sola en otra cosa. ~2 Las fórmulas son de la **vectorial**. ~3 El ordenador no puede inventarse detalles que no están.
+dis-c-29 ~1 Es un dibujo con fórmulas, y sí admite transparencia. ~2 Es sin pérdida, y sí admite transparencia. ~3 Sí admite transparencia y animaciones.
+dis-c-30 ~0 No comprime casi nada y no se usa por su transparencia. ~1 Sí permite animaciones, y su transparencia es todo o nada. ~2 No admite transparencia.
+dis-c-31 ~0 Son los de JPEG o PNG. ~1 Son muchos más de los que admite. ~2 Se queda muy corto.
+dis-c-32 ~0 Eso es el **GIF**. ~1 Eso es un **vídeo**. ~2 Eso es el **mapa de bits**.
+dis-c-33 ~0 Es el ancho, y es opcional. ~2 Es el nombre del mapa, y casi nunca se usa. ~3 Tiene sentido, conviene ponerlo siempre. El libro da otro; mira el aviso de abajo.
+dis-c-34 ~0 Es dinero, no algo que te acompañe siempre. ~2 Son los de ganar dinero con la obra, y esos **sí** se pueden vender. ~3 Compensan con dinero, por ejemplo por las copias privadas.
+dis-c-35 ~0 Eso son los **derechos morales**. ~1 Eso es el **copyright**, justo lo contrario. ~3 Al revés: permite copiar y modificar.
+dis-c-36 ~0 Es gratis en parte, pero no es libre. ~1 Es de pago, de Adobe. ~3 Se puede usar gratis, pero no es libre.
+dis-c-37 ~0 En colores lisos deja manchas alrededor de los bordes.
+dis-c-38 ~1 BMP ocupa demasiado. ~2 A más resolución, más pesa y más tarda. ~3 Para una foto no vale.
+dis-c-39 ~1 Es el vídeo de Flash, y era de Adobe. ~2 Es la animación de Flash, y era de Adobe. ~3 Es animado, pero no viene de PNG.
+dis-c-40 ~0 Ayudan, pero puedes hacer una página sin ellos. ~1 Es cómodo, pero no hace falta. ~2 Hacen falta en webs grandes, no para empezar.
+dis-c-41 ~0 Sin haberla cargado, `$` no existe y da error. ~1 Eso va después de cargar la librería. ~3 No hace falta para empezar.
+dis-c-42 ~0 No crea nada: espera al que ya hay. ~1 La librería se carga antes, con `<script>`. ~2 Eso es `load`. `ready` no espera a las imágenes.
+dis-c-43 ~0 *Off* es apagado, y engaña. Las animaciones se paran con `.stop()`. ~2 Eso es `.hide()`. ~3 Eso es `.on("click")`, justo lo contrario.
+dis-c-44 ~1 Con dos funciones no oculta nada: las va turnando. ~2 No se queda en la segunda: vuelve a la primera. ~3 Una cada vez, por turnos.
+dis-c-45 ~0 Se ejecuta una vez, al acabar. ~1 Para parar está `.stop()`. ~3 La velocidad es el `"slow"`.
+dis-c-46 ~0 No va por porcentajes. ~1 Van en **milésimas**, y también admite palabras. ~3 No es sí o no: es cuánto tarda.
+dis-c-47 ~0 Es el grupo que empujó **HTML5**. ~2 Son atributos para ayudar a los lectores de pantalla. ~3 Son las **pautas** que escribió esa iniciativa.
+dis-c-48 ~0 Suena bien, pero no es accesibilidad. ~2 Se parecen, pero no son los nombres. ~3 Son los **niveles**, y AAAA no existe.
+dis-c-50 ~0 Van con letras, no con números. ~1 Solo se usa la letra A, repetida. ~2 Es la idea, pero no se llaman así.
+dis-c-51 ~0 Ayuda a la velocidad, no a quien no ve. ~1 Los subtítulos son para vídeos, y en tu idioma. ~3 Descargarla no ayuda a quien no la ve.
+dis-c-52 ~0 Mira si el código está bien escrito, no si alguien puede usarla. ~2 Ayuda mucho, pero no ve todos los fallos. ~3 Hay que revisarlo a mano: a veces se equivoca.
+dis-c-53 ~1 También busca fallos, pero es de otra empresa, Deque. ~2 Es una barra para desarrollar. ~3 Es de **Google**.
+dis-c-54 ~1 Eso es el SEO. ~2 No toca lo que ocupa nada. ~3 Compara dos colores que ya tienes, no los inventa.
+dis-c-55 ~1 Se queda muy corto: casi nadie baja más. ~2 Al revés: casi nadie baja más. ~3 Son bastantes más.
+dis-c-56 ~0 Saben demasiado: no se atascan donde se atasca la gente. ~1 El cliente paga, pero no siempre es quien la usa. ~3 Las herramientas no se confunden como una persona.
+dis-c-58 ~1 Casi nadie se toma la molestia. ~2 Casi nadie sabe ni quiere hacerlo. ~3 La gente tiene poca paciencia.
+dis-c-59 ~0 Es el que lleva a una página que **no existe**. ~2 Ese es **interno**. ~3 Da igual dónde esté: importa a dónde lleva.
+dis-c-60 ~0 Son dos cosas: lo que ves y lo que sientes. ~1 Está justo al revés. ~2 Las dos son de cara al usuario, no del servidor.
+dis-07d84fdf ~0 Es de marcas, pero los otros también. ~1 Es de marcas, pero los otros también. ~3 Es de marcas, pero los otros también.
+dis-9d2219cb << dis-07d84fdf
+dis-0ee71a10 ~1 Lleva `class`: es la clase **entera**. ~2 *Get* es obtener: lee un dato. ~3 *Get* es obtener: lee un dato.
+dis-62f61016 ~1 *Typed* es tecleada: en el libro es pulsar **y** soltar.
+dis-e518d092 ~2 *Typed* es tecleada: en el libro es pulsar **y** soltar.

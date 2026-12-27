@@ -1,0 +1,330 @@
+# Por qué NO es cada opción equivocada. Se enseña al fallar.
+# id ~n explicación ~n explicación   (n = posición de la opción en data/*.json)
+# id << otro-id                      (mismas opciones: copia las explicaciones por el texto de la opción)
+# = opción | explicación             (vale para esa opción en cualquier pregunta que no tenga la suya)
+cli-a197c8b1 ~0 Una base de datos es un almacén: guarda información, pero no ejecuta el código de la página. ~1 En el editor solo escribes el código, como en un cuaderno. Quien lo pone en marcha es otro programa. ~2 El servidor guarda el archivo y te lo envía, pero no lo ejecuta. (Con Node.js se puede, pero no es lo que pregunta el tema.)
+cli-1d5717c0 ~1 El motor del buscador sí es parte del navegador: coordina la ventana con lo que se dibuja. Te pedían la pieza que **no** está. ~2 Las comunicaciones sí son parte: sin ellas no podría pedir páginas a internet. Te pedían la que **no** está. ~3 La interfaz sí es parte: son la barra de direcciones y los botones. Te pedían la que **no** está.
+cli-dd7d7475 ~1 JavaScript sirve para dar movimiento a la página, no para revisar si el HTML está bien escrito. ~2 Un editor de texto te deja escribir cualquier cosa, también con errores: no conoce las normas del HTML. ~3 CSS pone colores y tamaños. No revisa nada.
+cli-451f992d ~0 Es al revés: su sitio habitual es el navegador, no el servidor. ~1 Es dinámico: una misma variable puede guardar primero un número y luego un texto. Estático sería tener que fijar el tipo. ~2 Sí lo permite, y es justo su trabajo: cambiar los elementos de la página (el DOM).
+cli-4bbe75e7 ~0 JavaScript pone el comportamiento (qué pasa al pulsar), no la estructura. ~2 PHP trabaja en el servidor y fabrica páginas, pero la estructura que fabrica está escrita en HTML. ~3 CSS pone el aspecto: colores, tamaños. Es la pintura, no las paredes.
+cli-1cdacf48 ~0 `==` pregunta si son **iguales**, y además no mira el tipo. ~1 `!=` pregunta si son distintos, pero solo mira el valor. Para mirar también el tipo hace falta otro igual: `!==`. ~3 `<=` es «menor o igual»: compara tamaños.
+cli-df80afb0 ~0 No da error: JavaScript convierte el número en texto y sigue. ~3 Saldría 4 si los dos fueran números. El segundo lleva comillas, así que es un texto, y con textos `+` pega en vez de sumar. ~2 No se pierde ninguno de los dos: se escriben uno detrás del otro.
+cli-8c7b373f ~1 `+=` hace lo mismo pero **sumando**. ~2 `/=` hace lo mismo pero **dividiendo**. ~3 `-` solo resta: calcula el resultado pero no lo guarda en la variable. Falta el `=`.
+cli-951d85b5 ~0 Sumar es `+`. ~2 Restar es `-`. ~3 Multiplicar es `*`. El `%` no tiene que ver con porcentajes: es el resto de dividir.
+cli-dfd0db16 ~0 `%=` guarda el resto de una división. ~1 `+=` suma la cantidad que tú le digas (`x += 5`). Para sumar uno, el operador propio es `++`. ~2 `--` hace lo contrario: resta uno.
+cli-ebb19a3a ~1 `width` es el ancho, no el alto. ~2 `availHeight` es el alto **disponible**: descuenta la barra de tareas. Te pedían el total. ~3 `availWidth` es el ancho disponible, no el alto.
+cli-554bf09b ~1 No existe: el nombre está recortado. Falta decir qué coges, un elemento: `getElementById`. ~2 `querySelector()` existe, pero busca con un selector de CSS (`"#menu"`). La que busca solo por ID es la otra. ~3 No existe: falta decir por qué lo buscas, *ById*.
+cli-0b76dbe1 ~0 `previous` es «anterior» en inglés y suena bien, pero ese método no existe. ~1 `forward()` va hacia **adelante**, a la página siguiente. ~3 No existe. Se llama `back()` a secas.
+cli-c539ee2a ~0 `address` significa dirección, pero no es una propiedad del documento. ~1 `href` es la dirección de un enlace, o de `location` (`location.href`), no del documento. ~3 `location` es un objeto con la dirección troceada (servidor, ruta…), no el texto de la URL.
+cli-26c927f4 ~0 No existe como palabra clave. Se parece a `constructor`, que es la función que prepara el objeto. ~1 `create` significa crear, pero JavaScript no lo usa como palabra clave. ~3 `object` es el nombre de un tipo de dato, no una orden.
+cli-7c4d6f02 ~0 También crea una lista vacía, así que no ibas desencaminado. El test prefiere los corchetes porque es la forma corta y recomendada. ~1 Crea una lista de longitud 0 y funciona, pero es dar un rodeo. El test busca la forma recomendada, `[]`. ~3 Funciona igual que con `new`, pero el test busca la forma recomendada, `[]`.
+cli-6bd3e1c8 ~1 No existe en los arrays. *Merge* es fusionar. ~2 `concat()` une **dos arrays** y te da otro array, no un texto. ~3 No existe en JavaScript.
+cli-db4bd943 ~0 `count` significa contar, pero los arrays de JavaScript no la tienen. ~1 `size` se usa en otros lenguajes y en los `Map`, pero no en los arrays. ~2 No existe en los arrays.
+cli-97b5289c ~0 Para juntar dos arrays está `concat()`. ~1 Los textos se unen con `+` o `concat()`. `splice()` es de arrays. ~2 Para darle la vuelta está `reverse()`.
+cli-f767d839 ~1 `pop()` quita el **último**, no el primero. ~2 No existe, aunque el nombre lo describa bien. ~3 No existe. Además *tail* es cola, o sea, el final.
+cli-9970272f ~1 Los de imagen avisan de cosas como que una foto se ha cargado. ~2 Es fácil liarse porque el foco suele llegar al hacer clic, pero también llega con el tabulador: no es del ratón. ~3 Los de teclado son `onkeydown`, `onkeyup`… Hablan de teclas, no de en qué campo estás.
+cli-ca7c879d ~0 No existe como evento de la página. Se confunde con `ready()`, que es de jQuery. ~3 No existe. ~2 No existe. *Finish* es terminar, pero aquí se dice *load*, cargar.
+cli-d11de688 ~0 `method` dice **cómo** se envía (GET o POST), no a dónde. ~1 `href` es la dirección de los enlaces `<a>`. Los formularios usan `action`. ~3 `target` dice en qué ventana se abre la respuesta.
+cli-483c6f92 ~0 No existe como método de envío. ~2 GET hace lo contrario: pone los datos a la vista, en la dirección. ~3 No existe como método de envío.
+cli-366c95dd ~1 No existe. El verbo es *add*, añadir, porque puedes poner varios. ~2 No existe. ~3 `attachEvent()` era la forma de Microsoft (Internet Explorer), no la del W3C.
+cli-3764a4ff ~0 No existe. ~1 No existe. En el DOM se borra pidiéndole al padre que quite a su **hijo**: `removeChild`. ~3 No existe.
+cli-fa532c46 ~0 Sin el `[0]` sí tendrías todos. El `[0]` coge solo uno de la lista. ~1 El `[0]` es el primero, porque se cuenta desde 0. El último sería `[longitud - 1]`. ~3 Solo si no hubiera ninguno con ese nombre.
+cli-51137fed ~0 En línea es escribir `onclick="..."` en la etiqueta: no te deja elegir la captura. ~1 El tradicional (`elemento.onclick = …`) solo usa el burbujeo. ~3 El de Microsoft siempre burbujea; no tiene captura.
+cli-de6ea18a ~0 La D es *Document* y falta el final: *Mod* no es nada. ~1 La M no es *Manager* (gestor), es *Model*. ~2 La M no es *Module* (módulo), es *Model*: un modelo de la página en forma de árbol.
+cli-a7d4ce3d ~0 `click` necesita que alguien pulse. Te pedían uno que salte solo. ~1 `mouseover` necesita que pases el ratón por encima. ~3 `keydown` necesita que pulses una tecla.
+cli-515e4a4c ~0 `responseXML` da la respuesta ya convertida en documento XML, no como texto. ~1 No es una propiedad estándar. ~3 `status` es el número del resultado (200, 404…), no el contenido.
+cli-ad18c622 ~0 No existe en jQuery. ~1 `$.post()` hace la petición con POST, no con GET. ~2 No existe: es `$.ajax()` o `$.get()`. ~4 `load()` mete el resultado dentro de un elemento, y se usa sobre él: `$("#caja").load(…)`.
+cli-ebf1ff4c ~0 FormData no necesita XML: guarda pares nombre y valor. ~2 JSON es otra manera de mandar datos, distinta de FormData. ~3 El texto plano se queda corto: FormData puede llevar hasta archivos. ~4 No tienes que fabricar ningún archivo: basta con pasarle el formulario.
+cli-d488e196 ~1 Para anular la petición está `abort()`. ~2 No toca la página: solo añade un dato a la petición. ~3 No cierra nada. *Set* es poner y *header* es cabecera. ~4 Quien envía es `send()`. Esto se hace antes.
+cli-4a028897 ~0 Eso sería un defecto, y además hace lo contrario: la página va más ágil. ~2 Funciona en todos los navegadores, no limita. ~3 No es una ventaja, y tampoco es lo que busca. ~4 Gasta **menos**, porque solo viaja el trozo que cambia.
+cli-34c42d44 ~0 Ser menos seguro no sería una ventaja, y no lo es. ~1 Al revés: el HTML queda más pequeño, porque el código está fuera. ~3 Al revés: el navegador guarda el archivo y no lo vuelve a bajar en cada página.
+cli-043da087 ~0 Eso es la capa de **contenido**, que es el HTML. ~1 Eso es la capa de **presentación**, que es el CSS. ~3 Los datos se guardan en el servidor, en una base de datos.
+cli-e0f9863b ~0 Lo que hay en un comentario se ignora, así que no se ejecutaría. ~1 Al final funciona, pero no es el **único** sitio. La palabra «solo» la hace falsa. ~3 El HTML pide que todo esté dentro de `<head>` o `<body>`.
+cli-140d5eac ~0 `while` pregunta **antes** de entrar: si no se cumple, no da ni una vuelta. ~2 `for` también pregunta antes de la primera vuelta. ~3 `for...in` recorre lo que haya: si no hay nada, no da ninguna vuelta.
+cli-01f46bee ~0 No existe. ~1 No existe. ~2 No existe. *Parse* es «analizar un texto», y por eso es `parseInt`.
+cli-517b9a20 ~0 También es correcta, y hoy es la más usada. No has fallado por no saberlo: el test es antiguo y busca `var`. ~1 `const` exige darle el valor en el momento: `const x = 3;`. Vacía da error. ~2 `declare` no existe en JavaScript.
+cli-e9c6bada ~0 `//` solo vale hasta el final de **esa** línea. ~2 `#` es de otros lenguajes, como Python o PHP.
+cli-7e5b97cd ~1 No existe. Se dice *value*, valor. ~2 No existe: *largest* es «el más grande», pero el nombre real usa *max*. ~3 No existe.
+cli-ce957415 ~0 `pow()` hace lo contrario: eleva a una potencia. ~1 `abs()` quita el signo negativo. ~3 `random()` da un número al azar.
+cli-d7ec0617 ~1 Sí se puede, aunque no haya una orden «borrar»: se hace que caduque. ~2 Las cookies con fecha siguen ahí al reiniciar. ~3 Si cambias el valor, la cookie sigue existiendo con otro contenido.
+cli-2468ccea ~1 `getHours()` da la hora. ~2 `getFullYear()` da el año. ~3 `getDate()` da el **día** del mes.
+cli-e24ddae6 ~0 No existe ninguna función para eso. ~1 Puede calcular `"2+2"`, pero se queda corto: ejecuta cualquier código, no solo cuentas. ~3 Para eso están `parseInt()` y `Number()`.
+cli-cf55b357 ~1 `NaN` es «no es un número», y sale en cuentas imposibles. ~2 JavaScript no protesta: te contesta que ahí no hay nada definido. ~3 `null` es un vacío puesto a propósito por alguien. Aquí nadie ha puesto nada.
+cli-f10c49ce ~0 No existe `run`: basta el nombre con paréntesis. ~1 No existe así, y además faltan los paréntesis. ~3 No existe `execute`.
+cli-bf86dd53 ~0 Con `id` también se puede, pero es para **un solo** elemento. El test busca la que se puede repetir. ~1 `name` da nombre a los campos de un formulario. ~2 `style` escribe el estilo dentro del HTML. Funciona, pero no se puede reutilizar.
+cli-871903a5 ~0 PUT existe en HTTP, pero los formularios no lo usan. ~1 *Submit* es el botón o la acción de enviar, no un método. ~3 POST los manda dentro de la petición, sin que se vean en la URL.
+cli-c2e4c8f8 ~1 `onclick` salta al pulsar, aunque no selecciones nada. ~2 `onchange` salta cuando **cambia** el contenido. ~3 `onblur` salta al salir del campo.
+cli-d41f3ad8 ~1 No existe: le falta *Listener*, que es «el que escucha». ~2 `detachEvent()` era la forma antigua de Internet Explorer. ~3 No existe.
+cli-bc684e8f ~1 Element sí es un tipo de nodo: las etiquetas. Te pedían el que **no**. ~2 Comment sí es un tipo: los comentarios. Te pedían el que **no**. ~3 Text sí es un tipo: el texto. Te pedían el que **no**.
+cli-18c22f4c ~0 No existe. *Change* es cambiar, pero aquí se usa *replace*, sustituir. ~2 No existe. ~3 No existe.
+cli-580127f3 ~1 `nodeType` da un **número** con el tipo (1 es etiqueta, 3 es texto…). ~2 `nodeValue` da el contenido, no el nombre. ~3 `parentNode` da el padre del nodo.
+cli-50bf927c ~0 No va más rápido: lo que cambia es que tú no te quedas esperando. ~1 El tipo de dato se dice en las cabeceras o en `responseType`. ~2 La dirección es otro dato de `open()`, el segundo. ~4 Para cancelar está `abort()`.
+cli-74e6fe1b ~0 No existe en este objeto. ~1 No existe en este objeto. ~3 PUT es un método HTTP que se escribe en `open()`, no una función. ~4 POST se escribe en `open("POST", …)`. Quien envía es `send()`.
+cli-9c1f2c88 ~0 Es lo contrario: hace que funcione igual en todos. ~2 No quita nada, lo hace más cómodo. ~3 Es cierto que hay que descargar la librería, pero eso es un inconveniente, no la ventaja. ~4 Al revés: escribes menos código y tardas menos.
+cli-bdc12223 ~0 Internet Explorer era famoso por lo contrario: iba a su aire. ~2 Netscape es de los años 90 y ya no existe. ~3 Opera Mini recorta las páginas para gastar pocos datos, y muchas cosas no funcionan.
+cli-f86fd43b ~1 La interactividad la pone JavaScript. ~2 A la base de datos se conecta el servidor, por ejemplo con PHP. ~3 El contenido lo estructura el HTML.
+cli-1f24f365 ~1 `.css` son hojas de estilo. ~2 `.html` son páginas. ~3 `.java` es de **Java**, otro lenguaje. Solo se parecen en el nombre.
+cli-547abaf9 ~0 Una comparación no devuelve los números: responde sí o no (`true` o `false`). ~1 Sería falso si alguna fallara, pero 5 > 3 y 3 > 1 son ciertas las dos. ~3 Una comparación no devuelve los números: responde sí o no.
+cli-882128c0 ~0 La `x` es una letra: JavaScript creería que es una variable. ~1 `/` divide. ~2 `**` es elevar: `2 ** 3` es 8.
+cli-4a47f2f7 ~0 `print()` abre la ventana de imprimir en papel. ~2 `echo` es de PHP. ~3 No existe en JavaScript.
+cli-68a6bbcc ~0 La condición va entre **paréntesis**, no dentro de las llaves. ~1 La flecha `=>` es para crear funciones, no para el `if`. ~2 Funciona si solo hay una instrucción, pero la forma completa lleva llaves.
+cli-9eb0953e ~1 No existe en JavaScript. ~2 *Inherits* es «hereda» y suena lógico, pero la palabra real es `extends`, amplía. ~3 `super` se usa **dentro** de la subclase para llamar al padre, no para declararla.
+cli-d4a2866c ~0 `screen` habla de la pantalla: ancho y alto. ~2 `document` es la página cargada. ~3 `window` es la ventana entera, que contiene a todos los demás.
+cli-2259be1d ~0 `crear` no existe en JavaScript. ~1 `definir` no existe en JavaScript. ~2 Sin `this.` es una variable suelta: no queda guardada dentro del objeto.
+cli-354f93ab ~1 `notas[0]` es el **primero**, porque se cuenta desde 0. ~2 `notas[3]` es el **cuarto**. Es la trampa típica: hay que restar uno. ~3 `notas[1]` es el segundo.
+cli-23aceca4 ~0 Un modelo de datos organiza información, no reacciona a clics. ~2 El CSS solo cambia el aspecto. ~3 PHP está en el servidor y no se entera de lo que pulsas.
+cli-2413c353 ~0 `setTimeout()` deja algo para dentro de un rato. No impide el envío. ~1 Impide que el evento suba a los elementos de fuera, pero el formulario se enviaría igual. ~2 No existe en JavaScript normal, y *trigger* es disparar: lo contrario de parar.
+cli-a9dd1f29 ~1 Ese evento no existe. ~2 Este sí existía, pero avisa de cualquier cambio en una rama, no de que se **añade** un nodo. ~3 Avisa de lo contrario: de que se ha quitado un nodo.
+cli-56e05510 ~1 Busca por **clase**, y devuelve varios. ~2 Busca con un selector de CSS. Podría encontrar un ID, pero el método propio es el otro. ~3 Busca por el atributo `name`, no por el ID.
+cli-91508786 ~0 Lo coloca **delante** de otro hijo, no al final. ~1 *Remove* es quitar: borra un hijo. ~3 *Replace* es sustituir: cambia uno por otro.
+cli-050fd972 ~0 No existe: JSON no usa DOM. ~1 El *Core* es la base común a todos los documentos, no la parte propia de XML. ~3 El HTML DOM es para páginas web.
+cli-1d86ad96 ~0 Las redirecciones son los códigos que empiezan por 3 (301, 302). ~2 «No encontrado» es el famoso 404. ~3 Los errores del servidor empiezan por 5 (500). ~4 Al contrario: los que empiezan por 2 dicen que ha ido bien.
+cli-78670c35 ~0 La conexión se termina como consecuencia, pero lo que tú pides es dejar la **petición** a medias. ~2 *Abort* es abortar: la para, no la repite. ~3 No puede cerrar el navegador. ~4 No toca la página.
+cli-6d82278d ~1 XML es uno de ellos, pero los otros dos también. ~2 HTML es uno de ellos, pero los otros dos también. ~3 JSON es uno de ellos, pero los otros dos también.
+cli-d502f571 ~0 De la presentación se ocupan HTML, CSS y el DOM, y además sería dinámica, no estática. ~1 El CSS da estilo, no maneja datos. ~2 Falta una letra importante: es **a**síncrono, sin parar la página mientras espera.
+cli-844fdcb0 ~1 Sobra una palabra: solo hay una A de *Asynchronous* y otra de *And* («y»). «Atributo» no pinta nada. ~2 Sí hay una correcta: la que lee las siglas como *Asynchronous JavaScript And XML*. ~3 *Abstract* no aparece, y XML está mal escrito.
+cli-6a48c4e1 ~1 Booleano (`true`/`false`) sí es un tipo de JSON. Te pedían el que **no**. ~2 Los números sí son un tipo de JSON. Te pedían el que **no**. ~3 Las cadenas (textos) sí son un tipo de JSON. Te pedían el que **no**.
+cli-1c139881 ~1 Se parece a un método para cabeceras: no dice por dónde va la petición. ~2 `status` es el resultado que da el servidor (200, 404). El 0 a 4 es otra cosa: por dónde va. ~3 No existe, está inventado.
+cli-f99a6eca ~0 El `[2]` es el **tercero**, porque se cuenta 0, 1, 2. ~1 El `[2]` es una posición en la lista, no un tamaño. ~2 El `[2]` es una posición en la lista, no mira el `value`.
+cli-17988624 ~0 Se pasa: son 12. ~1 Cuatro son los que más se usan (documento, elemento, atributo y texto), pero el total es mayor. ~3 Son 12. Cinco se queda corto.
+cli-2774b9d7 ~0 `getElementById` busca por el **id**, no por la etiqueta `td`. ~1 No busca valores, y nunca da una lista. ~2 Un id es único: solo da un elemento, así que no hay «segundo» que coger con `[1]`.
+cli-39b9974b ~1 *Get* es obtener: busca, no modifica. ~2 Busca por el nombre de la **etiqueta** (TagName), no por el id. ~3 Sí hay una correcta: *TagName* es «nombre de la etiqueta», y por ella busca.
+cli-50cc0ee7 ~0 El `[1]` es el segundo, y el `=` sustituye, no añade. ~2 Es el segundo, sí, pero `=` **sustituye** lo que había. Para añadir sería `+=`. ~3 El `[1]` es el segundo. El primero es el `[0]`.
+cli-639949c2 ~1 GET sí lo hace: es la dirección larga con `?nombre=Ana`. ~2 Es al revés: POST los mete dentro de la petición. ~3 La primera parte es cierta, pero POST no los pone en la URL.
+cli-d95344b3 ~1 Quien identifica de forma única es `id`. `target` dice en qué ventana se abre la respuesta. ~2 Sí hay una correcta: la del atributo `type`. ~3 `checked` solo tiene sentido en casillas y botones de opción.
+cli-096c080d ~0 El `name` del formulario es opcional: se envía igual sin él. ~2 Falta decir **cómo** se envía: `method`. ~3 El `name` es opcional, y falta `method`.
+cli-9671dd78 ~0 APPLY y ATEND no existen en HTTP. ~1 No pueden ser todas: BLINK, BOLD y CALL no son métodos de envío. ~2 No son métodos: *blink* y *bold* recuerdan a texto que parpadea o en negrita.
+cli-aba62b29 ~1 Un usuario de Twitter tendría letras, y aquí solo hay números (`\d`) y barras. ~2 Un teléfono no lleva barras `/` en medio. ~3 Un correo tendría una `@`.
+cli-767b8d28 ~0 Vale si el método no necesita datos, pero las otras dos también pueden valer. ~1 Vale si el método espera un número, pero las otras dos también pueden valer. ~2 Vale si el método espera un texto, pero las otras dos también pueden valer.
+cli-0578d29b ~1 `object` es un tipo de dato, no crea funciones. ~2 `create` no es una palabra clave de JavaScript. ~3 `new` crea objetos, no funciones.
+cli-1ed0612d ~0 *Length* es longitud: cuenta cuántos hay, no cuál es el mayor. ~1 El primero se saca con `[0]`. ~2 El tipo de un dato se pregunta con `typeof`.
+cli-8a7b867c ~0 No existe en los arrays. ~2 `delete` deja un hueco vacío en la lista, y no es un método del array. ~3 `pop()` quita el **último**.
+cli-21c9ced5 ~0 `top` no existe en los arrays. ~2 `[1]` es el **segundo**: se empieza en 0. ~3 `first` no existe en los arrays.
+cli-eca627eb ~1 Sí lo tiene: `Math.random()`. ~2 «aleat» parece español. Los métodos están en inglés. ~3 No existe. Se queda en `random`.
+cli-1c64df26 ~0 `floor` sí es de Math: redondea hacia abajo. Te pedían el que **no**. ~2 `sqrt` sí es de Math: la raíz cuadrada. Te pedían el que **no**. ~3 `ceil` sí es de Math: redondea hacia arriba. Te pedían el que **no**.
+cli-7c2b2da8 ~0 `top` y `left` dicen **dónde** se coloca, no cuánto mide. ~1 `resizable` dice si el usuario puede cambiar el tamaño. ~3 Son de los marcos, no de la ventana.
+cli-e2ced53a ~1 `charAt` sí es de String: da la letra de una posición. Te pedían el que **no**. ~2 `concat` sí es de String: une textos. Te pedían el que **no**. ~3 `indexOf` sí es de String: busca dónde está algo. Te pedían el que **no**.
+cli-bba4f3d2 ~0 `alert` es de la ventana, no del documento: sería `alert(…)`. ~1 `document` es un objeto, no una función: falta decirle qué hacer (`.write`). ~3 Faltan las comillas: sin ellas JavaScript no sabe que es un texto.
+cli-7993fde2 ~0 JavaScript no separa los decimales: todos son *Number*. ~1 Una función es un objeto, no un dato simple. ~3 Una clase es un molde para fabricar objetos.
+cli-a5557b42 ~1 Es cierto que lo hace, y te pedían la **falsa**. ~2 Hay una falsa: la que dice «de forma estática». ~3 Es cierto que lo hace, y te pedían la **falsa**.
+cli-58b1d1fb ~0 El motor del buscador sí forma parte. Te pedían el que **no**. ~1 El de renderizado sí: es el que dibuja la página. Te pedían el que **no**. ~3 La interfaz sí: son los botones y la barra. Te pedían el que **no**.
+cli-ec86eb47 ~1 `<link>` con `stylesheet` es para traer CSS, no JavaScript. ~2 `<style>` es para escribir CSS. ~3 Dentro de `onclick` va el código directamente, sin otra etiqueta `<script>` metida dentro.
+cli-df121bb1 ~0 Perl se ejecuta en el servidor. ~1 PHP se ejecuta en el servidor. ~2 ASP es de Microsoft y se ejecuta en el servidor.
+cli-521d6394 ~0 Un *plugin* es un añadido del navegador, no una de las partes del modelo. ~2 La presentación es una **capa** de la aplicación, no una de las partes de este modelo. ~3 Programario es *software*, los programas en general.
+cli-0224937c ~1 Da igual dónde esté escrito: distingue siempre. ~2 También en los nombres que pones tú: `casa` y `Casa` son dos variables. ~3 También en las palabras clave: `If` con mayúscula da error.
+cli-2e6f0d5d ~1 `eval()` ejecuta JavaScript, no lee XML. ~2 Es lo peligroso: si el texto viene de un desconocido, ejecutarías lo que él quiera. ~3 Acepta cualquier código, y para JSON está `JSON.parse()`, que es seguro.
+cli-834ed556 ~1 Eso sería un texto vacío, y habría que escribir `= ""`. ~2 `null` es un vacío que pones tú a propósito, con `= null`. ~3 JavaScript no rellena con cero: deja la variable sin definir.
+cli-4a455542 ~0 Es un comentario de **HTML**, no de JavaScript. ~1 Falta una barra: son dos, `//`. ~2 El principio está al revés: se abre con `/*` y se cierra con `*/`.
+cli-03400454 << cli-bba4f3d2
+cli-03400454 ~0 `alert` es de la ventana, no del documento: sería `alert(…)`. ~1 `document` es un objeto, no una función: falta decirle qué hacer (`.write`). ~3 Faltan las comillas: sin ellas JavaScript no sabe que es un texto.
+cli-6446c549 << cli-639949c2
+cli-0d2dfa34 ~0 Ese método busca por id, no por la etiqueta `td`, y además aquí está mal escrito (*Elements* con s). ~1 No busca valores, y el método está mal escrito. ~2 Un id es único, así que no hay «segundo». Y el método está mal escrito.
+cli-2790456c ~1 «nombre» sería otra propiedad distinta. Se pone el nombre exacto de la que buscas. ~2 Las llaves `{}` no se usan para leer una propiedad. ~3 Con paréntesis estarías llamando a un **método**. Una propiedad es un dato y no los lleva.
+cli-c6c1bfac ~0 `eval()` ejecuta JavaScript, no lee XML. ~2 Acepta cualquier código, y para JSON está `JSON.parse()`. ~3 Fácil sí, pero **segura** no: ejecuta todo lo que le des.
+cli-7bdc4aa5 ~1 No existe en los textos de JavaScript. ~2 `ceil()` es de **Math**: redondea hacia arriba. ~3 `abs()` es de **Math**: quita el signo.
+cli-ad61aebc ~0 `null` saldría si alguien hubiera puesto un vacío, y aquí hay contenido. ~1 `undefined` es para variables sin valor, y esta lo tiene. ~3 Uno de los dos lleva comillas, así que no se suman: se pegan, y el resultado es un texto.
+cli-0a9a75db ~0 `</script>` cierra la etiqueta entera, no una instrucción. ~1 Los dos puntos se usan en `case` y en los objetos, no para terminar.
+cli-8414a9f0 << cli-1ed0612d
+cli-8414a9f0 ~0 *Length* es longitud: cuenta cuántos hay, no cuál es el mayor. ~2 El tipo de un dato se pregunta con `typeof`.
+cli-d38dc521 ~0 Eso es `novalidate`. ~1 El nombre del formulario va en `name`. ~2 Eso es `method`: GET o POST.
+cli-30da73c7 ~0 El 1 es «sí», así que las enseñaría. El 0 es «no». ~1 `toolbar` es la barra de herramientas, no la de desplazamiento. ~2 `toolbar` es la barra de herramientas, y con 1 la enseñaría.
+cli-1acdc48d ~0 El primer trozo llega hasta 31, así que son días. Y el año pide 4 cifras, no 2. ~1 El año va al final: es el trozo de 4 cifras (`\d{4}`).
+cli-6e3977bc ~0 `tr` (fila de tabla) lo es, pero las otras también: cualquier etiqueta acaba en el DOM. ~1 `tbody` (cuerpo de la tabla) lo es, pero las otras también. ~3 `p` (párrafo) lo es, pero las otras también.
+cli-cd391186 ~0 No se elige: en JavaScript siempre es 0. ~2 Eso sería base **1**. En base 0 el primero es el 0.
+cli-78961990 ~0 HTTP se usa, porque la petición viaja por ahí, pero las otras también. ~1 XML se usa, es la X del nombre, pero las otras también. ~3 JavaScript se usa, es la J del nombre, pero las otras también.
+cli-0a77d9e5 ~0 El 3 está en la posición `[2]`. ~2 El 1 está en la posición `[0]`. Se te ha colado contar desde 1. ~3 «azul» está en la **otra** lista, la segunda: `array3[1][1]`.
+cli-d2418bfd ~0 Se parece a `extends`, que sirve para decir quién es el padre, no para llamarlo. ~1 No existe. ~2 `return` devuelve el resultado de una función.
+cli-158c46e0 ~1 Esa es la dirección a la que se pide, y se usa después, en `open`. ~2 `open` prepara la petición, pero antes tiene que existir el objeto. ~3 `send` envía, y es el último paso. Aquí estás en el primero.
+cli-bf335055 ~1 El 16 es el valor de la variable, pero los `alert` escriben textos fijos. ~2 El código está bien escrito, no falla. ~3 Saldría si se cumplieran **las dos** condiciones, y 16 no es menor que 15.
+cli-a5bfbc8e ~0 No sale el nombre de la variable, sino lo que contiene. ~2 El código está bien: `array3[0]` existe. ~3 Esa es la **segunda** lista, la `[1]`.
+cli-78814f3c ~0 Pi es un dato, no una función: sin paréntesis y en mayúsculas. ~1 Los paréntesis ahí no tienen sentido. ~2 No se escribe el número: ya está guardado con el nombre `PI`.
+cli-07553cb4 ~1 El 1 es «sí»: la barra saldría. Para quitarla es 0, «no».
+cli-899a6956 ~0 Sí existen y son de fiar: jQuery, por ejemplo. ~1 Sí hay una correcta: son una ayuda opcional. ~3 Nadie las prohíbe: se usan muchísimo.
+cli-1c91286d ~0 Un correo tiene la `@` en medio, y aquí va al principio y es opcional. ~1 Un teléfono solo tiene números, y `\w` deja poner letras. ~2 Una fecha tendría barras o guiones y solo números.
+cli-c2ef7e64 ~0 `name` es opcional: el formulario se envía igual sin él. ~2 POST es un **valor** de `method`, no un atributo.
+cli-692e6f50 ~0 Un segmento es un trozo de algo: no se usa en operaciones. ~2 Un sumatorio es sumar muchos números seguidos. ~3 Pueden ser variables, pero en una operación su papel se llama **operando**. El `+` es el operador.
+cli-e0e477d2 ~0 *Finish* no existe: lo que esperas es que esté *ready*, lista. ~1 Los paréntesis están mal puestos: `.ready` va fuera del `$(document)`. ~2 El orden está cambiado: la función va **dentro** de `ready`.
+cli-05b517fc ~0 `<h2>` es un título. ~1 `<link>` se usa para CSS, y su atributo es `rel`. ~2 La etiqueta `<import>` no existe en HTML.
+cli-ac4c7f8f ~0 Es una opción incompleta: quien hizo el test no recordaba el texto. ~1 Es una opción incompleta: quien hizo el test no recordaba el texto. ~3 Guarda los **elementos** enteros, no lo que llevan dentro. Para el contenido haría falta `.innerHTML`.
+cli-22b4ceff ~1 `make` no significa nada especial: puedes usarlo como nombre. ~2 `count` no está reservada: puedes usarla como nombre. ~3 No existe. Se parece a `let` y a `of`, pero juntas no son nada.
+cli-208be6d3 ~0 El ratón se vigila en «examen5», pero la que cambia de color es **otra**, «final2». ~2 El ratón se vigila en «examen5», pero la que cambia de color es **otra**, «final2». ~3 El código está bien escrito, no falla.
+cli-d73ab310 ~0 El código está bien escrito, no falla. ~1 No permite repetir: lo primero que hace la función es dejar de escuchar los clics. ~3 Solo ocurre la primera vez, porque la función se quita a sí misma.
+cli-cde8b388 ~0 El año está al **final** (`\d{4}`), no al principio. ~1 El primer trozo llega hasta 31, así que son días, y el año tiene 4 cifras. ~3 Casi: el año pide 4 cifras (`\d{4}`), no 2.
+cli-696dab84 ~0 El código está bien escrito, no falla. ~1 Saldría si no se cumpliera **ninguna**, pero 16 sí es mayor que 0 y con `||` basta una. ~2 El 16 es el valor de la variable, pero los `alert` escriben textos fijos.
+cli-bf5ea12a << cli-bf335055
+cli-1b3253d8 ~1 Al no haber `break`, no se salta ninguno: pasa también por el 2. ~2 Pararía en el 1 si hubiera un `break` detrás. No lo hay, así que sigue. ~3 Olvidar el `break` no es un error: simplemente sigue hacia abajo.
+cli-2904be38 ~0 «uno» está en la posición 0, y 0 no es mayor que 2. ~1 «dos» está en la posición 1, y 1 no es mayor que 2. ~2 «tres» está en la posición 2. La condición es **mayor** que 2, no mayor o igual.
+cli-a6b10e80 ~1 `alert()` sacaría un aviso vacío, sin usar tu función. ~2 `alert(mensaje)` enseñaría el código de la función en un aviso, sin ejecutarla. ~3 `function` sirve para **crear** la función. Ya está creada: ahora toca usarla.
+cli-c7ab828d ~1 El `=` sustituye, no añade. Para añadir sería `+=`. ~2 El `[1]` es el segundo. El primero es el `[0]`. ~3 Dos fallos: `[1]` es el segundo, y `=` sustituye.
+cli-80e786d8 ~0 Es correcta, pero las otras dos también. ~1 Es correcta (crea 10 huecos), pero las otras dos también. ~2 Es correcta, pero las otras dos también.
+cli-64334fe6 ~0 Se cuela CSS, que es para dar estilo, y faltan XML y JSON. ~1 Se cuelan CSS y Java, y faltan XML y JSON. ~3 Se cuelan CSS y Java, y faltan XML y JSON.
+cli-60eadc7a ~1 `[0]` es el rojo, el primero. ~2 Se pide por posición, no por contenido. Y sin comillas buscaría una variable llamada azul. ~3 `[2]` es el verde, el tercero.
+cli-eaef826b ~0 `onclick` es la pulsación completa: apretar **y** soltar. Te pedían solo soltar. ~1 *Down* es abajo: salta al **apretar**. ~3 *Over* es encima: salta al pasar el puntero, sin pulsar.
+cli-7a2892c3 ~0 `url` es la dirección, y ya se ha usado en `open`. ~2 `false` es un valor para `open` (esperar o no), no una acción. ~3 `ssql` sería una variable con datos, no una acción.
+cli-7425eabf ~1 Una fecha no empieza por +34, que es el prefijo de España. ~2 Un usuario tendría letras, y aquí solo hay números. ~3 Un correo tendría una `@`.
+cli-b7b21150 ~0 «hola» está en la posición 0. ~1 «que» está en la posición 1. El 1 es lo que buscas en `lista2`, y ahí hay un **2**, que es el que se usa en `lista1`. ~3 Sí hay una correcta: se resuelve de dentro hacia fuera.
+cli-7b8ac94a ~1 Los de teclado saltan al pulsar teclas. ~2 Los HTML saltan con cambios en la ventana: que se cargue, que cambie de tamaño… ~3 Los DOM saltan cuando cambia la estructura de la página: se añade o quita un elemento.
+cli-b1589c71 ~0 Los de ratón saltan al mover o pulsar el ratón. ~1 Los de teclado saltan al pulsar teclas. ~3 Se parecen mucho: los DOM son cambios en la **estructura** (se añade o quita un elemento), no en la ventana.
+cli-d1ba901a ~0 Los de ratón saltan al mover o pulsar el ratón. ~1 Los de teclado saltan al pulsar teclas. ~2 Se parecen mucho: los HTML son cambios en la **ventana** (cargar, cambiar de tamaño), no en la estructura.
+cli-32c4ebea ~0 Los de ratón saltan al mover o pulsar el ratón. ~2 Los HTML saltan con cambios en la ventana: que se cargue, que cambie de tamaño… ~3 Los DOM saltan cuando cambia la estructura de la página.
+cli-a02d01b9 ~0 Es correcta, pero las otras dos también: depende de si el método espera datos. ~1 Es correcta, pero las otras dos también: depende de si el método espera datos. ~2 Es correcta, pero las otras dos también: depende de si el método espera datos.
+cli-efd4522a ~0 10 y 20 son distintos, así que es falsa. Buscabas la que **no** es falsa. ~2 "10" y "40" son distintos, así que es falsa. Buscabas la que **no** es falsa. ~3 Mismo valor pero distinto tipo (número y texto): con tres iguales es falsa. Con dos sería verdadera.
+cli-cab081ee ~0 20 y "20" con dos iguales es verdadera: no mira el tipo. Buscabas la falsa. ~1 10 y "10" con dos iguales es verdadera: no mira el tipo. Buscabas la falsa. ~2 Sí hay una falsa: la de tres iguales, porque compara un número con un texto.
+cli-4add2578 ~0 Al revés: son los que pueden tener hijos, como un `<div>` con cosas dentro. ~1 Es lo que son: cada etiqueta (`<p>`, `<div>`) es un nodo Element. ~2 Pueden tener un texto dentro, pero no es lo que los define: un `<div>` puede llevar solo otras etiquetas.
+cli-24749f43 ~0 No llega a escribir nada: hay un `if` con cuatro iguales, y JavaScript se para antes de empezar. ~1 No llega a escribir nada: hay un `if` con cuatro iguales, que no existe. ~2 No llega a escribir nada: hay un `if` con cuatro iguales, que no existe.
+cli-e4dca02e ~1 Saldría si el campo no fuera de tipo texto, pero siempre lo es. ~2 Parece que lo haga, pero mira el **tipo del campo**, no lo que se ha escrito. ~3 Mira de qué tipo es el campo, no si está relleno.
+cli-bebf0e4f ~0 Saldría si `isNaN` diera verdadero. Pero pregunta «¿**no** es un número?», y el 2 sí lo es.
+cli-0ab490c3 ~0 *Get* aquí es dar: el método te **devuelve** la información, no la recibe. Es un matiz de palabras. ~2 Da datos de la **cabecera** de la respuesta, no del XML. ~3 No todas: la de los metadatos de XML es falsa.
+cli-0efda184 ~1 `var` crearía una variable suelta, y no se escribe con punto. ~2 `new` crea un objeto entero, no guarda un dato dentro. ~3 El punto va **detrás**: `this.` y luego el nombre.
+cli-c94d7e00 << cli-64334fe6
+cli-da66db17 ~1 `null` hay que ponerlo a propósito, y nadie lo ha hecho. ~2 Será un número después, con `b = a`. Pero esa línea aún no se ha ejecutado. ~3 No hay ningún texto en `b`: todavía está sin valor.
+cli-4dc33feb ~0 Busca por etiqueta, y puede haber muchas iguales. ~1 Busca por clase, y una clase la comparten muchos. ~3 Las palabras están desordenadas: no existe.
+cli-ced6f5d2 ~0 Hay más grupos: los de ratón, los de teclado y los DOM. ~2 Al revés: la ventana (`window`) es donde se producen muchos, como `load`. ~3 `submit` sí lo es: salta al enviar un formulario.
+cli-d0608d3d ~0 `null` es un vacío puesto a propósito, con `= null`. ~2 Sería texto si le hubieras dado algo entre comillas. ~3 Sería número si le hubieras dado un número.
+cli-6c0e5cde ~0 `abs` quita el signo, no redondea. ~2 `ceil` es techo: redondea hacia **arriba**. ~3 `pow` eleva a una potencia.
+cli-76f6dfbf ~0 `abs` quita el signo, no redondea. ~1 `floor` es suelo: redondea hacia **abajo**. ~3 `pow` eleva a una potencia.
+cli-de9def26 ~1 `floor` redondea hacia abajo. ~2 `ceil` redondea hacia arriba. ~3 `pow` eleva a una potencia.
+cli-55bb7068 ~0 `abs` quita el signo. ~1 `floor` redondea hacia abajo. ~2 `ceil` redondea hacia arriba.
+cli-55d341e6 ~0 No mira qué has escrito, solo si hay algo (longitud 0 o no). ~2 Sale solo cuando has escrito algo. Vacío da la 1. ~3 Sale solo cuando está vacío. Con contenido da la 2.
+cli-7c4959a1 ~0 Es cierta (así era cuando se escribió), pero las otras también. ~1 Se da por cierta, y las otras también. ~2 Es cierta, pero las otras también.
+cli-10605a7d ~1 Se da por cierta en el libro, y te pedían la **falsa**. ~2 Es cierta, y te pedían la **falsa**. ~3 Hay una falsa: la que dice «de forma estática». Es dinámica.
+cli-c347a813 ~0 `len` es solo cuántas filas hay, no la tabla. ~1 `asignatura` es uno de los datos que van dentro de la tabla. ~3 `db` es la base de datos abierta, no algo que se pueda enseñar.
+cli-5cc8cb7f ~0 No existe ahí: la base de datos ya está abierta. ~1 Es una abreviatura inventada: el nombre va completo. ~2 La conexión ya está hecha. Ahora toca lanzar consultas, y eso va en una transacción.
+cli-70e4d71a ~0 Saldría con `>=`. La condición es **mayor** que 15, y 15 no es mayor que 15. ~2 El código está bien escrito, no falla. ~3 Sí hay una correcta: b acaba valiendo 15 y va al `else`.
+cli-c28f3f5d ~0 "20" y 20 con dos iguales es verdadera: no mira el tipo. ~2 Compara letras con números como textos: las letras van después de las cifras, así que es verdadera. ~3 Llevas razón en que también es falsa: la «t» va después de la «c». La pregunta está mal hecha y busca la del `===`.
+cli-c5a69abb ~1 JavaScript es el lenguaje de cliente por excelencia. Te pedían el que **no**. ~2 VBScript era el de Microsoft para el navegador. Te pedían el que **no** es de cliente. ~3 HTML lo interpreta el navegador, así que es de cliente. Te pedían el que **no**.
+cli-0f5c1d28 ~0 Lleva comillas, así que es un **texto** que pone «true», no un booleano. ~1 12 es un número. ~2 `null` es un vacío, no verdadero ni falso.
+cli-ad8d5017 ~1 `charAt()` da la letra que hay en una posición. ~2 `concat()` une textos. ~3 `indexOf()` dice en qué posición está algo.
+cli-1260663e ~1 Los bucles **repiten**. Te hablan de elegir según una condición. ~2 Repetitivas es otro nombre de los bucles, y aquí se trata de elegir, no de repetir.
+cli-26991b90 ~0 `appCodeName` es el nombre en clave del navegador («Mozilla»). ~1 `appName` es el **nombre**, no la versión. ~3 `cookieEnabled` dice si se admiten cookies.
+cli-22099831 ~0 `cookie` son las cookies de la página. ~2 `lastModified` es la fecha del último cambio. ~3 `readyState` dice si el documento ya se ha cargado.
+cli-052f0bea ~1 `cookie` son las cookies de la página. ~2 `domain` es el nombre del servidor. ~3 `readyState` dice si el documento ya se ha cargado.
+cli-94ec4d2f ~0 `<p>` es un párrafo: es para texto, no el sitio que indica el libro. ~1 `<meta>` no tiene nada dentro, ni siquiera se cierra. ~2 `<title>` solo admite texto: el script saldría escrito en la pestaña.
+cli-466df81b ~0 `<p>` es un párrafo: es para texto, no el sitio que indica el libro. ~1 `<meta>` no tiene nada dentro, ni siquiera se cierra. ~3 `<title>` solo admite texto: el script saldría escrito en la pestaña.
+cli-74079f8a ~0 Te falta una vuelta: con i en 16 aún sigue, y a sube a 4. ~1 Sí sale: i crece muy deprisa (4, 16, 256). ~2 Has contado una vuelta de más: con i en 256 ya se para.
+cli-adbc12e2 ~1 Faltan vueltas: hay que contar desde el 0 hasta el 6. ~2 Es el fallo típico: olvidarse de contar la vuelta del 0. ~3 Una de más: con el 6 termina.
+cli-ca4b9f94 ~0 `parseInt` no redondea: corta los decimales. ~1 *Int* es entero: no deja decimales. ~2 *Int* es entero: no deja decimales. Para conservarlos está `parseFloat`.
+cli-7340ab5c ~0 `!==` pregunta si son **distintos**. ~2 Un solo `=` no compara: guarda un valor. ~3 `==` no mira el tipo: para él, 5 y "5" son iguales.
+cli-1ebc126d ~1 Sería texto con comillas: `"2"`. ~2 Booleano es solo `true` o `false`. ~3 Sería `undefined` si no le hubieras dado valor, y le has dado un 2.
+cli-a7653d11 ~0 `case` está reservada: se usa en `switch`. Te pedían la que **no**. ~2 `super` está reservada: llama al objeto padre. Te pedían la que **no**. ~3 `this` está reservada: es «este objeto». Te pedían la que **no**.
+cli-c2496fe8 ~0 `private` es de otros lenguajes, como Java, y habla de quién puede verla. ~1 `var` deja cambiar el valor cuando quieras. ~3 `let` también deja cambiar el valor.
+cli-c9bc46e3 << cli-a6b10e80
+cli-d8709147 << cli-696dab84
+cli-2715108f ~0 El `=!` está al revés, faltan los paréntesis y `then` no existe en JavaScript. ~1 `<>` significa «distinto» en otros lenguajes, como SQL. En JavaScript es `!=`. ~3 Faltan los paréntesis, y `<>` no existe en JavaScript.
+cli-c6ff17db ~0 La almohadilla `#demo` es de CSS. JavaScript necesita ir a buscarlo con `document`. ~2 `getElement` no existe: hay que decir por qué buscas. ~3 El párrafo tiene `id`, no `name`, y «p» es la etiqueta.
+cli-2ab8062b ~0 Faltan los paréntesis, y un solo `=` guarda en vez de comparar. ~1 Faltan los paréntesis, y `then` no existe en JavaScript. ~2 Faltan los paréntesis, `then` no existe y un solo `=` no compara.
+cli-680cf598 ~0 Falta el 4: como 4 es menor que 5, aún entra. ~1 Saldrían todos si solo sumara una vez por vuelta, pero suma **dos**: en el `for` y en el `write`. ~2 Siempre va de dos en dos, así que el 1 no puede salir.
+cli-3de24d12 ~0 `rel` no dice dónde está el archivo. En `<script>` es `src`. ~1 La etiqueta `<import>` no existe en HTML. ~3 `<link>` sirve para traer CSS.
+cli-a6294b95 << cli-bf335055
+cli-1221f15a ~0 Domingo es el `case 6`, y a vale 3. ~1 Miércoles es el `case 2`. Fíjate en que empieza a contar en 0. ~3 Lunes es el `case 0`, y a vale 3.
+cli-9cc5407b ~0 Te faltan vueltas: a vale 2 al acabar la primera. ~1 Te falta una vuelta: con i en 16 aún sigue. ~3 Una de más: con i en 256 ya se para.
+cli-760618e7 ~0 Archivo sería con `src="algo.js"`, y aquí no lo hay. ~1 Un bloque iría entre `<script>` y `</script>`, y aquí el código está dentro de la etiqueta.
+cli-ca0b6a55 ~0 Archivo sería con `src="algo.js"`. Aquí el código está escrito en la propia página. ~2 Inline sería dentro de una etiqueta, en `onclick="…"`.
+cli-cefa79a8 ~1 En un bloque el código estaría entre `<script>` y `</script>`, y aquí está vacío. ~2 Inline sería dentro de una etiqueta, en `onclick="…"`.
+cli-9bd7e1ea ~0 `javascript` no es un objeto. Las cookies son del documento. ~1 Está mal escrito: es `cookie`, en singular. ~3 Sin `document.` solo crearías una variable suelta llamada cookie.
+cli-ffe484c0 ~0 `pop()` saca **uno** solo, aunque los hubieras metido juntos. ~2 Esa es la lista entera antes de sacar nada. Se escribe lo que devuelve `pop()`. ~3 Así **queda** la lista, pero se escribe lo que se ha sacado.
+cli-8a313290 ~0 `push()` hace lo contrario: **añade** al final. ~2 No existe en los arrays. ~3 `shift()` quita el **primero**.
+cli-506c6c5f ~1 Sería solo el último, `colores[2]`. Sin corchetes salen todos. ~2 No da error: si no pides uno, los escribe todos separados por comas. ~3 Sería `colores[0]`. Sin corchetes salen todos.
+cli-8acd0242 ~0 Es un dato que recibe, y va dentro de los paréntesis. ~2 Es un dato que recibe, y va dentro de los paréntesis. ~3 `return` devuelve el resultado, y va al final. Tras `function` va el **nombre**.
+cli-930a8473 ~1 `function` ya está escrita al principio. ~2 El nombre va antes de los paréntesis, en el hueco 1. ~3 `return` va al final, para devolver el resultado.
+cli-525f6bd9 ~1 El nombre va antes de los paréntesis, en el hueco 1. ~2 `return` va al final, para devolver el resultado. ~3 La suma se hace dentro, en el hueco 4. Entre los paréntesis solo se nombran los datos.
+cli-24d4f13d ~0 Eso es un dato de entrada. Aquí toca **devolver** el resultado. ~2 El nombre va arriba, en el hueco 1. ~3 `function` abre la función, y esto es el final.
+cli-25aaafd5 << cli-78814f3c
+cli-25aaafd5 ~1 `Math` no es una función: se pide lo que tiene dentro con un punto. ~2 Pi es un dato, no una función: sin paréntesis y en mayúsculas. ~3 No se escribe el número: ya está guardado con el nombre `PI`.
+cli-695a7498 ~0 El nombre va arriba, en el hueco 1. ~1 `return` va en la línea de abajo, el hueco 5. ~3 `function` abre la función. Aquí hay que calcular la suma.
+cli-ba28729f ~0 `open_` con guion no existe. ~2 Va con **punto**, no con guion bajo: es algo que hace `window`. ~3 Los métodos están en inglés: `open`, no abrir.
+cli-743337b5 ~0 *Length* cuenta cuántos hay, no los enseña. ~1 El 2 es la **posición** del último, porque se cuenta desde 0. Pero elementos hay 3. ~3 Es una propiedad normal de los arrays, no falla.
+cli-8aa0348e ~1 Se escribe la lista entera, no un solo color. ~2 Se escribe la lista entera, no un solo color. ~3 Al final lo pondría `push()`. `unshift()` lo pone al **principio**.
+cli-612f8a89 ~1 No optimiza nada: pierdes datos. ~2 Reducir es lo contrario de ampliar. ~3 Se corta por el **final**: los primeros se quedan.
+cli-6ad92495 ~1 10 por 10 son 100. ~2 Falta el segundo número: 20 por «nada» da `NaN`. ~3 Eso es **un** solo dato, el 20. La función necesita dos, separados por una coma.
+cli-919cca6a << cli-17988624
+cli-83ff4ce0 ~0 `input` es la etiqueta, no un tipo de botón. ~2 *Send* es enviar, pero el tipo se llama `submit`. ~3 `post` va en `method`, el hueco 2.
+cli-8e8cb91d ~0 No existe. ~1 No existe: las palabras están desordenadas. ~2 No existe.
+cli-cee384e6 << cli-d95344b3
+cli-fdbeb229 ~1 Es lo que son: cada etiqueta es un nodo Element. ~2 Sí pueden tener hijos: un `<div>` con cosas dentro. ~3 Esta despista, porque el texto sí es un nodo aparte. El test da por buena la que dice que el Element ya representa la etiqueta con su texto.
+cli-3fc6688c ~0 `<html>` es la primera **etiqueta**, pero cuelga del documento. ~1 `<body>` está dentro de `<html>`. ~3 `<head>` está dentro de `<html>`.
+cli-a8683396 << cli-ced6f5d2
+cli-3b3855d6 ~0 *Core* es el núcleo, la base común. Sí es una parte, y te pedían la que **no**. ~2 El DOM de HTML sí es una parte. Te pedían la que **no**. ~3 El DOM de XML sí es una parte. Te pedían la que **no**.
+cli-f0d0de47 ~0 `alerta` es un nombre inventado por quien lo escribió. La que ya existe es `alert`. ~1 Se puede poner en casi cualquier elemento, también en un botón. ~2 Sí lleva texto: «Ilerna Online».
+cli-a0646c29 ~0 `action` es la dirección a la que se envía. ~2 *Submit* es el botón o la acción de enviar. ~3 GET pone los datos a la vista, en la dirección.
+cli-7bbc2df5 ~0 No existe. Lo parecido es `disabled`, que dice si está desactivado. ~1 `value` es el dato que lleva la casilla, esté marcada o no. ~2 `selected` es de las listas desplegables, para la opción elegida.
+cli-34a9c3ef ~0 Está al revés: la exclamación va primero. ~2 `!` a solas da la vuelta a verdadero y falso, no compara dos cosas. ~3 No existe en JavaScript.
+cli-aa793f68 ~1 `\f` es un salto de página, un carácter raro. ~2 El `*` dice que la «l» puede repetirse o faltar. No dice dónde. ~3 El `^` es el **principio**. El final es `$`.
+cli-babb7917 ~1 *Down* es abajo: salta al **apretar**. ~2 *Move* es mover: salta al desplazar el puntero. ~3 *Release* es soltar y suena bien, pero no existe. Es *up*, arriba.
+cli-a28f68a9 ~0 No existe: las palabras están desordenadas. ~1 El párrafo tiene `id`, no clase. Y ese nombre no existe tal cual. ~3 Las palabras están desordenadas: es *getElementById*.
+cli-5149c63d ~0 Se parece en que puedes marcar varios, pero una casilla se puede desmarcar y estos no. ~1 Sí hay una correcta: cada uno tiene un `name` distinto, y por eso no se excluyen. ~2 Pasaría si los tres tuvieran el **mismo** `name`, y aquí cada uno tiene el suyo.
+cli-fe239e5c ~1 `onerror` salta cuando algo **falla**, no cuando lo paras tú. ~2 `onload` salta cuando ha terminado bien. ~3 *Cancel* es cancelar, pero el que se usa para una descarga es *abort*.
+cli-02a78354 ~1 No es una tecnología: es una forma de usar varias juntas. ~2 PHP trabaja en el servidor y no forma parte de AJAX. ~3 Es **XML**HttpRequest, no HTML. Y faltan XML y JSON.
+cli-ca7f3cd1 ~1 Es cierto: pide datos por detrás mientras tú sigues usando la página. Para eso existe.
+cli-f5b79c29 ~0 Eso se parece a `escape()`. ~1 Eso es `isFinite()`. ~3 Eso se parece a `isNaN()`.
+cli-aeeb7a37 ~0 Solo guarda en el **cliente**, en tu navegador. El servidor no lo ve. ~1 Lleva la palabra DOM y confunde, pero *storage* es almacén: guarda datos, no recorre elementos.
+cli-90636fac ~0 El test la da por correcta: se guarda en el momento. Te pedían la que **no** lo es. ~1 El test la da por correcta, aunque es discutible: se borran al cerrar la pestaña. Mira el aviso de abajo.
+cli-f007125d ~0 Tu respuesta tiene sentido: es la definición habitual. El test usa otra muy rara; mira el aviso de abajo. ~2 Eso describe un **array**: una lista en la que pides por número.
+cli-ca8eeb0a ~1 `document` es la página, no tiene que ver con la petición. ~2 `open` prepara la petición y ya se ha usado antes. ~3 *Close* es cerrar. Aquí falta enviar.
+cli-4645a39a ~0 Text es el texto de dentro de las etiquetas: está al final del árbol, no en la raíz. ~1 DocumentType es la línea `<!DOCTYPE>`, que cuelga del documento. ~2 El DOM es el árbol **entero**, no uno de sus nodos.
+cli-50066cfd ~0 `ssql` serían los datos, no la dirección. ~1 `false` iría en el tercer lugar (esperar o no). ~3 GET es el modo, que va en el **primer** lugar.
+cli-784f38c2 ~0 Falta `new`, que es lo que crea el objeto. ~2 Las palabras están cambiadas de orden: es XMLHttpRequest. ~3 Está recortado: falta *Request*.
+cli-c-01 ~0 El IETF se ocupa de cómo funciona internet por debajo (por ejemplo, HTTP). ~2 Netscape fue un navegador, una empresa. ~3 ECMA mantiene el estándar de **JavaScript** (ECMAScript), no los de la web en general.
+cli-c-02 ~0 El DNS traduce nombres a números, como una agenda. ~2 El servidor es el **otro** lado. Cliente es quien pide: tu navegador. ~3 La base de datos solo guarda información.
+cli-c-03 ~0 Las comunicaciones piden y reciben los archivos, pero no los dibujan. ~1 El motor del buscador coordina la ventana con el que dibuja. ~3 La persistencia guarda historial y preferencias.
+cli-c-04 ~0 El intérprete de JavaScript ejecuta el código. ~2 El de visualización dibuja en la pantalla. ~3 El parser XML lee el documento y monta el árbol.
+cli-c-05 ~0 La interfaz es la ventana con sus botones. ~1 Las comunicaciones piden y reciben los archivos. ~3 El de renderizado **usa** ese árbol para dibujar, pero quien lo monta es el parser.
+cli-c-06 ~0 No hace falta echar al visitante: la página debe aguantar sin él. ~1 Es justo lo que hay que evitar. ~2 No es verdad: se puede desactivar.
+cli-c-07 ~1 Sí puede, y es muy habitual. Te pedían lo que **no** puede. ~2 Sí puede: *feedback* es responder al usuario, con un aviso por ejemplo. Te pedían lo que **no**. ~3 Sí puede cambiar colores y tamaños. Te pedían lo que **no**.
+cli-c-08 ~1 Sí funciona. Solo es menos cómodo de mantener. ~2 Sí lo descarga, pero lo guarda y lo reutiliza. ~3 Se ejecuta en el navegador igualmente.
+cli-c-09 ~0 `<script>` es donde va el código. ~1 No existe. ~3 `alt` es un **atributo** de las imágenes, no una etiqueta.
+cli-c-10 ~0 `href` es de los enlaces y de `<link>`. ~2 No existe en `<script>`. ~3 `link` es otra etiqueta, no un atributo.
+cli-c-11 ~0 ECMAScript es el nombre del estándar, y vino después. ~1 TypeScript es un lenguaje de Microsoft mucho más nuevo. ~2 JScript era la copia de Microsoft.
+cli-c-12 ~1 Pascal usa `begin` y `end` en vez de llaves. ~2 COBOL es muy antiguo y se escribe casi con frases. ~3 Python separa con sangrías, sin llaves.
+cli-c-13 ~0 No existe en JavaScript. ~1 `null` hay que ponerlo a propósito. ~2 `NaN` sale en cuentas imposibles.
+cli-c-14 ~0 Saldría si el texto no empezara por un número. ~2 No redondea: corta. ~3 *Int* es entero: pierde los decimales.
+cli-c-15 ~0 JavaScript no separa enteros y decimales: todos son números. Y un carácter es un texto corto. ~1 Objetos y arrays son compuestos: agrupan otros datos. ~3 Fechas y funciones son objetos, no datos simples.
+cli-c-16 ~0 Sí puede cambiar: primero un número, luego un texto. ~1 Eso es de lenguajes como Java. ~2 No hace falta nunca, tampoco con números.
+cli-c-17 ~1 `a` sí cambia: el `++` siempre suma uno. ~2 Sería `++a`, con los signos delante, y a solo llegaría a 3. ~3 Con los signos **detrás** primero se entrega el valor y luego se suma. El 3 sería con `++a`.
+cli-c-18 ~0 No existe en JavaScript. ~1 `return` sale de la función entera. ~3 `break` sale del bucle del **todo**, no sigue con la siguiente.
+cli-c-19 ~0 `#` es de otros lenguajes, como Python. ~1 Es de HTML. ~2 Mezcla los dos tipos: `//` solo vale para una línea.
+cli-c-20 ~0 No existe en los textos. ~2 No existe. ~3 No existe.
+cli-c-21 ~1 `sqrt` es de Math, no del navegador. ~2 Math es un objeto con muchas funciones, no un número. ~3 `new` funciona con muchos objetos, como `Date`.
+cli-c-22 ~1 4 sería con `floor`, hacia abajo. `ceil` es techo: hacia arriba. ~2 Redondea, así que no deja decimales. ~3 No cambia el signo.
+cli-c-23 ~0 Habla de Java, no de cookies. ~1 `userAgent` es el texto que identifica al navegador. ~2 No existe en `navigator`.
+cli-c-24 ~0 No existe. ~1 `forward()` va hacia adelante. ~3 `go()` necesita un número: `go(-1)` sí iría atrás.
+cli-c-25 ~0 Siguen sin fijarse los tipos. ~1 Una clase solo puede tener **un** padre. ~2 Por dentro siguen siendo prototipos: solo cambia cómo se escribe.
+cli-c-26 ~1 Es al revés. ~2 Sí hay una: a la función la puedes llamar antes de escribirla, y a la clase no. ~3 Sí lo tienen, y es muy normal.
+cli-c-27 ~0 No es un nombre especial en las clases. ~1 `new` es la palabra que usas al crear, no el método de dentro. ~3 Se usa en otros lenguajes, como Python (`__init__`).
+cli-c-28 ~0 El ancho y el alto van dentro de la apariencia, y falta lo principal: qué página abrir. ~1 El título lo pone la página que se abre. ~3 Esos son los tres datos de `open()` de **XMLHttpRequest**. Se llaman igual, pero son distintos.
+cli-c-29 ~0 Ese método empieza a escribir en el documento, no crea la ventana. ~1 Sí puede abrir subventanas, con `window.open()`. ~3 `window.create()` no existe.
+cli-c-30 ~0 El nombre no tiene que ver con el permiso. ~1 Se puede hablar con la que te abrió, pero cerrarla no, por seguridad. ~3 No lo es del todo: por seguridad hay cosas que no se permiten.
+cli-c-31 ~0 No es cuestión de cantidad: se ve o no se ve. ~1 La idea es la misma, pero se escribe con números. ~3 Los píxeles son para el ancho y el alto.
+cli-c-32 ~0 Es mucho menos: 4 KB. ~1 Es mucho menos, y sí hay un límite de número. ~2 Se confunde la unidad: son 4 **KB**, mil veces menos que 4 MB.
+cli-c-33 ~1 HTTP no cifra nada: eso es HTTPS. ~2 La cookie se guarda en tu **navegador**, no en el servidor. ~3 Para eso está la caché.
+cli-c-34 ~0 No existe `setCookie`: se escribe directamente en `document.cookie`. ~2 No existe un objeto `cookie`. ~3 Las cookies son del documento, y no son una función.
+cli-c-35 ~0 Muy parecida: esa da la **ventana** del marco, no su documento. ~1 Es el borde del marco. ~3 Es la dirección que carga.
+cli-c-36 ~0 Los paréntesis son para funciones. Los arrays usan corchetes. ~1 `[5]` es la **sexta**, porque se cuenta desde 0. ~3 `get` no existe en los arrays.
+cli-c-37 << cli-8a313290
+cli-c-38 ~0 Siempre contesta sí o no. ~1 Ten en cuenta que pregunta en negativo: «¿**no** es un número?». Si no lo es, la respuesta es sí. ~3 `NaN` es un valor. La función responde sí o no.
+cli-c-39 ~0 Existe: convierte texto en entero. Te pedían la que **no**. ~2 Existe, aunque está anticuada: codifica un texto. Te pedían la que **no**. ~3 Existe: dice si algo no es un número. Te pedían la que **no**.
+cli-c-40 ~0 `struct` es de C, no de JavaScript. ~1 `JSON.parse()` lee datos que llegan como texto. No define un tipo de objeto. ~3 Se puede empezar con un objeto vacío, pero no es lo que explica el libro ni hace falta un bucle.
+cli-c-41 ~0 CSS no reacciona a los clics. ~2 El evento es el clic (`click`). `onclick` es quien lo **atiende**. ~3 Es un atributo de la etiqueta `<img>`.
+cli-c-42 ~0 *Out* es fuera: salta al **salir**. ~1 *Move* salta con cada movimiento, no solo al entrar. ~3 *Down* salta al apretar el botón.
+cli-c-43 ~0 Sí tenía uno: el burbujeo. ~1 La captura la defendía **Netscape**. ~3 Las dos cosas juntas son la solución del W3C, que llegó después.
+cli-c-44 ~0 Al revés: se hace con JavaScript. ~1 Es **menos** seguro: el usuario puede saltárselo. ~2 Nunca la sustituye: en el servidor hay que comprobar siempre.
+cli-c-45 ~1 No pasa nada con la página: se queda tal cual, con lo que habías escrito. ~2 `false` es justo lo que frena el envío. ~3 No existe una «URL de error» en los formularios.
+cli-c-46 ~1 El final es `$`. ~2 «1 o más» es `+`. ~3 «0 o más» es `*`.
+cli-c-47 ~1 Cuenta **repeticiones**, no posiciones. ~2 «2 o más» sería `{2,}`, sin el 4. ~3 También valen 3 veces: es un margen, no dos números sueltos.
+cli-c-48 ~0 Entre comillas sería un texto normal. ~2 Los corchetes se usan **dentro** del patrón, para decir «una de estas letras». ~3 No existe `regex()`. Lo que hay es `new RegExp()`.
+cli-c-49 ~0 Son objetos del navegador, no partes del DOM. ~1 Son tipos de **nodo**. ~2 Son las fases por las que pasa un evento.
+cli-c-50 ~0 Casi: Document tiene hijos, pero no atributos. ~1 El texto está al final de la rama: no tiene nada dentro. ~3 Attr **es** un atributo, no los tiene.
+cli-c-51 ~0 `<html>` es la primera etiqueta, pero cuelga de Document. ~1 *Root* es raíz, pero no hay ningún nodo con ese nombre. ~3 `<body>` cuelga de `<html>`.
+cli-c-52 ~0 Lo pone **delante** de otro, no al final. ~2 No existe. ~3 Cambia un hijo por otro.
+cli-c-53 ~0 Uno busca y el otro borra: ninguno crea. ~1 También pueden meter contenido, pero de golpe, como texto. No crean nodos uno a uno. ~3 No existen.
+cli-c-54 ~0 No existe en JavaScript: `bind` es de jQuery. ~1 Era el de Microsoft. ~2 Es el modelo en línea, el antiguo.
+cli-c-55 ~0 Elegir es cosa del modelo del W3C. ~1 Lleva «on» (`"onclick"`). Sin «on» es en el del W3C. ~2 Es del W3C. El de Microsoft usaba `attachEvent`.
+cli-c-56 ~0 Puedes poner todos los que quieras. ~2 Funciona en todos. El problema es el desorden. ~3 No tiene nada que ver con esperar o no.
+cli-c-57 ~0 CSS da el aspecto. ~1 El DOM sirve para cambiar la página **después**, con lo recibido. ~3 XSLT transforma XML en otra cosa, no lo pide.
+cli-c-58 ~1 El formato no se dice en `open()`. ~2 El usuario y la contraseña son otros datos opcionales, que van después. ~3 Es sí o no, no un tiempo. El tiempo máximo es `timeout`.
+cli-c-59 ~0 No existe en este objeto. ~1 No existe en este objeto. ~3 No existe en este objeto.
+cli-c-60 ~0 Esos son los códigos de `status` (200, 404…). ~1 Faltan el 0 (sin empezar) y el 4 (terminado). ~2 Tiene cinco pasos, no dos.
+cli-c-61 ~0 No hay error: está en camino. ~2 Eso sería en modo **síncrono**. En asíncrono el código sigue sin esperar. ~3 El código está en `status`.
+cli-c-62 ~0 Da lo mismo pero como **texto**, sin convertir. ~2 Es el número del resultado (200). ~3 Es ese resultado en palabras («OK»).
+cli-c-63 ~0 Admite muchos más, como JSON. ~1 El nombre engaña: se quedó así de cuando casi todo era XML. ~3 También admite binarios, como imágenes.
+cli-c-64 ~0 Siempre hace falta un servidor que responda. ~1 Las propias librerías están hechas con JavaScript. ~3 No lo sustituyen: lo usan por debajo.

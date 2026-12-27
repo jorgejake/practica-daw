@@ -257,19 +257,30 @@ function refLine(d, q) {
   return `<p class="fb-ref">${icon('book')}<span>Libro ${esc(d.module)} · ${esc(q.a)} ${esc(a.title)} · ${q.p ? 'pág.' : 'desde la pág.'} ${q.p || a.page}${guess}</span></p>`;
 }
 
-/** Por qué es esa la respuesta: lo primero que se lee, igual al acertar que al fallar. */
-const why = (q) => `${q.e ? `<p class="fb-clave">${esc(q.e)}</p>` : ''}
-    <h3 class="fb-h">Por qué</h3>
+/**
+ * Por qué es esa la respuesta. Si se falló (`mine` es el índice original de la opción marcada), antes va el error:
+ * qué es lo que se marcó y por qué no vale.
+ */
+const why = (q, mine = null) => `${mine !== null && mine !== q.c ? `<section class="fb-err">
+      <h3 class="fb-h">Tu error</h3>
+      <p class="fb-mine">Marcaste «${esc(q.o[mine])}»</p>
+      <p class="fb-why">${rich(q.m[mine])}</p>
+    </section>` : ''}${q.e ? `<p class="fb-clave">${esc(q.e)}</p>` : ''}
+    <h3 class="fb-h">${mine !== null && mine !== q.c ? 'Por qué es la otra' : 'Por qué'}</h3>
     <p class="fb-why">${rich(q.w)}</p>
     ${q.wo ? `<p class="ojo"><strong>Ojo:</strong> ${rich(q.wo)}</p>` : ''}`;
 
+/** Siglas de la pregunta y, si se falló, las que solo salen al explicar el error. */
+const terms = (q, mine) => [...(q.g || []), ...((mine !== null && q.mg?.[mine]) || [])];
+
 /** Lo que acompaña al porqué: siglas, notas del test, página del libro y de dónde sale la respuesta. */
-function extra(d, q) {
+function extra(d, q, mine = null) {
+  const words = terms(q, mine);
   const notes = [];
   if (q.k === 'c') notes.push('Escrita por Claude a partir del libro. Si dudas, compruébala en la página citada.');
   if (q.k === 'r') notes.push('Respuesta según el test de Daypo. Si no te cuadra con el libro, apártala.');
   if (q.dis) notes.push(`Los tests no coinciden: ${q.dis.map(esc).join(' · ')}. Aquí cuenta la más repetida.`);
-  return `${q.g ? `<h3 class="fb-h">Siglas y palabras raras</h3>${glossary(q.g.map((i) => d.gloss[i]))}` : ''}
+  return `${words.length ? `<h3 class="fb-h">Siglas y palabras raras</h3>${glossary(words.map((i) => d.gloss[i]))}` : ''}
     ${q.n ? `<h3 class="fb-h">Nota de quien hizo el test</h3><p class="fb-more">${esc(q.n)}</p>` : ''}
     ${q.cita ? `<blockquote class="fb-cita">${esc(q.cita)}</blockquote>` : ''}
     ${q.x ? `<p class="fb-more">${esc(q.x)}</p>` : ''}
@@ -512,7 +523,7 @@ function setPerm() {
   session.open = false;
 }
 
-const moreLabel = (q) => (q.g ? 'Ver siglas y de dónde sale' : 'Ver de dónde sale');
+const moreLabel = (q, mine) => (terms(q, mine).length ? 'Ver siglas y de dónde sale' : 'Ver de dónde sale');
 
 function viewSession() {
   if (!session) { location.replace('#/'); return ''; }
@@ -543,13 +554,13 @@ function viewSession() {
     ${answered ? `<aside class="sheet ${ok ? 'is-ok' : 'is-miss'}${session.just ? ' enter' : ''}" id="sheet">
       <h2 class="sheet-head">${ok ? 'Correcta' : `La respuesta es la ${LETTERS[session.perm.indexOf(q.c)]}`}${item.mastered ? `<span class="mastered">${icon('check')}Dominada</span>` : ''}</h2>
       <div class="sheet-body${session.open ? ' is-open' : ''}" id="sheet-body">
-        ${why(q)}
-        <div id="sheet-extra"${session.open ? '' : ' hidden'}>${extra(d, q)}</div>
+        ${why(q, session.perm[session.picked])}
+        <div id="sheet-extra"${session.open ? '' : ' hidden'}>${extra(d, q, session.perm[session.picked])}</div>
         <p class="fb-note">${flagged
           ? 'Apartada: no volverá a salir. <button class="link" data-act="unflag">Deshacer</button>'
           : '<button class="link" data-act="flag">¿Te parece dudosa? Apartarla</button>'}</p>
       </div>
-      <button class="link sheet-more" id="sheet-more" data-act="more" aria-expanded="${session.open}" aria-controls="sheet-extra">${session.open ? 'Ver menos' : moreLabel(q)}</button>
+      <button class="link sheet-more" id="sheet-more" data-act="more" aria-expanded="${session.open}" aria-controls="sheet-extra">${session.open ? 'Ver menos' : moreLabel(q, session.perm[session.picked])}</button>
       <button class="btn btn-primary" data-act="next">${session.i + 1 < total ? 'Siguiente' : 'Terminar'}</button>
     </aside>` : ''}`;
 }
@@ -791,8 +802,8 @@ function viewExamResult(d, x) {
       ${options(row.q, row.perm, row.a === null ? null : row.perm.indexOf(row.a), 'reveal')}
       <section class="fb ${row.ok ? 'is-ok' : 'is-miss'}">
         <h4 class="sheet-head">${row.ok ? 'Correcta' : `${row.a === null ? 'En blanco. ' : ''}La respuesta es la ${LETTERS[row.perm.indexOf(row.q.c)]}`}</h4>
-        ${why(row.q)}
-        <details class="fb-extra"><summary>${moreLabel(row.q)}</summary>${extra(d, row.q)}</details>
+        ${why(row.q, row.a)}
+        <details class="fb-extra"><summary>${moreLabel(row.q, row.a)}</summary>${extra(d, row.q, row.a)}</details>
       </section>
     </article>`).join('')}
     <div class="stack">
@@ -1067,7 +1078,7 @@ const actions = {
     body.classList.toggle('is-open', session.open);
     // Al abrir se baja hasta lo nuevo; al cerrar se vuelve al porqué.
     body.scrollTop = session.open ? more.offsetTop - body.offsetTop : 0;
-    btn.textContent = session.open ? 'Ver menos' : moreLabel(DATA[session.scope.s].byId.get(session.items[session.i].id));
+    btn.textContent = session.open ? 'Ver menos' : moreLabel(DATA[session.scope.s].byId.get(session.items[session.i].id), session.perm[session.picked]);
     btn.setAttribute('aria-expanded', session.open);
     setTimeout(() => {
       const sheet = document.getElementById('sheet');

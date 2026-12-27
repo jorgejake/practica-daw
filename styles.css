@@ -312,6 +312,11 @@ button.banner { width: 100%; text-align: left; }
 .sheet-body > .fb-h:first-child, .fb > .sheet-head + .fb-h { margin-top: 0; }
 .fb-clave + .fb-h { margin-top: 0.75rem; }
 .fb-why { font-size: 1.0625rem; line-height: 1.5; text-wrap: pretty; overflow-wrap: anywhere; -webkit-user-select: text; user-select: text; }
+.fb-err { padding-bottom: 0.875rem; border-bottom: 1px solid var(--line); }
+.fb-err .fb-h { margin-top: 0; color: var(--miss); }
+.fb-err + .fb-h { margin-top: 0.75rem; }
+.fb-err + .fb-clave { margin-top: 0.75rem; }
+.fb-mine { display: -webkit-box; margin-bottom: 0.25rem; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 0.9375rem; line-height: 1.4; color: var(--ink-2); overflow-wrap: anywhere; }
 .fb-extra { margin-top: 0.875rem; }
 .fb-extra summary { min-height: 1.75rem; font-size: 0.9375rem; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 .fb-more { margin-top: 0.5rem; font-size: 1rem; line-height: 1.45; text-wrap: pretty; -webkit-user-select: text; user-select: text; }

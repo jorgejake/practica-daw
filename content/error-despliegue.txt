@@ -1,0 +1,357 @@
+# Por qué NO es cada opción equivocada. Se enseña al fallar. Formato explicado en content/error-cliente.txt
+= Aplicar un nuevo estilo visual al servidor de tomcat. | Ant no toca el aspecto de nada: automatiza tareas, como compilar y desplegar.
+= Subir archivos de video al servidor. | Ant no es para subir vídeos: automatiza tareas, como compilar y desplegar.
+= Configuración de la ruta de manager. | Lleva la palabra *manager* y despista, pero ahí es el nombre de un **rol**. Todo lo demás (usuario, contraseña) habla de una persona.
+= Configuración de la ruta manager | Lleva la palabra *manager* y despista, pero ahí es el nombre de un **rol**. Todo lo demás (usuario, contraseña) habla de una persona.
+= Configuración de la ruta de tomcat. | En «tomcatscript» sale Tomcat, pero es solo el nombre del usuario. No hay ninguna ruta escrita.
+= Configuración de la ruta tomcat | En «tomcatscript» sale Tomcat, pero es solo el nombre del usuario. No hay ninguna ruta escrita.
+= Configuración local de máquinas virtuales | La etiqueta es `<user>`, usuario: habla de una persona, no de una máquina.
+= Válvula de control de paso. | Esa válvula no existe: suena a fontanería.
+= Válvula de logística operativa. | Esa válvula no existe: es un nombre inventado.
+= Válvula de escape aplicativo. | Esa válvula no existe: suena a tubo de escape.
+= Las sesiones pasivas se almacenan en el disco. | Las que interesa salvar son las **activas**: las de la gente que está usando la web en ese momento.
+= Las sesiones pasivas y activas se almacenan en el disco. | Solo se guardan las **activas**, las que están en uso. Las otras no hace falta recuperarlas.
+= Las sesiones activas y pasivas se almacenan en el disco. | Solo se guardan las **activas**, las que están en uso. Las otras no hace falta recuperarlas.
+= Autenticación | Autenticar es comprobar **quién eres**, como enseñar el DNI en la puerta. Aquí ya estás dentro, y se trata de qué puedes hacer.
+= Autorización | Autorizar es decidir **qué puedes hacer** una vez dentro. Aquí se trata del paso anterior: comprobar quién eres.
+= Validación | Validar es revisar que los datos que escribe el usuario sean correctos y no lleven trampas.
+= Mecanismo preventivo | Es demasiado general: prevenir es cualquier medida para evitar problemas, y te describen una en concreto.
+= Mecanismos preventivos | Es demasiado general: prevenir es cualquier medida para evitar problemas, y te describen una en concreto.
+= La ubicación de los scripts en Java. | Casi: no son los *scripts*, sino la carpeta donde está instalado Java con todos sus archivos.
+= La ubicación de los scripts de Tomcat. | Eso es otra variable, `CATALINA_HOME`. El nombre lo dice: JAVA_HOME es la casa de Java.
+= Un máquina virtual dónde buscar parámetros. | No es una máquina: es una lista de sitios. Se la das **a** la máquina virtual para que sepa dónde buscar.
+= Un método de cifrado. | No cifra nada. *Class path* es «ruta de las clases».
+= Un servlet. | Un servlet es un programa de Java en el servidor. Esto solo dice dónde encontrar los programas.
+= Ataques al flujo de información que se transmite | Sí se produce: alguien espía los datos por el camino. Te pedían el que **no**.
+= Ataques al flujo de infirmación que se transmite | Sí se produce: alguien espía los datos por el camino. Te pedían el que **no**.
+= Ataques al equipo servidor | Sí se produce: es el objetivo más claro. Te pedían el que **no**.
+= Ataques a la computadora cliente | Sí se produce: van a por el ordenador del usuario. Te pedían el que **no**.
+= Ataque a la computadora cliente | Sí se produce: van a por el ordenador del usuario. Te pedían el que **no**.
+= Remote Address Filter | *Remote Address* es dirección remota: filtra, deja pasar o no según la **IP** del visitante.
+= Single Sing On | SSO es entrar **una sola vez** y quedar identificado en todas las aplicaciones.
+= Request Dumper | *Request* es petición y *dump* volcar: enseña los detalles de cada petición, para buscar fallos.
+= Access Log Valve | *Access log* es registro de accesos: apunta en un archivo quién ha entrado y cuándo.
+= Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiendo del resultado, el acceso será o no permitido. | Eso es **Remote Address Filter**: filtra por la dirección IP.
+= Esta válvula es la que compara la IP del cliente con la expresión regular y por tanto, dependiento del resultado, el acceso será o no permitido. | Eso es **Remote Address Filter**: filtra por la dirección IP.
+= Esta válvula es la que compara la IP del cliente con la expresión regular... | Eso es **Remote Address Filter**: filtra por la dirección IP.
+= Esta herramienta de depuración describe los detalles de los registros log. | Eso es **Request Dumper**: vuelca los detalles para buscar fallos.
+= Es la válvula que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba. | Eso es **Single Sign On** (SSO): entrar una sola vez.
+= Es la válvua que permite la identificación de un usuario desde cualquier dispositivo conectado a nuestra red, y por tanto, con acceso al servidor que lo comprueba. | Eso es **Single Sign On** (SSO): entrar una sola vez.
+= Crea los ficheros log para acceder a la información de los clientes como por ejemplo la sesión o la autenticación de los usuarios. | Eso es **Access Log Valve**: apunta los accesos en un archivo.
+= Crea los ficheros log para acceder a la información de los clientes... | Eso es **Access Log Valve**: apunta los accesos en un archivo.
+= webapps | `webapps` es la **carpeta** donde están las aplicaciones, no una orden.
+= applications | Significa aplicaciones, pero esa orden no existe. *List* es «haz la lista».
+= apps | Suena bien, pero esa orden no existe. *List* es «haz la lista».
+= apache.conf | Es un nombre inventado, parecido a los de verdad.
+= php.ini | Ese es el archivo de ajustes de **PHP**.
+= .htaccess | Ese es de **Apache**, y pone normas a una carpeta. No es de Tomcat.
+= htaccess | Ese es de **Apache**, y pone normas a una carpeta. No es de Tomcat.
+= http.conf | Falta una letra: es http**d**, con la d de *daemon*, un programa que está siempre funcionando.
+= https.conf | Es un nombre inventado. La letra que va detrás de http es una **d**, no una s.
+= El método TAR | TAR junta archivos en uno, sin más. Tomcat no lo despliega.
+= El método ZIP | ZIP comprime. Un WAR por dentro es un ZIP, pero Tomcat necesita que sea `.war`, con su estructura.
+= Son más baratas. | Puede ser, pero no es lo que resalta el test: al estar en internet, cualquiera puede intentar atacarlas.
+= Son más rápidas. | No siempre: dependen de tu conexión. Lo que resalta el test es que están expuestas a cualquiera.
+= Solo almacenamiento de información. | Eso es de la **estática**: guarda la página y la entrega tal cual.
+= Solo almacenamientos de información. | Eso es de la **estática**: guarda la página y la entrega tal cual.
+= El procesador tiene poco trabajo. | Eso es de la **estática**. En la dinámica hay que fabricar la página en cada visita, y cuesta más.
+= Solo se necesita que el servidor web disponga de soporte html/xhtml/css. | Con eso basta para una **estática**. La dinámica necesita además un lenguaje y una base de datos.
+= Proveedor del servicio web | Es uno de los tres, el que ofrece el servicio. Pero los otros dos también cuentan.
+= Proveedor de servicios web | Es uno de los tres, el que ofrece el servicio. Pero los otros dos también cuentan.
+= Consumidor del servicio | Es uno de los tres, el que lo usa. Pero los otros dos también cuentan.
+= Agente del servicio | Es uno de los tres, el que pone en contacto a los otros. Pero los demás también cuentan.
+= Un repositorio | El repositorio es el almacén **entero**, donde está todo el proyecto con su historia.
+= Un tronco | El tronco es la rama **principal**, una en concreto. Te preguntan por el nombre general.
+= Un parche | Un parche es la lista de cambios entre dos versiones.
+= Start | Falta mucho: también se puede parar y reiniciar.
+= Start y stop | Falta uno: `restart`, que lo para y lo vuelve a arrancar.
+= Start, stop y reset | Casi: es **restart**, reiniciar, no *reset*. Es la trampa.
+= Solo en línea de comandos | También tiene página web. Y te pedían **dos** formas.
+= Solo en entorno web | También se puede escribir la orden en la terminal. Y te pedían **dos** formas.
+= Active Directory | Es el de **Windows**, de Microsoft.
+= Directorio Activo | Es *Active Directory* en español, el de **Windows**.
+= ADFS | Es de Microsoft, para entrar una vez en varias aplicaciones. No es de Linux.
+= cd command | `cd` es la orden para **cambiar de carpeta**. No gestiona directorios de usuarios.
+= 169.254.1.0 | Las que empiezan por 169.254 se las pone un equipo cuando no consigue una dirección.
+= 192.168.0.1 | Suele ser la del **router** de casa, no la de tu propio equipo.
+= 10.0.0.1 | Es de una red privada, como la de una empresa. No es la de tu propio equipo.
+= Simétrico | En el simétrico hay **una** sola clave para cerrar y abrir. El test se fija en la pareja de claves, pública y privada.
+= Aritmético | No es un tipo de cifrado: aritmética son las cuentas.
+= Indicará el funcionamiento de cada componente o función. | Eso es la **implementación**: cómo está hecho por dentro.
+= Será útil para quienes depuren o actualicen los bloques de código de la aplicación. | Eso es la **implementación**: la leen los programadores que van a tocar el código.
+= Se indicará el por qué se ha decidido realizar cada acción de la aplicación. | El «por qué» es la **toma de decisiones**.
+= Recursos compartidos | Sí es una característica: muchos usan lo mismo. Te pedían la que **no**.
+= Escalabilidad | Sí es una característica: poder crecer. Te pedían la que **no**.
+= Amplia conectividad | Sí es una característica: se conectan equipos muy distintos. Te pedían la que **no**.
+= openldap | Es el **servidor** de directorio. Te preguntan por las herramientas para manejar usuarios.
+= ldap | Es el **protocolo**, la forma de hablar con el directorio, no el paquete.
+= ldapp | No existe: sobra una p.
+= Modelo a 2 capas | Funciona, pero mezcla cosas: un cambio obliga a tocar más sitios. Con 3 cada una va a lo suyo.
+= Lo mejor es un modelo con una sola capa | Todo junto en un sitio: si tocas algo, puedes romper el resto.
+= Modelo bicapa | Bicapa es de 2 capas: mezcla cosas. Con 3 o más cada una va a lo suyo.
+= 443 | El 443 es el de **HTTPS**, las webs seguras.
+= Seguridad en sus navegadores | Eso protege al **cliente**, que es quien usa el navegador.
+= Confidencialidad de los datos | Eso protege los datos **por el camino**, el flujo de información.
+= Acreditación de acceso | Pedir la acreditación lo hace el **servidor**, para protegerse él.
+= Asegurar los permisos concedidos a cada usuario | Los permisos los controla el **servidor**, para protegerse él.
+= JavaDocumentor | No existe: mezcla los nombres de las dos herramientas.
+= phpDoc | Es para PHP, y el nombre completo es phpDocumentor.
+= Los datos están fraccionados | Repartidos en trozos es lo contrario: un sistema **distribuido**.
+= Varios servidores dan servicio a directorios | Con varios es **distribuido**. Centralizado es uno solo, en el centro.
+= Es un servicio web integrado en una app en sistema IOS o Android | iOS y Android son de móviles. Un servidor es un equipo o programa que da servicio a otros.
+= Es un equipo que hace el funcionamiento de la red sea más compacto y contiguo | Suena técnico, pero no dice nada. Su trabajo es **ofrecer aplicaciones**.
+= Es un software para dispositivos móviles | No va en el móvil: está en el servidor y da servicio a los demás.
+des-986fe236 ~1 URI es el nombre de la familia entera. Te pedían los **dos** tipos por separado. ~2 Falta el otro: la URN, que lo nombra sin decir dónde está.
+des-4f13465c ~2 TCP es un protocolo de red, no una forma de empaquetar.
+des-f449fa83 ~0 Ant no toca el aspecto de nada: automatiza tareas, como compilar y desplegar.
+des-d30d52b9 ~2 Ese es de **Apache**, y pone normas a una carpeta. No es de Tomcat.
+des-1381f1a0 ~1 En esa carpeta de Windows Tomcat no mira nunca. ~2 El test busca la de Tomcat, que sirve para todas las aplicaciones. Dentro de un proyecto sería `WEB-INF/lib`.
+des-c36f6ac5 ~0 CA es quien **firma** el certificado, no el certificado. Como la policía y el DNI. ~1 No es un permiso, es una entidad.
+des-ff11010b ~0 Tu respuesta tiene sentido, y es la buena en otros cuatro tests. Aquí el test marca «todas»; mira el aviso de abajo.
+des-25398afe ~0 Puede tenerlas, pero también las otras dos cosas. ~2 Puede tenerlos (como un WAR), pero también las otras dos cosas. ~3 Puede tenerlas, pero también las otras dos cosas.
+des-4e533992 ~0 Autorizar es decidir **qué puedes hacer** una vez dentro. Aquí se trata del paso anterior: comprobar quién eres.
+des-ccf3c603 ~0 No es el de Tomcat. Para acordarte: 80, el de la web, dos veces. ~1 Se parece mucho, pero es 80**80**. ~3 Se parece mucho, pero es 80**80**.
+des-56880d79 ~0 El test la da por cierta, junto con las otras dos. ~1 Es cierta, y en otros tests es la única buena. Aquí el test marca «todas»; mira el aviso de abajo. ~3 El test la da por cierta, junto con las otras dos.
+des-40c00fc9 ~0 Es una buena práctica, pero las otras también. ~2 Es una buena práctica, pero las otras también. ~3 Es una buena práctica (cuantas menos puertas abiertas, mejor), pero las otras también.
+des-87d6ecef ~1 Puede llevar HTML dentro, pero un WAR es el paquete completo. ~2 Puede llevar estilos dentro, pero un WAR es el paquete completo.
+des-f5a02abc ~1 Eso es **Request Dumper**. ~2 Eso es **Access Log Valve**.
+des-2cd3f168 ~1 La trampa es la palabra «solo»: también ejecuta servlets y entrega HTML, imágenes…
+des-1246d68b ~1 Es verdad: la S final es de *Secure*, seguro, y esa seguridad la pone SSL/TLS.
+des-669b4232 ~1 Es verdad: se puede atacar a quien pide, a quien responde o a lo que viaja entre los dos.
+des-d0ccde96 ~0 Ese es el archivo general. El libro explica los registros en el del sitio. ~1 También puede tener ajustes de registros, pero el libro lo explica con el del sitio. ~2 Ese es de Tomcat y además acaba en `.xml`.
+des-1d0e12ff ~0 Los servlets sí van en el servidor, pero JavaScript se ejecuta en el **navegador**.
+des-8516a580 ~0 Es al revés: están pensadas para no depender de uno concreto. ~1 Se desarrollan para acabar desplegadas en un servidor de verdad. ~2 Los servlets son de **Java**, que no tiene que ver con JavaScript.
+des-979aaed4 ~1 Es verdad: el propio panel de administración es una aplicación hecha con ellos. Sin ellos no se abre.
+des-265e7909 ~0 Sí la necesita: primero se conectan y se identifican, y luego pasan los archivos.
+des-82ef80bd ~1 No cambia las contraseñas: protege el camino por el que viajan. ~2 No decide quién entra. ~3 Al revés: sirve para usar la red de forma segura.
+des-9e24d3f2 ~1 Es verdad: por el 21 van las órdenes. Los archivos van por otro.
+des-2787dd17 ~0 Usa **dos**: uno para las órdenes (el 21) y otro para los datos.
+des-2f0ae55e ~0 La clave pública va **dentro** del certificado, no es un tipo. ~2 No es el tipo que usa el libro para el servidor: los de usuario identifican a personas. ~3 No existe ese tipo.
+des-4d138b34 ~1 Es verdad: si cualquiera pudiera hacer cualquier cosa, no habría seguridad.
+des-15bb15e1 ~0 No hace falta tocarlos cada vez que arrancas una aplicación. ~1 El navegador no se configura para esto. ~3 No hace falta reiniciar todo el servidor por una aplicación.
+des-35323311 ~0 Es lo contrario: pone límites, según tu papel.
+des-bd7b580a ~1 El test lo da por verdadero: en el pasivo es el cliente quien abre las conexiones, y no tiene que dejar entrar a nadie.
+des-8868c52c ~0 Es al revés: como no se sabe quiénes son, solo pueden hacer muy poco.
+des-c73b20af ~0 Sus permisos son los de su cuenta del sistema (Linux). ~2 No es uno de los tipos del libro. ~3 No tienen credenciales propias: entran sin identificarse.
+des-c8965d45 ~0 El 443 es de HTTPS. ~2 El 8080 es de Tomcat. ~3 El 22 es de SSH.
+des-541b118c ~1 Es verdad: si no se revisa lo que escribe el usuario, puede colar órdenes en la base de datos.
+des-931d5c65 ~0 La palabra «exclusivamente» la estropea: además de identificar, **cifra**. ~2 Está al revés: HTTPS **usa** SSL/TLS, no lo mejora. ~3 Sí la guarda: es justo la S de HTTPS.
+des-3faf128e ~0 Sí influye: hay que tener sitio suficiente. Te pedían la que **no**. ~1 Sí influye: no es lo mismo HTML que PHP con base de datos. Te pedían la que **no**. ~2 Sí influye, según el libro. Te pedían la que **no**.
+des-44a13237 ~0 Traducir nombres es del **DNS**, que usa el 53. ~1 Un puerto no guarda nada: es como el número de una puerta. ~3 No es opcional: si está cerrado, HTTPS no funciona.
+des-980210db ~1 También ese día puede querer entrar alguien. ~2 Una hora al día sin web es mucho. ~3 Por la noche también entra gente, y en otros países es de día.
+des-2337df36 ~1 `@deprecated` avisa de que algo está anticuado. ~2 Suena lógico, porque *file* es fichero, pero el test busca `@package`, que agrupa. ~3 `@access` dice si es público o privado.
+des-ed304649 ~1 Instalaría otro programa, y se llama Eclipse. ~2 *Desinstall* sería quitar, justo lo contrario (y la orden real es `remove`).
+des-be723676 ~0 HTTP lo manda todo a la vista. El seguro es **HTTPS**, con S.
+des-a70f9076 ~1 Sí es una función suya. Te pedían la que **no**. ~2 Sí es una función suya. Te pedían la que **no**. ~3 Sí es una función suya. Te pedían la que **no**.
+des-4c0c3c6e ~0 Es razonable, pero no es uno de los factores de la lista del libro. ~2 Los enlaces a otras webs no cargan tu servidor. ~3 Es razonable, pero no es uno de los factores de la lista del libro.
+des-bd015bb7 ~0 No es la orden para buscar. *Search* es buscar. ~1 *Show* enseña los datos de **un** paquete que ya conoces. ~3 *Find* también es buscar, pero en `apt-cache` se dice *search*.
+des-bc201c42 ~0 Le falta un paso: pasar por «Más información». ~2 Así se hace hoy, más o menos, pero el libro describe el camino antiguo. ~3 No hay una lista desplegable de certificados.
+des-20888407 ~0 Suena bien, pero mezcla **máquinas** con capas. Las capas son presentación, negocio y datos. ~1 Los directorios no son una de las tres capas. Son presentación, negocio y datos. ~2 OSI es otro modelo, el de las redes.
+des-d7623700 ~1 TCP es el transporte por debajo. FTP lo **usa**, pero quien sabe de ficheros es FTP. ~2 UDP también es transporte, rápido y sin confirmar. ~3 DNS traduce nombres a direcciones IP.
+des-366f2116 ~1 Son tres **etiquetas** de los comentarios. ~2 Son **formatos** en los que puede salir la documentación. ~3 Suena lógico, pero no son los tres del libro.
+des-221c2e8a ~1 El cifrado y la velocidad no están en lo básico que pide el libro. Faltan la IP y la carpeta de cada usuario. ~2 Son medidas de seguridad añadidas. Faltan la IP, los puertos y la carpeta. ~3 Dar permisos en **todas** las carpetas sería un peligro.
+des-2dcf6bb3 ~1 Es verdadera, y te pedían la **falsa**. ~2 Es verdadera, y te pedían la **falsa**. ~3 Es verdadera, y te pedían la **falsa**.
+des-4d3f3b04 ~0 Puede que ahorren, pero el motivo que da el libro es la seguridad. ~2 Sí lo están, para quien pague. ~3 Montarlo no es más simple, sino al revés.
+des-e14751ae ~1 Es la carpeta de **Tomcat**, para Java. ~2 No es la carpeta de las webs. ~3 Ant es una herramienta para automatizar tareas.
+des-92fb2453 ~0 Falta *en*, de *enable* (habilitar): a2**en**mod. ~1 No existe: es a2en**mod**, de *module*. ~3 Falta el principio, `a2`, de Apache 2.
+des-dc8e9f7f ~1 También está en la lista del libro. El test marca solo la que lleva «ant» en el nombre; mira el aviso de abajo. ~2 También está en la lista del libro. El test marca solo la que lleva «ant» en el nombre. ~3 También está en la lista del libro. El test marca solo la que lleva «ant» en el nombre.
+des-4780a33f ~0 Lo privado se marca con `@access` o `@internal`. ~2 «Disponible desde» es `@since`. ~3 La información interna es `@internal`.
+des-c5e35391 ~1 No abre ninguna página: es una orden que se escribe en la **terminal**. ~2 Pone `apache2`, no Tomcat. Son dos programas distintos. ~3 `root` es el administrador, y ya existe.
+des-06e5d570 ~0 Cifrar es un trabajo **más**, así que no acelera. ~1 El número de peticiones es el mismo. ~3 No elimina el cifrado: justo lo añade.
+des-1f1df907 ~0 Lo que genera es **HTML**, no XML. ~2 Documenta clases, no dice cómo hacerlas. ~3 No es texto plano: son páginas **HTML**.
+des-74701fb5 ~1 Es cierto, pero las otras también. ~2 Es cierto, pero las otras también. ~3 Es cierto, pero las otras también.
+des-221759d1 ~1 No depende de estar al principio o al final de la línea. ~2 Está al revés: la descripción principal admite las *inline*. ~3 No depende de si es una clase o un método.
+des-59d4ba95 ~1 Apache es un servidor web. ~2 Adobe es una empresa de programas de diseño. ~3 Un editor solo te deja escribir: no fabrica la documentación.
+des-96dce088 ~0 El DNS no se configura para esto, y falta el certificado. ~1 El 80 es HTTP sin cifrar, y falta el certificado. ~2 Falta el puerto de HTTPS, el 443.
+des-56fc61ec ~0 «Acceso denegado» quiere decir que sí te has conectado, pero no te dejan. No es la conexión. ~2 Si fuera el cortafuegos, ni siquiera te contestaría. ~3 Eso daría problemas de conexión, no un «denegado».
+des-228d3ee5 ~1 Es de los más usados del mundo. ~2 Es gratuito y libre. ~3 También funciona en Windows y en Mac.
+des-45492434 ~0 Se da por cierta, pero las otras también. ~1 Se da por cierta, pero las otras también. ~2 Se da por cierta, pero las otras también.
+des-0de62b3b ~0 Falta la idea principal: un **árbol** que empieza en el directorio raíz. ~2 Está cambiado: las librerías van en una subcarpeta, no en la raíz. ~3 Sí hace falta una organización en carpetas.
+des-8b762b86 ~0 Se parece mucho, pero el tercer dato no es el paquete, sino la carpeta de **salida**. ~1 No sirve para escribir código, sino para documentarlo. ~3 Tener página web es una forma de usarlo, no su propósito.
+des-d1d211b0 ~0 Las marcas están bien explicadas. Solo cambia el final, y el test no da por buena esa frase. ~1 Las marcas están bien explicadas. Solo cambia el final, y el test no da por buena esa frase. ~2 Las marcas están bien explicadas. Solo cambia el final, y el test no da por buena esa frase.
+des-0fa9e14c ~0 Los dos cifran la transferencia. Lo que cambia es **cuándo** empieza. ~2 Los dos usan la misma clase de claves. ~3 Lo que cambia es el **momento**: desde el principio o después de conectar.
+des-34e4af0e ~1 Es verdad: cuanto más ocupa lo que guardas, más preparado tiene que estar.
+des-49db0259 ~0 Dinámica es la que **sí** necesita código para fabricarse. ~2 No existe ese tipo de página. ~3 XML es un formato para datos.
+des-e7ec83c0 ~0 Pide por **HTTPS**, no por HTTP. ~2 El 80 es el de HTTP. HTTPS usa el **443**. ~3 Lo que se comprueba es el certificado del **servidor**, no el del navegador.
+des-fdd2a567 ~0 FTP es para archivos, y va sin cifrar. ~2 HTTP va sin cifrar. Le falta la S de seguro. ~3 SMTP es para el correo.
+des-7abe8c39 ~0 También lo hace alguno (`@return`), pero el libro destaca versión y autor. ~1 Eso se cuenta en la descripción, no en los indicadores. ~2 Eso es la descripción, el texto que va antes.
+des-1d378b37 ~0 Sí te da opciones: seguir si te fías. ~2 No corta sin más: te pregunta. ~3 No te lleva a otra página: enseña un aviso.
+des-eaa180bc ~0 Al revés: hay que tenerlo **activado**. ~1 Al revés: hace falta, porque trae `htpasswd`. ~3 Ahí se dice dónde se pide la contraseña, pero primero tiene que existir la lista de usuarios.
+des-2d0f47b4 ~0 Sí influye. Te pedían la que **no**. ~1 Sí influye: no es lo mismo HTML que PHP con base de datos. Te pedían la que **no**. ~2 Sí influye, según el libro. Te pedían la que **no**.
+des-fd32a5e3 ~1 Es verdad: los servidores ponen un tope de conexiones, y al pasarlo sale ese aviso.
+des-aa58b355 ~0 No son solo de NetBeans. ~2 No se parecen a los constructores ni generan páginas. ~3 Las puedes cambiar **tú**, no hace falta un administrador.
+des-1a6bd84a ~0 Ubuntu es una versión de Linux, pero ese nombre no existe. ~2 No existe: mezcla HTTP con LDAP.
+des-91e12620 ~1 Es la base de internet, no cifra. ~2 Son las mismas letras desordenadas. ~3 Son letras parecidas, pero mezcladas.
+des-c8e48ce2 ~1 Sí influye. Te pedían la que **no**. ~2 Sí influye. Te pedían la que **no**. ~3 Sí influye, y mucho. Te pedían la que **no**.
+des-ddfe01c3 ~1 También es para Java, pero el libro usa Eclipse. ~2 Es de Microsoft, para sus lenguajes. ~3 Ubuntu es el **sistema operativo**, no el programa para escribir código.
+des-edc00f54 ~0 Con la tuya solo podrías abrirlo tú. Tiene que abrirlo el servidor. ~1 La privada no se usa para esto, y nunca sale de tu equipo. ~3 La privada del servidor no la tiene nadie más que él.
+des-78cca2c4 ~0 Es cierta, pero las otras también. ~1 El test la da por cierta, y las otras también. ~2 Es cierta, pero las otras también.
+des-6bf399ca ~0 Al revés: es muy corto, porque la página ya está hecha. ~2 Al revés: casi no trabaja, solo entrega el archivo.
+des-96d0fcd1 ~1 Casi: falta «y **ficheros**». También puede poner normas a un archivo. ~2 Si no tuviera que cumplirlas, no servirían de nada.
+des-812d1e31 ~0 *Update* es actualizar: lo contrario. ~1 No borra: descarga la lista nueva. ~2 Listar una carpeta es `ls`.
+des-f6893c5a ~0 Comprobar sería `status`. ~1 Instalar sería `apt install`. ~3 Crear una carpeta es `mkdir`.
+des-fcf6794d ~0 El DNS traduce el nombre antes, pero la página se pide con HTTP. ~2 SMTP es para enviar correo. ~3 FTP es para archivos.
+des-75ec640e ~1 Es una de ellas, pero las otras también. ~2 Es una de ellas, pero las otras también. ~3 Es una de ellas, pero las otras también.
+des-15656938 ~0 Es una buena práctica, pero las otras también. ~1 Es una buena práctica, pero las otras también. ~3 Es una buena práctica, pero las otras también.
+des-6526c447 ~0 Eso es la **validación**: revisar lo que escribe el usuario. ~3 Eso es la **autorización**: qué puedes hacer según tu papel.
+des-649593de ~1 Lo usa por dentro, pero el nombre del método es SSL/TLS. ~2 Son letras parecidas, pero no existe.
+des-181122ca ~2 El 2 no lo usa FTP. Los puertos bajos están reservados para servicios conocidos. ~3 El 19 no lo usa FTP. Los puertos bajos están reservados para servicios conocidos.
+des-5e62ae94 ~0 Es verdadera: cada servidor atiende las suyas. Te pedían la **falsa**. ~2 Es verdadera: centralizado es uno solo. Te pedían la **falsa**. ~3 Es verdadera: son varios repartiéndose el trabajo. Te pedían la **falsa**.
+des-873c2fa5 ~0 `cd` es la orden para **cambiar de carpeta**. No gestiona directorios de usuarios.
+des-5bf9ef28 ~0 `@example` señala un ejemplo de uso. ~1 `@link` es para enlaces a **otras** páginas web. ~3 `@internal` es información solo para el equipo.
+des-60695ad0 ~1 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también. ~3 Es cierta, pero las otras también.
+des-bf39d36e ~1 Los dos asteriscos van al **principio**, no al final. ~3 No hay que ponerlas al final: cada una empieza su propia línea.
+des-b4d69233 ~0 Eso es la **interfaz**: lo que usa la persona.
+des-e1b86d41 ~0 Aceptar y ejecutar peticiones es de los módulos **multiproceso**. ~1 Añadir cosas es de los módulos **adicionales**.
+des-e4e58058 ~2 Es una de las dos. Falta la escalabilidad. ~3 Es una de las dos. Falta la modularidad.
+des-0361e9bc ~0 Es cierta, pero las otras también. ~1 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también.
+des-c7702290 ~0 `systemctl` es la **herramienta** con la que preguntas, no el servicio. ~1 `status` es lo que pides: «dime el estado». ~2 Nginx es otro servidor. Aquí pone `apache2`.
+des-53528cfc ~2 Traducir direcciones es del DNS (o del ARP). ~3 Hipertexto es **HTTP**. La F de FTP es de *File*, archivo.
+des-42bddecc << des-20888407
+des-7c551ae4 ~2 El 110 es del correo (POP3). ~3 El 8080 es de Tomcat.
+des-dd21e847 ~1 La N es de *Name*, nombre, no de núcleo. ~2 La D es de *Domain*, dominio, no de directorio. ~3 La N es de *Name*, nombre, no de núcleo.
+des-3426debf ~2 El conector es solo el **puente** para llegar a la base de datos. ~3 Si estuvieran en la propia página, sería estática.
+des-34a8a2ad ~0 Es cierta según el libro, pero las otras también. ~1 Es cierta según el libro, pero las otras también. ~2 Es cierta según el libro, pero las otras también.
+des-b091efde ~1 Está cruzado: el almacén guarda el **certificado**. El conector va en Tomcat. ~3 El orden está cambiado: sin certificado, el conector no tendría qué usar.
+des-2bb84bc7 ~0 No hay que ponerlas al final: cada una empieza su propia línea. ~1 Con un solo asterisco es un comentario normal, y Javadoc lo ignora.
+des-b63ffb0b ~0 Falta el final: es php**Documentor**. ~2 La de Java se llama JavaDoc, a secas. ~3 Los dos nombres están cambiados.
+des-324347f6 ~0 `@global` documenta variables globales. ~1 `@internal` es información solo para el equipo. ~3 `@example` señala un ejemplo de uso.
+des-1d2d9fce ~0 Tu respuesta es la buena en otros dos tests, y además es la verdad. Este test marca la otra; mira el aviso de abajo. ~2 Si no tuviera que cumplirlas, no servirían de nada.
+des-aa6a75d9 ~0 El test la da por cierta, y las otras también. ~1 El test la da por cierta, y las otras también. ~2 El test la da por cierta, y las otras también.
+des-28d763a1 ~0 No es entre iguales (*peer to peer*), sino entre cliente y servidor. ~2 No es un programa que se compra: son unas normas para comunicarse. ~3 No sirve para mantener servidores, sino para pedir y enviar páginas.
+des-5572f6c5 << des-e1b86d41
+des-5bbc5df1 ~0 Casi: falta «y **ficheros**». También puede poner normas a un archivo. ~1 Si no tuviera que cumplirlas, no servirían de nada. ~2 Si no tuviera que cumplirlas, no servirían de nada.
+des-5d805d18 ~0 Sobra `-web`: el paquete se llama `apache2`. ~1 Sobra `web-`: el paquete se llama `apache2`. ~3 Falta el 2: el paquete se llama `apache2`.
+des-62466b19 ~0 La orden es `systemctl`, todo junto. ~1 El orden está cambiado: primero la herramienta, luego qué quieres y al final de quién. ~3 Falta el 2: el servicio se llama `apache2`.
+des-bbd1fa4e ~1 `install` instala un programa, no actualiza la lista. ~2 Falta `sudo`: hace falta permiso de administrador. ~3 Falta `apt`, que es el programa que lo hace.
+des-abf28553 ~1 Está al revés: los elementos se ponen **como** sub-elementos, no al contrario. ~2 Va **dentro** de la sesión, no fuera. ~3 Está al revés, y además va dentro, no fuera.
+des-74d9e0ab ~1 Es una de las dos. Falta la modularidad. ~2 Es una de las dos. Falta la escalabilidad.
+des-9009e560 ~1 Cuenta otra vez: navegador, servidor web y servidores de datos. Son tres. ~2 Con una sola estaría todo en el mismo sitio, y aquí se ven tres zonas.
+des-2160df97 ~0 Es cierta, pero las otras también. ~1 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también.
+des-cf100fe2 << des-aa6a75d9
+des-cac5bb27 << des-60695ad0
+des-cac5bb27 ~1 Es cierta, pero las otras también. ~3 Es cierta, pero las otras también.
+des-57a9d0e7 ~0 Eso es la **interfaz**: lo que usa la persona.
+des-3fe1fcbe << des-49db0259
+des-8b3d978a ~0 Es correcta, y te pedían la **incorrecta**. ~1 Es correcta, y te pedían la **incorrecta**. ~2 Es correcta, y te pedían la **incorrecta**.
+des-4d990cd2 ~0 Es cierta, pero las otras también. ~1 Es cierta, pero las otras también. ~3 Es cierta, pero las otras también.
+des-cb9a350b ~0 Falta una: presentación, negocio y datos. ~2 Sobra una: presentación, negocio y datos. ~3 Sobran dos: presentación, negocio y datos.
+des-e577866e ~0 En otro test esa es la buena, así que es normal dudar. Lo más repetido es quedarse con los ataques.
+des-0749bf29 ~2 En otro test esa es la buena, así que es normal dudar. Lo más repetido es quedarse con los ataques.
+des-d90b1773 ~1 Eso es la **autorización**: qué puedes hacer según tu papel. ~3 Eso es la **autenticación**: comprobar quién eres.
+des-78b689a0 ~1 El 20 es de los datos de FTP. ~2 El 21 es del control de FTP. ~3 El 1024 es donde empiezan los puertos libres.
+des-aaecc665 ~0 Los puertos son números, y estas son siglas de registros. ~2 El NS **nombra** al servidor, pero él mismo es un registro, una línea de la ficha. ~3 Son del DNS, no de HTTP.
+des-61205d9f ~1 Interfaz es una palabra de programación. Aquí es una ficha que dice qué datos lleva cada tipo. ~2 Pueden heredar, pero eso no dice **qué es**. ~3 Hay clases abstractas, pero no todas lo son.
+des-0d03e4ba ~1 El navegador solo recibe el HTML ya hecho. No entiende Java. ~2 El cliente es el navegador, y solo recibe el HTML ya hecho.
+des-2c4462fe ~3 FTPS es para archivos, no tiene que ver con Apache.
+des-64be989d ~0 Es cierta, pero las otras también. ~1 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también.
+des-941ca75b ~2 Casi: es el **53**, y no está en la lista. ~3 El 389 es de LDAP.
+des-13833b63 ~1 Se parece mucho, porque copió el estilo. Pero `public Constructor (int …)` es código **Java**. ~2 Doxygen se usa sobre todo con C y C++. Esto es Java.
+des-cc1737c9 ~0 Es cierta, pero las otras también. ~2 Es cierta y muy completa, pero las otras también lo son. ~3 Es cierta, pero las otras también.
+des-256bfa2a ~0 Está al revés: al usuario le interesa la interfaz, no lo de dentro. ~3 No hace falta sacarlo todo: la implementación ya está comentada en el código.
+des-bcfa5b3d ~0 No tiene que ver con Tomcat ni con entrar en sitios. ~1 Funciona en cualquier sistema. ~3 Casi: el código es **Java**, no PHP. El nombre lo dice.
+des-a375f544 ~0 Empiezan con **dos** asteriscos, `/**`. ~3 No hay que ponerlas al final: cada una empieza su propia línea.
+des-16b17ca4 ~0 Solo hay **siete** capas. ~1 La 7 es la de aplicación. ~3 La 3 es la de red, donde está la IP.
+des-f4960844 ~0 La 4 es la de transporte. ~1 La 7 es la de aplicación, justo la de encima. ~3 La 3 es la de red.
+des-b8a9c13b ~1 Eso es la **autenticación**: comprobar quién eres. ~2 Eso es la **autenticación**: comprobar quién eres.
+des-cb45e895 ~0 Eso protege los datos **por el camino**, no el servidor.
+des-ea63cdb1 ~1 Sobra la primera letra, pero tampoco sería ese. El bueno es `httpd.conf`. ~2 Está inventado. ~3 Falta una letra: el de verdad es http**d**.conf. Por eso es «ninguna».
+des-32e416b6 ~0 `@global` documenta variables globales. ~2 `@see` lleva a otra parte de la documentación. ~3 `@example` señala un ejemplo de uso.
+des-b8a9cb1d ~0 Es de código **abierto**: cualquiera puede verlo. ~1 Con Git no se programa: guarda versiones de lo que programas. ~2 Es de 2005.
+des-f406a2ac ~0 No tiene que ver con lo que vendes a los clientes. ~1 No tiene por qué ser público: puede ser privado. ~3 Es justo lo que evita.
+des-ed26fb6d ~0 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también. ~3 Es cierta, pero las otras también.
+des-5dbce4f8 ~0 Perl es otro lenguaje. El nombre lo dice: **php**Documentor. ~2 Visual Code es un editor, no un lenguaje. ~3 Visual Studio es un programa para escribir código, no un lenguaje.
+des-dc0266ef ~1 Falta uno: preparado. ~2 Falta uno: confirmado. ~3 Falta uno: modificado.
+des-ebc8051e ~0 No existe. *Version* te dice cuál tienes, y si contesta es que está instalado. ~2 No existe esa orden. ~3 No existe esa orden.
+des-660d83f2 ~0 El repositorio es el almacén entero, con toda la historia. ~2 La copia de trabajo es la carpeta donde estás editando ahora. ~3 Una rama es una **serie** de revisiones, no una foto de un momento.
+des-593ebb58 ~0 Es cierta, pero las otras también. ~2 Es cierta, pero las otras también. ~3 Es cierta, pero las otras también.
+des-65b86173 ~0 Centralizado es que están en **uno** solo. ~1 Al revés: tiene sentido cuando trabajan varios.
+des-2e5c291b ~1 Un servlet es **Java**, no un archivo HTML. ~2 La capa está bien, pero no administra la base de datos: atiende peticiones. ~3 Es una clase de Java, sí, pero no está en el Modelo: es quien recibe y reparte, el **Controlador**.
+des-d4ea4efd ~1 El 21 es de FTP. ~2 El 443 es de HTTP**S**, el seguro. ~3 El 22 es de SSH.
+des-2e71afa2 ~0 Identifican **equipos**, no recursos de la web. ~2 DNS traduce nombres y SMTP envía correo. ~3 Son protocolos: dicen **cómo** se pide, no el qué.
+des-b8f034fa ~0 En transporte está TCP, que lleva los datos de HTTP. ~1 Sesión abre y cierra la conversación. ~3 Enlace es la conexión física cercana, como el wifi.
+des-45b79f00 ~0 Esa carpeta es `webapps`, que está **dentro**. ~2 Ese es `server.xml`. ~3 No es un servicio: *home* es casa, la carpeta donde vive Tomcat.
+des-859f78ad ~1 No es para la lógica, sino para lo que se **ve**. ~2 Las peticiones las maneja el servlet. ~3 No gestiona datos, y Persistencia no es una capa del MVC.
+des-c34d0fe3 << des-abf28553
+des-1ae74755 ~0 Al revés: es muy corto, porque la página ya está hecha. ~1 Al revés: casi no trabaja, solo entrega el archivo.
+des-1f7f2f6e ~2 No es un tipo de cifrado: es no tener ritmo.
+des-1d598f67 ~0 Se parece a una de red privada, pero está mal escrita. No es la de tu propio equipo. ~2 El 8080 es un **puerto**, no una dirección. ~3 El 1024 es un **puerto**, no una dirección.
+des-6e96ec4a ~1 Las letras están cambiadas de orden: es L**DA**P.
+des-e9e48dcb ~0 Es correcta, y te pedían la **incorrecta**. ~2 Es correcta: une nombres con direcciones. Te pedían la **incorrecta**. ~3 Es correcta: gracias a él se encuentra. Te pedían la **incorrecta**.
+des-8b42f0d3 ~1 Si hay una copia en otro servidor, ya son dos.
+des-a34b4b61 ~0 El equipo es la parte `www`. ~1 El de primer nivel es `.es`, el del final.
+des-c4b7806b ~0 Es una orden de la terminal, no un programa de Java. ~2 No protege nada: hace una pregunta al DNS. ~3 No tiene que ver con Java. *Lookup* es consultar.
+des-2dee18b0 ~0 XAML es un lenguaje de Microsoft para hacer pantallas. ~1 WWW es la web en sí (*World Wide Web*), no el protocolo. ~2 ARP busca equipos dentro de tu red.
+des-6bd3486a ~0 Eso es la **interfaz**: lo que usa la persona. ~1 No tiene que ver con dispositivos remotos. ~3 El «por qué» es la **toma de decisiones**.
+des-b07712f8 ~0 Sí es un estado: ya guardado. Te pedían el que **no**. ~1 Sí es un estado: listo para guardar. Te pedían el que **no**. ~2 Sí es un estado: cambiado y sin guardar. Te pedían el que **no**.
+des-7219a726 << des-593ebb58
+des-7f337ae9 ~0 El 21 es el del **servidor**, para las órdenes. ~1 Los inferiores a 1024 están reservados para servicios conocidos. ~2 El 20 es el del **servidor**, para los datos.
+des-c-37 ~0 Suena bien, pero el libro clasifica según **a quién** se ataca. ~2 Son objetivos posibles, pero no es la clasificación del libro. ~3 Son protocolos, no niveles.
+des-c-38 ~0 `server.xml` es la configuración de Tomcat entero. ~1 `build.xml` es de Ant. ~2 En `lib` van las librerías ya empaquetadas (`.jar`), no los `.class` sueltos.
+des-c-39 ~1 Los registros están en la carpeta `logs`. ~2 El puerto se dice en `server.xml`. ~3 Eso es `JAVA_HOME`.
+des-c-40 ~0 Ahí está Java, no las webs. ~1 `conf` es para los archivos de configuración. ~3 Esa es la carpeta de **Apache**. Aquí te hablan de Tomcat.
+des-c-41 ~0 En la primera aún no estaba estandarizado. ~1 Es muy posterior. ~2 Es muy posterior.
+des-c-42 ~0 Hacen muchas cosas: registrar, filtrar… ~2 Al revés: son solo de Tomcat. ~3 `.htaccess` es de Apache. Las válvulas van en los XML de Tomcat.
+des-c-44 ~0 No se pierden: se guardan antes de parar. ~1 Al volver a arrancar se recuperan, así que no hay que entrar otra vez. ~2 Se quedan en el servidor, en su disco.
+des-c-45 ~0 Ahí van los usuarios y sus roles. ~1 Ahí van ajustes comunes de los servlets, no los de las sesiones. ~3 Eso serviría para **una** aplicación, y te piden para todas.
+des-c-46 ~0 Son del registro de **accesos**, no del de errores. ~1 `ErrorDocument` es la página que ve el visitante cuando algo falla. ~3 `Priority` no existe en Apache.
+des-c-47 ~0 El 21 es de FTP. ~2 Es un archivo de configuración, no una página. ~3 Esa ruta es de otros servidores. En Tomcat es `/manager/html`.
+des-c-48 ~0 No da permiso para desplegar. ~2 Es para otro panel, el de administración de máquinas virtuales. ~3 `gui` es la versión con **ventanas**. En modo texto es `script`.
+des-c-49 ~0 Es de Tomcat. ~1 Es de **Maven**, otra herramienta parecida. ~3 Es de la aplicación: dice las rutas de los servlets.
+des-c-50 ~0 Sí está en la lista. Te pedían la que **no**. ~2 Sí está en la lista. Te pedían la que **no**. ~3 Sí está en la lista. Te pedían la que **no**.
+des-c-51 ~0 Primero hace falta el certificado. Y el puerto se cambia en `server.xml`. ~2 Eso es para entrar en el panel, no para cifrar. ~3 `mod_ssl` es de Apache, no de Tomcat.
+des-c-52 ~1 Se cuenta desde la derecha: el último es el **primero**. ~2 El protocolo va al principio: `https`. ~3 El servidor web es la parte `www`.
+des-c-53 ~1 Son un poquito más lentas, porque antes hay que traducir. ~2 Hace falta justo uno: el DNS. ~3 El cifrado lo pone HTTPS.
+des-c-54 ~0 DHCP reparte direcciones IP: es otro servicio. ~2 Para eso tienes que crear tú la zona. ~3 Necesitaría un maestro del que copiar.
+des-c-55 ~0 `ipconfig` enseña la configuración de red de Windows. ~2 `netstat` enseña las conexiones abiertas. ~3 `ping` comprueba si un equipo responde, y esa opción no existe.
+des-c-56 ~0 Está al revés: quien traduce es el DNS. ~2 Son servicios distintos. ~3 Está al revés.
+des-c-57 ~0 No sustituye al DNS: hacen cosas distintas. ~1 No tiene que ver con la IP. ~2 Sigue pidiéndola, por seguridad.
+des-c-58 ~0 Ahí están los usuarios del sistema Linux. ~1 Ahí están los usuarios de **Tomcat**. ~2 Era la configuración antigua del servidor LDAP.
+des-c-59 ~0 No es uno de los tres aspectos. ~1 Interesa al equipo, no a quien usa el programa. ~3 Es para programadores, y ya va en los comentarios del código.
+des-c-60 ~0 Doxygen existe, pero la propia de PHP es otra. ~1 Composer descarga librerías. ~3 PHPUnit hace pruebas.
+des-c-61 ~0 Es un comentario normal de una línea, y Javadoc lo ignora. ~1 La `#` no es de Java. ~3 Con un solo asterisco es un comentario normal, y Javadoc lo ignora.
+des-c-62 ~1 Eso es de HTML. ~2 Esa es la de **bloque**. La *inline* va metida en la frase, entre llaves. ~3 La `#` no se usa para eso.
+des-c-63 ~0 Una rama es una serie de revisiones. ~1 El conflicto es cuando dos cambios chocan. ~2 Es la carpeta donde estás editando.
+des-c-64 ~1 Nunca borra tu trabajo. ~2 No se bloquea: espera a que lo arregles. ~3 Sería peligroso: podría tirar el trabajo de alguien. Decide una persona.
+des-c-65 ~0 No copia carpetas enteras cada vez: lo que no cambia se reutiliza. ~1 Está en tu propio equipo. Lo remoto es opcional. ~3 Así lo hacen **otros** sistemas, como Subversion.
+des-c-66 ~1 Rastreado es que Git lo conoce, pero no hay nada nuevo que guardar. ~2 Modificado es que lo has cambiado, pero aún no lo has apuntado. ~3 Confirmado es que ya está guardado.
+des-c-67 ~0 Es donde esperan tus cambios, y es cosa de cada uno. ~1 Viene con toda la historia. ~2 Esa carpeta se crea **después**, a partir de lo copiado.
+des-c-01 ~0 Maquetar es colocar las cosas en la página. ~1 Es el archivo que explica cómo instalar una aplicación. ~3 Los módulos son piezas que se añaden a un programa.
+des-c-02 ~1 Es tener copias por si algo falla. ~2 Es guardar los datos para que no se pierdan. ~3 Es esconder la información a quien no debe verla.
+des-c-03 ~1 El base lleva las funciones básicas. ~2 Los adicionales añaden cosas extra. ~3 No es uno de los tres grupos del libro.
+des-c-04 ~1 Se puede usar en cualquier sitio, también en empresas. ~2 Se puede usar en cualquier sistema. ~3 Eso se parece a la licencia **GPL**. La de Apache deja también cerrarlo.
+des-c-05 ~0 Es para HTTPS, y vendría después. ~1 Con `apt` no hace falta: lo baja él. ~2 Lo crea la propia instalación.
+des-c-06 ~0 Coyote es la pieza que atiende las conexiones HTTP. ~2 Es para **Apache**, no para Tomcat. ~3 Jasper es la pieza que convierte los JSP en servlets.
+des-c-07 ~0 Las necesita el navegador del cliente, así que son accesibles. ~1 Las necesita el navegador para enseñar las imágenes. ~3 *Public* es público: lo contrario.
+des-c-08 ~1 Transporte es de TCP, que lleva los datos. ~2 Red es de la IP, que busca el camino. ~3 Sesión abre y cierra la conversación.
+des-c-09 ~1 Enlace mueve los datos entre equipos cercanos. ~2 Aplicación es donde están los programas y HTTP. ~3 Física son los cables y las señales.
+des-c-10 ~0 Enlace solo llega al equipo de al lado, no de extremo a extremo. ~2 Sesión abre y cierra la conversación. ~3 Red busca el camino, pero no comprueba que llegue todo.
+des-c-11 ~0 Transporte es de TCP y UDP. ~2 Red es de la IP y los **routers**. Los *switches* van una más abajo. ~3 Presentación traduce y cifra.
+des-c-12 ~0 El W3C se ocupa de la web: HTML y CSS. ~1 De cuatro capas es el modelo **TCP/IP**. ~3 El número está bien, pero la IEEE hizo cosas como el wifi.
+des-c-13 ~0 Es importante, pero va después. ~2 Es importante, pero va después. ~3 Es un ajuste pequeño, y tiene uno por defecto.
+des-c-14 ~0 No consulta nada: entrega un archivo. ~2 Al revés: casi no trabaja. ~3 El HTML ya está escrito, no hay que fabricarlo.
+des-c-15 ~0 Busca paquetes para instalar. ~1 `a2enmod` **activa** módulos, no los lista así. ~3 Dice si Apache está funcionando.
+des-c-16 ~0 Los módulos están en otra carpeta; aquí solo hay enlaces a su configuración. ~2 Los registros están en `/var/log/apache2`. ~3 Los sitios están en `sites-enabled`.
+des-c-17 ~0 `htpasswd` crea usuarios y contraseñas. ~1 `a2ensite` activa **sitios**. Para módulos es `a2enmod`. ~3 Ya viene con Apache: no hay que instalarlo, solo activarlo.
+des-c-18 ~0 Es el **nombre** del sitio. ~2 Es un segundo nombre del sitio. ~3 Dice dónde se apuntan los accesos.
+des-c-19 ~0 Es el correo del administrador. ~1 Es la carpeta donde está la web. ~2 Es el nombre **principal**. *Alias* es el otro.
+des-c-20 ~1 Sí es una de las tres. Te pedían la que **no**. ~2 Sí es una de las tres. Te pedían la que **no**. ~3 Sí es una de las tres. Te pedían la que **no**.
+des-c-21 ~1 Deja entrar a todo el mundo, lo contrario. ~2 *None* es nada: el `.htaccess` se ignoraría. ~3 Deja ver la lista de archivos de una carpeta.
+des-c-22 ~1 Eso es en el modo **Digest**. ~2 Sí viajan: las comprueba el servidor. ~3 Eso solo pasa si además usas HTTPS.
+des-c-23 ~0 Es la documentación. ~2 Es para certificados y cifrado. ~3 `htpasswd` no viene ahí.
+des-c-24 ~1 Es la pareja de la autenticación **básica**. ~2 Son para HTTPS. ~3 `userdir` es para las carpetas personales.
+des-c-25 ~0 El 8080 es de Tomcat. ~1 El 21 es de FTP. ~2 El 80 es de HTTP, sin la S.
+des-c-26 ~1 HTTPS usa el 443. ~2 Las imágenes también se cifran sin problema. ~3 Al revés: hoy avisan cuando **no** está cifrada.
+des-c-27 ~1 Sí avisa: podría ser alguien que se hace pasar por el sitio. ~2 No baja la seguridad por su cuenta. ~3 Te deja seguir si te fías.
+des-c-28 ~0 La L es de Linux, y ese es para Windows. ~1 MEAN usa MongoDB y JavaScript. ~3 La W es de **Windows**.
+des-c-29 ~0 Usa TCP, que comprueba que todo llegue. ~1 Son dos, y el de datos puede cambiar. ~3 El 22 es de SSH y de SFTP, que es otra cosa.
+des-c-30 ~0 Sí hay conexión: primero te conectas y luego transfieres. ~1 Hay un servidor que manda, no son iguales. ~2 Hay un servidor que manda, no son iguales.
+des-c-31 ~0 Ese sí tiene cuenta en el sistema. ~2 No tiene credenciales. ~3 Es el administrador del sistema.
+des-c-32 ~0 Anónimo es entrar sin identificarse. ~1 Implícito es una forma de **cifrar**. ~3 Es justo el que da el problema: el servidor intenta entrar en tu equipo.
+des-c-33 ~0 Ese es el **implícito** (FTPS). La E de FTPES es de explícito. ~2 Cifra también los datos. ~3 Eso es **SFTP**, que es otro protocolo.
+des-c-34 ~0 Lo que cierras con tu privada lo puede abrir cualquiera con tu pública. ~1 Una sola clave compartida es cifrado **simétrico**. ~2 Esa no la tiene nadie más que el servidor.
+des-c-35 ~0 `https` pide una web, no archivos por FTP. ~2 Según el libro sí se puede. (Hoy ya no: mira el aviso de abajo.) ~3 Según el libro no hacía falta nada más.
+des-c-36 ~0 Si fuera la contraseña, diría «acceso denegado». ~1 Si fallara el DNS, no encontrarías el servidor. ~3 Un certificado caducado da otro aviso distinto.
+des-e69fc922 ~1 Es cierto (las que se fabrican al momento con Java), pero las otras también. ~2 Es cierto (las páginas fijas), pero las otras también. ~3 Es cierto (un paquete WAR, por ejemplo), pero las otras también.
+des-75b2343b ~3 Expirar es caducar, y eso pasa cuando dejas de usar la web un rato. Al parar, Tomcat las **guarda** para que nadie las pierda.
+des-2a5c7d84 ~0 El Modelo guarda y maneja los **datos**. El servlet es el que manda. ~1 La Vista es lo que se **ve**, la página. El servlet no dibuja: decide. ~3 No es una capa de MVC: son Modelo, Vista y Controlador.

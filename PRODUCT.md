@@ -27,6 +27,8 @@ Los resúmenes de temas y apartados están en `content/resumen-*.md` (`# 1` tema
 
 El porqué de cada respuesta está en `content/porque-*.txt`, una línea por pregunta (o por grupo de preguntas repetidas): `id[, id] | por qué es esa y por qué no las otras !! aviso opcional`, con `` `código` ``, `**negrita**` y `*cursiva*`. El aviso se usa si la respuesta del test es dudosa o está desfasada. Nunca nombrar las opciones por letra o posición, porque se barajan. El generador falla si falta alguna.
 
+Al fallar se explica también el error: qué es la opción marcada y por qué no vale. Está en `content/error-*.txt`: `id ~n texto ~n texto` (n es la posición de la opción en `data/*.json`), `id << otro-id` si las opciones son las mismas, y `= opción | texto` para una opción que se repite en muchas preguntas. «Todas» y «ninguna» tienen un texto general. El generador falla si alguna opción equivocada se queda sin explicación.
+
 Las preguntas de Claude están en `content/claude-*.json` (la buena va primero; el generador las baraja). Para corregir el apartado de una pregunta de Daypo, se añade en `content/ajustes-temas.json` (`id → apartado`, o `null` para dejarla fuera del libro).
 
 El perfil en la nube está desactivado (`js/config.js` vacío): necesitaría su propia tabla.

@@ -79,6 +79,57 @@ function readSummaries(subj, book) {
   return all;
 }
 
+/** Si queda algún ` o * suelto después de quitar el código, las negritas y las cursivas. */
+const badMarks = (x) => /[`*]/.test(x.replace(/`[^`]+`/g, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(?=\S)([^*]*[^\s*])\*/g, '$1'));
+
+const optKey = (o) => o.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/["'«»“”‘’]/g, '')
+  .replace(/\s+/g, ' ').replace(/[.,:;]+(?= |$)/g, '').trim();
+const ALL_OK = /^(todas|todos|ambas|ambos)( |$)(?!.*(fals|incorrect))/;
+const NONE_OK = /^(ningun|(todas|todos|ambas|ambos) .*(fals|incorrect)|las anteriores respuestas no)/;
+
+/** Qué es cada opción equivocada y por qué no vale (content/error-*.txt). Deja en q.m un texto por opción, null en la buena. */
+function addErrors(subj, questions) {
+  const file = `content/error-${subj.id}.txt`;
+  const own = new Map();
+  const copy = new Map();
+  const dict = new Map();
+  for (const line of readFileSync(join(ROOT, file), 'utf8').split(/\r?\n/)) {
+    if (!line.trim() || line[0] === '#') continue;
+    if (badMarks(line.replace(/^= .+? \| /, ''))) fail(`${file}: marca sin cerrar en «${line.slice(0, 50)}»`);
+    const d = line.match(/^= (.+?) \| (.+)$/);
+    const c = line.match(/^(\S+) << (\S+)$/);
+    const o = line.match(/^(\S+)((?: ~\d .+?)+)$/);
+    if (d) {
+      if (dict.has(optKey(d[1]))) fail(`${file}: «${d[1]}» repetida en el diccionario`);
+      dict.set(optKey(d[1]), d[2].trim());
+    } else if (c) copy.set(c[1], c[2]);
+    else if (o) {
+      if (own.has(o[1])) fail(`${file}: ${o[1]} repetido`);
+      own.set(o[1], new Map(o[2].split(/ ~(?=\d )/).slice(1).map((x) => [+x[0], x.slice(2).trim()])));
+    } else fail(`${file}: línea mal escrita «${line.slice(0, 50)}»`);
+  }
+  const byId = new Map(questions.map((q) => [q.id, q]));
+  for (const id of [...own.keys(), ...copy.keys(), ...copy.values()]) if (!byId.has(id)) fail(`${file}: ${id} no existe`);
+  const find = (id, key, seen = new Set()) => {
+    const q = byId.get(id);
+    if (!q || seen.has(id)) return null;
+    const i = q.o.findIndex((o) => optKey(o) === key);
+    return own.get(id)?.get(i) ?? (copy.has(id) ? find(copy.get(id), key, seen.add(id)) : null);
+  };
+  for (const q of questions) {
+    for (const i of own.get(q.id)?.keys() ?? []) if (i === q.c || i >= q.o.length) fail(`${file}: ${q.id} ~${i} no es una opción equivocada`);
+    q.m = q.o.map((o, i) => {
+      if (i === q.c) return null;
+      const key = optKey(o);
+      const text = own.get(q.id)?.get(i) ?? find(q.id, key) ?? dict.get(key)
+        ?? (NONE_OK.test(key) ? 'Sí hay una correcta entre las demás. Marca «ninguna» solo cuando hayas descartado las otras una a una.' : null)
+        ?? (ALL_OK.test(key) ? 'Para marcar «todas» tienen que ser ciertas todas, y aquí hay alguna que es falsa.' : null);
+      if (!text) fail(`${file}: falta ${q.id} ~${i} «${o.slice(0, 60)}»`);
+      return text;
+    });
+  }
+}
+
 /** Porqués de content/porque-*.txt: «id[, id] | explicación !! aviso opcional». */
 function readWhys(subj) {
   const file = `content/porque-${subj.id}.txt`;
@@ -88,11 +139,7 @@ function readWhys(subj) {
     const at = line.indexOf(' | ');
     const [w, o, ...rest] = line.slice(at + 3).split(' !! ').map((x) => x.trim());
     if (at < 0 || !w || rest.length) fail(`${file}: línea mal escrita «${line.slice(0, 50)}»`);
-    for (const x of [w, o || '']) {
-      const plain = x.replace(/`[^`]+`/g, '');
-      const left = plain.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(?=\S)([^*]*[^\s*])\*/g, '$1');
-      if (/[`*]/.test(left)) fail(`${file}: marca sin cerrar en «${line.slice(0, 50)}»`);
-    }
+    for (const x of [w, o || '']) if (badMarks(x)) fail(`${file}: marca sin cerrar en «${line.slice(0, 50)}»`);
     for (const id of line.slice(0, at).split(', ')) {
       if (all.has(id)) fail(`${file}: ${id} repetido`);
       all.set(id, { w, o });
@@ -167,6 +214,13 @@ for (const subj of SUBJECTS) {
     if (g.length) q.g = g;
   }
   for (const id of whys.keys()) fail(`content/porque-${subj.id}.txt: ${id} no existe`);
+
+  // Y qué es cada opción equivocada, con las siglas que solo salen ahí.
+  addErrors(subj, questions);
+  for (const q of questions) {
+    const mg = q.m.map((t) => (t ? GLOSARIO.flatMap((x, i) => (x.re.test(t) && !q.g?.includes(i) ? [i] : [])) : []));
+    if (mg.some((x) => x.length)) q.mg = mg;
+  }
 
   const exams = daypo.exams.map((e) => {
     e = { ...e, q: e.q.filter((id) => !junk.has(id)) };
